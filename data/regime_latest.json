@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-02 08:49 IST",
-  "run_id": "20261202T084837-983742",
+  "generated_at_ist": "2026-12-02 09:52 IST",
+  "run_id": "20261202T095143-ecf10e",
   "snapshot_date": "2026-12-02",
   "regime_label": "Stagflation",
   "sub_label": "transitional",
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 95.02999877929688,
+        "current_value": 95.06999969482422,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -435,7 +435,7 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 95.02999877929688,
+      "value": 95.06999969482422,
       "prior_value": 94.79000091552734,
       "direction": 1,
       "score": null,
@@ -447,7 +447,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=92.47 vs 95.02999877929688 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=92.45 vs 95.06999969482422 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -639,7 +639,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 104.75700378417969,
+      "value": 104.73200225830078,
       "prior_value": 104.72000122070312,
       "direction": 0,
       "score": null,
@@ -716,12 +716,12 @@
     {
       "indicator": "breadth_200dma",
       "dial": "vote",
-      "value": 74.0,
-      "prior_value": 76.0,
+      "value": 72.0,
+      "prior_value": 74.0,
       "direction": -1,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "is_stale": false,
       "stale_since": null,
       "source": "nse+yahoo",
@@ -730,13 +730,13 @@
       "checks": [
         "single non-official source"
       ],
-      "note": "% of Nifty 50 above 200-DMA (37/50); constituents NSE, prices Yahoo",
+      "note": "% of Nifty 50 above 200-DMA (36/50); constituents NSE, prices Yahoo",
       "source_tier": "market_data",
-      "data_period": "2026-12-01",
+      "data_period": "2026-12-02",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation unverified)",
       "stale_reason": null,
-      "release_date": "2026-12-01"
+      "release_date": "2026-12-02"
     },
     {
       "indicator": "india_vix",
