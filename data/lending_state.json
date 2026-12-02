@@ -204,7 +204,7 @@
   }
  },
  "exports_qe": {
-  "checked_ist": "2026-12-02 04:44",
+  "checked_ist": "2026-12-02 08:50",
   "discovered_by": "commerce_pattern",
   "first_seen": "2026-11-01",
   "payload": {
@@ -663,7 +663,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2026-12-02 04:45",
+  "checked_ist": "2026-12-02 08:50",
   "discovered_by": "gstn_pattern",
   "first_seen": "2026-11-26",
   "payload": {
@@ -1020,7 +1020,7 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_gst_revenue_report_for_publishing_monthly_sep_2026.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2026-12-02 04:44",
+  "checked_ist": "2026-12-02 08:49",
   "discovered_by": "deepseek_site_search",
   "first_seen": "2026-12-01",
   "payload": {
@@ -1229,12 +1229,12 @@
   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2315957&reg=48&lang=2#4"
  },
  "power_state": {
-  "checked_ist": "2026-12-02 04:45",
+  "checked_ist": "2026-12-02 08:50",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/f3bd4727-0320-4c8d-a352-ea51c9d8b7b3",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/7df1cbc4-6cc3-4b6d-8a02-2abb505526e9",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1453,13 +1453,13 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/ee63fef4-b838-405a-b0ea-7e9533d04e5f"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/8ec736b9-f25f-49a6-897b-3c870d81b163"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
  },
  "rbi_sibc": {
-  "checked_ist": "2026-12-02 04:44",
+  "checked_ist": "2026-12-02 08:49",
   "discovered_by": "rbi_press_list",
   "first_seen": "2026-11-30",
   "payload": {
