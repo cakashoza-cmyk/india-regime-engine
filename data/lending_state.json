@@ -204,7 +204,7 @@
   }
  },
  "exports_qe": {
-  "checked_ist": "2026-12-05 02:48",
+  "checked_ist": "2026-12-06 00:27",
   "discovered_by": "commerce_pattern",
   "first_seen": "2026-11-01",
   "payload": {
@@ -663,7 +663,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2026-12-05 02:48",
+  "checked_ist": "2026-12-06 00:28",
   "discovered_by": "gstn_pattern",
   "first_seen": "2026-11-26",
   "payload": {
@@ -1020,9 +1020,9 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_gst_revenue_report_for_publishing_monthly_sep_2026.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2026-12-05 02:47",
+  "checked_ist": "2026-12-06 00:26",
   "discovered_by": "deepseek_site_search",
-  "first_seen": "2026-12-01",
+  "first_seen": "2026-12-06",
   "payload": {
    "rows": {
     "10": {
@@ -1226,15 +1226,15 @@
    }
   },
   "period": "2026-08-31",
-  "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2315957&reg=48&lang=2#4"
+  "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2315957&lang=2&reg=48#2"
  },
  "power_state": {
-  "checked_ist": "2026-12-05 02:48",
+  "checked_ist": "2026-12-06 00:28",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/94dbc1f9-f39c-404f-b5b9-471a6e8354b9",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/21325e92-983b-453d-8a4a-c191efda9ab1",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1453,13 +1453,13 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/b2c77aa1-c3dc-4785-b27c-ae6c40788b0f"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/6ec71338-5a0d-41db-925c-ade7dd8a5369"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
  },
  "rbi_sibc": {
-  "checked_ist": "2026-12-05 02:47",
+  "checked_ist": "2026-12-06 00:26",
   "discovered_by": "rbi_press_list",
   "first_seen": "2026-11-30",
   "payload": {
