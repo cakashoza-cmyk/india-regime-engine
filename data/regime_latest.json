@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "2026-12-06 00:26 IST",
-  "run_id": "20261206T002528-7b9541",
-  "snapshot_date": "2026-12-05",
+  "generated_at_ist": "2026-12-07 00:21 IST",
+  "run_id": "20261207T002058-3635db",
+  "snapshot_date": "2026-12-06",
   "regime_label": "Stagflation",
   "sub_label": "confirmed",
   "stage": 0,
@@ -301,7 +301,7 @@
       ]
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
-    "check_back_date": "2027-01-04",
+    "check_back_date": "2027-01-05",
     "fragility_level": 0.0,
     "gap_conviction": 1.0
   },
@@ -466,7 +466,7 @@
       "direction": 1,
       "score": -1,
       "weight": 2,
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-07",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -477,11 +477,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-06",
+      "data_period": "2026-12-07",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-06"
+      "release_date": "2026-12-07"
     },
     {
       "indicator": "india10y",
@@ -645,7 +645,7 @@
       "direction": 0,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-06",
       "is_stale": false,
       "stale_since": null,
       "source": "yahoo",
@@ -656,11 +656,11 @@
       ],
       "note": null,
       "source_tier": "market_data",
-      "data_period": "2026-12-04",
+      "data_period": "2026-12-06",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation unverified)",
       "stale_reason": null,
-      "release_date": "2026-12-04"
+      "release_date": "2026-12-06"
     },
     {
       "indicator": "nifty",
@@ -903,7 +903,9 @@
   "warnings": [],
   "release_calendar": {
     "mpc_dates_check": "verified vs rbi.org.in",
-    "today_due": [],
+    "today_due": [
+      "obicus_weekly_poll"
+    ],
     "cpi": {
       "day": 12,
       "time_ist": "16:00",
@@ -1095,7 +1097,7 @@
       "indicator": "capacity_util",
       "source": "rbi obicus",
       "ok": true,
-      "error": null
+      "error": "OBICUS polled within 7 days"
     },
     {
       "indicator": "india10y",
@@ -1147,9 +1149,9 @@
     },
     {
       "indicator": "india10y",
-      "source": "ccil/investing",
-      "ok": false,
-      "error": "Investing.com India 10Y failed (HTTPError: HTTP Error 403: Forbidden). india10y left null \u2014 do not invent."
+      "source": "Investing.com India 10-Year Bond Yield",
+      "ok": true,
+      "error": "CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden).; CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden)."
     },
     {
       "indicator": "cpi_headline",
@@ -1202,7 +1204,7 @@
   ],
   "alert": {
     "sent": [],
-    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\nSource failures (stale carried): india10y\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, confirmed).",
+    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, confirmed).",
     "note": "skipped: no TELEGRAM_*/SMTP_* secrets"
   }
 }
