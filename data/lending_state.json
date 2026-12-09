@@ -204,7 +204,7 @@
   }
  },
  "exports_qe": {
-  "checked_ist": "2026-12-09 05:22",
+  "checked_ist": "2026-12-10 00:01",
   "discovered_by": "commerce_pattern",
   "first_seen": "2026-11-01",
   "payload": {
@@ -663,7 +663,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2026-12-09 05:23",
+  "checked_ist": "2026-12-10 00:02",
   "discovered_by": "gstn_pattern",
   "first_seen": "2026-12-08",
   "payload": {
@@ -1020,221 +1020,221 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_gst_revenue_report_for_publishing_monthly_sep_2026.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2026-12-09 05:21",
+  "checked_ist": "2026-12-10 00:00",
   "discovered_by": "deepseek_site_search",
-  "first_seen": "2026-12-07",
+  "first_seen": "2026-12-10",
   "payload": {
    "rows": {
     "10": {
      "check_ok": true,
-     "fytd_pct": 6.6,
-     "index": 111.5,
-     "index_yago": 98.5,
+     "fytd_pct": 5.4,
+     "index": 105.1,
+     "index_yago": 97.5,
      "name": "Manufacture of food products",
      "weight": 5.679,
-     "yoy_pct": 13.2
+     "yoy_pct": 7.8
     },
     "11": {
      "check_ok": true,
-     "fytd_pct": 11.8,
-     "index": 111.3,
-     "index_yago": 93.3,
+     "fytd_pct": 12.7,
+     "index": 128.8,
+     "index_yago": 92.4,
      "name": "Manufacture of beverages",
      "weight": 1.113,
-     "yoy_pct": 19.3
+     "yoy_pct": 39.4
     },
     "12": {
      "check_ok": true,
-     "fytd_pct": -0.7,
-     "index": 122.9,
-     "index_yago": 105.3,
+     "fytd_pct": -3.3,
+     "index": 119.1,
+     "index_yago": 116.1,
      "name": "Manufacture of tobacco products",
      "weight": 0.774,
-     "yoy_pct": 16.7
+     "yoy_pct": 2.6
     },
     "13": {
      "check_ok": true,
-     "fytd_pct": 13.9,
-     "index": 141.0,
-     "index_yago": 114.2,
+     "fytd_pct": 12.9,
+     "index": 145.2,
+     "index_yago": 123.7,
      "name": "Manufacture of textiles",
      "weight": 3.275,
-     "yoy_pct": 23.5
+     "yoy_pct": 17.4
     },
     "14": {
      "check_ok": true,
-     "fytd_pct": -4.6,
-     "index": 89.4,
-     "index_yago": 87.2,
+     "fytd_pct": -5.6,
+     "index": 89.1,
+     "index_yago": 94.0,
      "name": "Manufacture of wearing apparel",
      "weight": 1.97,
-     "yoy_pct": 2.5
+     "yoy_pct": -5.2
     },
     "15": {
      "check_ok": true,
-     "fytd_pct": 4.0,
-     "index": 104.6,
-     "index_yago": 90.7,
+     "fytd_pct": 2.5,
+     "index": 102.7,
+     "index_yago": 98.3,
      "name": "Manufacture of leather and related products",
      "weight": 0.607,
-     "yoy_pct": 15.3
+     "yoy_pct": 4.5
     },
     "16": {
      "check_ok": true,
-     "fytd_pct": -1.4,
-     "index": 106.9,
-     "index_yago": 101.6,
+     "fytd_pct": -2.6,
+     "index": 104.3,
+     "index_yago": 116.6,
      "name": "Manufacture of wood and products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",
      "weight": 0.239,
-     "yoy_pct": 5.2
+     "yoy_pct": -10.5
     },
     "17": {
      "check_ok": true,
-     "fytd_pct": 8.1,
-     "index": 116.2,
-     "index_yago": 105.2,
+     "fytd_pct": 7.7,
+     "index": 110.2,
+     "index_yago": 107.1,
      "name": "Manufacture of paper and paper products",
      "weight": 1.375,
-     "yoy_pct": 10.5
+     "yoy_pct": 2.9
     },
     "19": {
      "check_ok": true,
-     "fytd_pct": 0.8,
-     "index": 114.1,
-     "index_yago": 111.1,
+     "fytd_pct": 0.4,
+     "index": 107.9,
+     "index_yago": 102.1,
      "name": "Manufacture of coke and refined petroleum products",
      "weight": 7.721,
-     "yoy_pct": 2.7
+     "yoy_pct": 5.7
     },
     "20": {
      "check_ok": true,
-     "fytd_pct": -0.3,
-     "index": 109.8,
-     "index_yago": 104.9,
+     "fytd_pct": -1.1,
+     "index": 108.2,
+     "index_yago": 108.8,
      "name": "Manufacture of chemicals and chemical products",
      "weight": 7.813,
-     "yoy_pct": 4.7
+     "yoy_pct": -0.6
     },
     "21": {
      "check_ok": true,
-     "fytd_pct": -2.4,
-     "index": 116.5,
-     "index_yago": 106.4,
+     "fytd_pct": -4.4,
+     "index": 112.9,
+     "index_yago": 123.9,
      "name": "Manufacture of basic pharmaceuticals products and pharmaceutical preparations",
      "weight": 5.833,
-     "yoy_pct": 9.5
+     "yoy_pct": -8.9
     },
     "22": {
      "check_ok": true,
-     "fytd_pct": 15.2,
-     "index": 110.5,
-     "index_yago": 98.3,
+     "fytd_pct": 18.5,
+     "index": 128.1,
+     "index_yago": 106.8,
      "name": "Manufacture of rubber and plastics products",
      "weight": 3.384,
-     "yoy_pct": 12.4
+     "yoy_pct": 19.9
     },
     "23": {
      "check_ok": true,
-     "fytd_pct": 10.2,
-     "index": 122.7,
-     "index_yago": 109.0,
+     "fytd_pct": 9.5,
+     "index": 114.9,
+     "index_yago": 107.5,
      "name": "Manufacture of other non-metallic mineral products",
      "weight": 3.519,
-     "yoy_pct": 12.6
+     "yoy_pct": 6.9
     },
     "24": {
      "check_ok": true,
-     "fytd_pct": 3.8,
-     "index": 135.0,
-     "index_yago": 129.3,
+     "fytd_pct": 3.7,
+     "index": 133.4,
+     "index_yago": 129.4,
      "name": "Manufacture of basic metals",
      "weight": 9.198,
-     "yoy_pct": 4.4
+     "yoy_pct": 3.1
     },
     "25": {
      "check_ok": true,
-     "fytd_pct": 13.5,
-     "index": 141.8,
-     "index_yago": 115.2,
+     "fytd_pct": 11.4,
+     "index": 141.9,
+     "index_yago": 128.8,
      "name": "Manufacture of fabricated metal products, except machinery and equipment",
      "weight": 2.481,
-     "yoy_pct": 23.1
+     "yoy_pct": 10.2
     },
     "26": {
      "check_ok": true,
-     "fytd_pct": 14.4,
-     "index": 161.1,
-     "index_yago": 127.6,
+     "fytd_pct": 12.6,
+     "index": 175.3,
+     "index_yago": 163.3,
      "name": "Manufacture of computer, electronic and optical products",
      "weight": 2.085,
-     "yoy_pct": 26.3
+     "yoy_pct": 7.3
     },
     "27": {
      "check_ok": true,
-     "fytd_pct": 29.6,
-     "index": 163.7,
-     "index_yago": 125.2,
+     "fytd_pct": 29.5,
+     "index": 172.7,
+     "index_yago": 129.0,
      "name": "Manufacture of electrical equipment",
      "weight": 3.175,
-     "yoy_pct": 30.8
+     "yoy_pct": 33.9
     },
     "28": {
      "check_ok": true,
-     "fytd_pct": 10.9,
-     "index": 135.4,
-     "index_yago": 109.6,
+     "fytd_pct": 9.0,
+     "index": 144.0,
+     "index_yago": 139.7,
      "name": "Manufacture of machinery and equipment n.e.c.",
      "weight": 5.02,
-     "yoy_pct": 23.5
+     "yoy_pct": 3.1
     },
     "29": {
      "check_ok": true,
-     "fytd_pct": 20.1,
-     "index": 153.2,
-     "index_yago": 122.4,
+     "fytd_pct": 19.2,
+     "index": 147.1,
+     "index_yago": 123.6,
      "name": "Manufacture of motor vehicles, trailers and semi-trailers",
      "weight": 6.417,
-     "yoy_pct": 25.2
+     "yoy_pct": 19.0
     },
     "30": {
      "check_ok": true,
-     "fytd_pct": 24.1,
-     "index": 197.0,
-     "index_yago": 144.7,
+     "fytd_pct": 22.0,
+     "index": 191.2,
+     "index_yago": 160.5,
      "name": "Manufacture of other transport equipment",
      "weight": 2.089,
-     "yoy_pct": 36.1
+     "yoy_pct": 19.1
     },
     "31": {
      "check_ok": true,
-     "fytd_pct": 10.8,
-     "index": 144.9,
-     "index_yago": 117.3,
+     "fytd_pct": 8.6,
+     "index": 139.2,
+     "index_yago": 123.4,
      "name": "Manufacture of furniture",
      "weight": 0.283,
-     "yoy_pct": 23.5
+     "yoy_pct": 12.8
     },
     "32": {
      "check_ok": true,
-     "fytd_pct": 4.9,
-     "index": 137.4,
-     "index_yago": 111.8,
+     "fytd_pct": 1.9,
+     "index": 126.4,
+     "index_yago": 135.0,
      "name": "Other manufacturing",
      "weight": 1.509,
-     "yoy_pct": 22.9
+     "yoy_pct": -6.4
     }
    }
   },
-  "period": "2026-10-31",
-  "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343772&lang=2&reg=48#2"
+  "period": "2026-09-30",
+  "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329475&reg=48&lang=2#5"
  },
  "power_state": {
-  "checked_ist": "2026-12-09 05:23",
+  "checked_ist": "2026-12-10 00:02",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/afefe2f0-4326-4326-a8fe-5daf55aa4a9f",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/18a6eb6e-468d-43b9-83ca-684b93b68f3c",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1453,14 +1453,14 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/26b066d7-a263-478b-b1a9-46fe9328915b"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/c1c39faf-834f-4e12-91ff-41153a41ddd4"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
  },
  "rbi_sibc": {
-  "checked_ist": "2026-12-09 05:21",
-  "discovered_by": "rbi_press_list",
+  "checked_ist": "2026-12-10 00:00",
+  "discovered_by": "last_known",
   "first_seen": "2026-11-30",
   "payload": {
    "release_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64074",
