@@ -1670,5 +1670,27 @@
     },
     "check_back_date": "2027-01-08",
     "outcome": null
+  },
+  {
+    "generated_at_ist": "2026-12-10 03:53 IST",
+    "run_id": "20261210T035244-ecea96",
+    "regime_label": "Stagflation",
+    "sub_label": "confirmed",
+    "stage": 0,
+    "scores": {
+      "growth": -1,
+      "inflation": -1,
+      "liquidity": -0.333,
+      "vote": 0.5,
+      "fragility": 0
+    },
+    "position": {
+      "action": "wait",
+      "size": 0.0,
+      "reason": "invalidation triggered",
+      "paper": true
+    },
+    "check_back_date": "2027-01-08",
+    "outcome": null
   }
 ]
