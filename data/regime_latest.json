@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-10 06:35 IST",
-  "run_id": "20261210T063437-312cfc",
+  "generated_at_ist": "2026-12-10 09:19 IST",
+  "run_id": "20261210T091831-dc61f9",
   "snapshot_date": "2026-12-10",
   "regime_label": "Stagflation",
   "sub_label": "confirmed",
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 89.94999694824219,
+        "current_value": 89.66999816894531,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -198,7 +198,7 @@
       "credit_direction": -1.0,
       "asset_quality": 0.0,
       "liquidity": -0.333,
-      "commodities": -1.0,
+      "commodities": 0.0,
       "inflation": 1.0,
       "risk_off": -0.0
     },
@@ -240,7 +240,7 @@
         "impacts": {
           "rates": -0.9,
           "growth": -0.6,
-          "commodities": 0.3
+          "commodities": -0.0
         },
         "verdict": "avoid",
         "why": "Rates (repo + 10Y) is the biggest mover and it hurts this sector (-0.90)."
@@ -436,9 +436,9 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 89.94999694824219,
-      "prior_value": 90.75,
-      "direction": -1,
+      "value": 89.66999816894531,
+      "prior_value": 89.69999694824219,
+      "direction": 0,
       "score": null,
       "weight": 1,
       "as_of": "2026-12-10",
@@ -448,7 +448,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=88.05 vs 89.94999694824219 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=87.68 vs 89.66999816894531 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -640,8 +640,8 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 104.65899658203125,
-      "prior_value": 104.73999786376953,
+      "value": 104.64299774169922,
+      "prior_value": 104.6500015258789,
       "direction": 0,
       "score": null,
       "weight": 1,
@@ -717,12 +717,12 @@
     {
       "indicator": "breadth_200dma",
       "dial": "vote",
-      "value": 72.0,
-      "prior_value": 68.0,
+      "value": 74.0,
+      "prior_value": 72.0,
       "direction": 1,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "is_stale": false,
       "stale_since": null,
       "source": "nse+yahoo",
@@ -731,13 +731,13 @@
       "checks": [
         "single non-official source"
       ],
-      "note": "% of Nifty 50 above 200-DMA (36/50); constituents NSE, prices Yahoo",
+      "note": "% of Nifty 50 above 200-DMA (37/50); constituents NSE, prices Yahoo",
       "source_tier": "market_data",
-      "data_period": "2026-12-09",
+      "data_period": "2026-12-10",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation unverified)",
       "stale_reason": null,
-      "release_date": "2026-12-09"
+      "release_date": "2026-12-10"
     },
     {
       "indicator": "india_vix",
@@ -1135,13 +1135,13 @@
       "indicator": "fii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
+      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
     },
     {
       "indicator": "dii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
+      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
     },
     {
       "indicator": "india10y",
