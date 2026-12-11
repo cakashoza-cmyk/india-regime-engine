@@ -1,14 +1,14 @@
 {
-  "generated_at_ist": "2026-12-11 01:46 IST",
-  "run_id": "20261211T014622-3af25e",
-  "snapshot_date": "2026-12-10",
+  "generated_at_ist": "2026-12-11 05:33 IST",
+  "run_id": "20261211T053222-85b6d0",
+  "snapshot_date": "2026-12-11",
   "regime_label": "Stagflation",
   "sub_label": "confirmed",
   "stage": 0,
   "scores": {
     "growth": -1,
-    "inflation": -0.75,
-    "liquidity": -0.333,
+    "inflation": -0.5,
+    "liquidity": -0.556,
     "vote": null,
     "fragility": -1
   },
@@ -34,7 +34,7 @@
     {
       "indicator": "us10y",
       "rule": "US10Y > 5.5%",
-      "value": 4.92,
+      "value": 4.93,
       "status": "not triggered",
       "note": null
     },
@@ -50,7 +50,7 @@
     "dial_labels": {
       "growth": "Unclear",
       "inflation": "Rising",
-      "liquidity": "Unclear",
+      "liquidity": "Contracting",
       "liquidity_hard": true
     },
     "rbi_stance": "tightening",
@@ -62,7 +62,7 @@
     "change": "no change",
     "liq_signals": {
       "rbi_stance": "con",
-      "us10y": "exp",
+      "us10y": "con",
       "dxy": "con",
       "usdinr_ref": "con",
       "india10y": "exp",
@@ -83,8 +83,8 @@
         "max_strength": 1.0,
         "margins": {
           "growth": 0.7,
-          "inflation": 0.45,
-          "liquidity": 0.033
+          "inflation": 0.2,
+          "liquidity": 0.256
         },
         "checks": {
           "growth_pointing": true,
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 89.83000183105469,
+        "current_value": 89.41999816894531,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -174,7 +174,7 @@
       },
       {
         "indicator": "us10y",
-        "current_value": 4.92,
+        "current_value": 4.93,
         "flip_level": 5.5,
         "flip_direction": "above",
         "is_flipped": false,
@@ -197,9 +197,9 @@
       "credit_level": 1.0,
       "credit_direction": -1.0,
       "asset_quality": 0.0,
-      "liquidity": -0.333,
-      "commodities": 0.0,
-      "inflation": 0.75,
+      "liquidity": -0.556,
+      "commodities": -1.0,
+      "inflation": 0.5,
       "risk_off": 1.0
     },
     "driver_nulls": [
@@ -237,24 +237,24 @@
       {
         "sector": "NBFC",
         "marginal_driver": "liquidity",
-        "impact": 0.266,
+        "impact": 0.445,
         "impacts": {
           "funding_cost": -0.0,
-          "liquidity": 0.266
+          "liquidity": 0.445
         },
         "verdict": "own",
-        "why": "Liquidity is the biggest mover and it helps this sector (+0.27)."
+        "why": "Liquidity is the biggest mover and it helps this sector (+0.45)."
       },
       {
         "sector": "REAL_ESTATE",
         "marginal_driver": "liquidity",
-        "impact": 0.233,
+        "impact": 0.389,
         "impacts": {
           "rates": -0.0,
-          "liquidity": 0.233
+          "liquidity": 0.389
         },
         "verdict": "own",
-        "why": "Liquidity is the biggest mover and it helps this sector (+0.23)."
+        "why": "Liquidity is the biggest mover and it helps this sector (+0.39)."
       },
       {
         "sector": "FMCG",
@@ -262,7 +262,7 @@
         "impact": 0.2,
         "impacts": {
           "risk_off": 0.2,
-          "inflation": -0.15
+          "inflation": -0.1
         },
         "verdict": "own",
         "why": "Risk-off is the biggest mover and it helps this sector (+0.20)."
@@ -274,7 +274,7 @@
         "impacts": {
           "rates": -0.0,
           "growth": -0.6,
-          "commodities": -0.0
+          "commodities": 0.3
         },
         "verdict": "avoid",
         "why": "Growth is the biggest mover and it hurts this sector (-0.60)."
@@ -301,7 +301,7 @@
       ]
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
-    "check_back_date": "2027-01-09",
+    "check_back_date": "2027-01-10",
     "fragility_level": 1.0,
     "gap_conviction": 0.0
   },
@@ -436,10 +436,10 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 89.83000183105469,
+      "value": 89.41999816894531,
       "prior_value": 89.69999694824219,
-      "direction": 0,
-      "score": 0,
+      "direction": -1,
+      "score": 1,
       "weight": 1,
       "as_of": "2026-12-10",
       "is_stale": false,
@@ -448,7 +448,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=89.83 within 2%"
+        "cross-check yahoo=89.42 within 2%"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -614,33 +614,33 @@
     {
       "indicator": "us10y",
       "dial": "liquidity",
-      "value": 4.92,
-      "prior_value": 5.01,
-      "direction": -1,
-      "score": 1,
+      "value": 4.93,
+      "prior_value": 4.92,
+      "direction": 1,
+      "score": -1,
       "weight": 1,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "is_stale": false,
       "stale_since": null,
       "source": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=4.937 within 0.06",
+        "cross-check yahoo=4.929 within 0.06",
         "official source"
       ],
       "note": "US Treasury daily par yield curve, 10 Yr",
       "source_tier": "official_primary",
-      "data_period": "2026-12-09",
+      "data_period": "2026-12-10",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-09"
+      "release_date": "2026-12-10"
     },
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 105.7040023803711,
+      "value": 105.6969985961914,
       "prior_value": 104.6500015258789,
       "direction": 1,
       "score": null,
