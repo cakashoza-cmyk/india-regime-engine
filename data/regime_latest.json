@@ -1,16 +1,16 @@
 {
-  "generated_at_ist": "2026-12-11 11:46 IST",
-  "run_id": "20261211T114553-031cd4",
+  "generated_at_ist": "2026-12-12 02:58 IST",
+  "run_id": "20261212T025739-851a6e",
   "snapshot_date": "2026-12-11",
   "regime_label": "Stagflation",
   "sub_label": "confirmed",
   "stage": 0,
   "scores": {
     "growth": -1,
-    "inflation": -0.5,
-    "liquidity": -0.556,
+    "inflation": -1,
+    "liquidity": -0.5,
     "vote": null,
-    "fragility": -1
+    "fragility": null
   },
   "tier1_flips": 2,
   "tier2_confirmed": false,
@@ -34,14 +34,14 @@
     {
       "indicator": "us10y",
       "rule": "US10Y > 5.5%",
-      "value": 4.93,
+      "value": 4.88,
       "status": "not triggered",
       "note": null
     },
     {
       "indicator": "usdinr_ref",
       "rule": "USDINR > 98",
-      "value": 92.7148,
+      "value": 92.7024,
       "status": "not triggered",
       "note": null
     }
@@ -50,24 +50,24 @@
     "dial_labels": {
       "growth": "Unclear",
       "inflation": "Rising",
-      "liquidity": "Contracting",
-      "liquidity_hard": true
+      "liquidity": "Unclear",
+      "liquidity_hard": false
     },
     "rbi_stance": "tightening",
     "quadrant": "Unclear",
     "sleeve": "Risk-Off",
     "conviction": "Unclear",
     "confirmation": "confirmed",
-    "coverage": 0.95,
+    "coverage": 0.89,
     "change": "no change",
     "liq_signals": {
       "rbi_stance": "con",
-      "us10y": "con",
-      "dxy": "unknown",
-      "usdinr_ref": "con",
-      "india10y": "exp",
+      "us10y": "exp",
+      "dxy": "exp",
+      "usdinr_ref": "unknown",
+      "india10y": "unknown",
       "repo_rate": "con",
-      "fii_net": "exp"
+      "fii_net": "neutral"
     },
     "n_indicators": 18,
     "classify_regime": {
@@ -83,8 +83,8 @@
         "max_strength": 1.0,
         "margins": {
           "growth": 0.7,
-          "inflation": 0.2,
-          "liquidity": 0.256
+          "inflation": 0.7,
+          "liquidity": 0.2
         },
         "checks": {
           "growth_pointing": true,
@@ -93,7 +93,7 @@
         },
         "all_checks_passed": true,
         "rbi_driver_inflation": true,
-        "rates_biting_signals": 3
+        "rates_biting_signals": 2
       }
     },
     "full_label": "Stagflation (confirmed) with contracting liquidity (central bank fighting)",
@@ -104,7 +104,7 @@
       {
         "gate": 1,
         "name": "Rate peak",
-        "passed": false
+        "passed": null
       }
     ],
     "gap_type": "unknown",
@@ -123,9 +123,9 @@
         "current_value": 7.2547,
         "flip_level": 7.25,
         "flip_direction": "below",
-        "is_flipped": false,
+        "is_flipped": null,
         "tier": 1,
-        "stale": false
+        "stale": true
       },
       {
         "indicator": "cpi_headline",
@@ -138,7 +138,7 @@
       },
       {
         "indicator": "fii_net",
-        "current_value": 4985.56,
+        "current_value": -444.45,
         "flip_level": -3000,
         "flip_direction": "below",
         "is_flipped": false,
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 87.36000061035156,
+        "current_value": 84.58000183105469,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -156,7 +156,7 @@
       },
       {
         "indicator": "india_vix",
-        "current_value": 14.52,
+        "current_value": 14.85,
         "flip_level": 20.0,
         "flip_direction": "above",
         "is_flipped": false,
@@ -165,7 +165,7 @@
       },
       {
         "indicator": "usdinr_ref",
-        "current_value": 92.7148,
+        "current_value": 92.7024,
         "flip_level": 95.0,
         "flip_direction": "above",
         "is_flipped": false,
@@ -174,7 +174,7 @@
       },
       {
         "indicator": "us10y",
-        "current_value": 4.93,
+        "current_value": 4.88,
         "flip_level": 5.5,
         "flip_direction": "above",
         "is_flipped": false,
@@ -189,7 +189,7 @@
     ],
     "invalidation_status": "triggered",
     "regime_changes": {
-      "currency": 1.0,
+      "currency": 0.0,
       "growth": -1.0,
       "rates": 0.0,
       "funding_cost": 0.0,
@@ -197,27 +197,16 @@
       "credit_level": 1.0,
       "credit_direction": -1.0,
       "asset_quality": 0.0,
-      "liquidity": -0.556,
+      "liquidity": -0.5,
       "commodities": -1.0,
-      "inflation": 0.5,
-      "risk_off": 1.0
+      "inflation": 1.0,
+      "risk_off": 0.0
     },
     "driver_nulls": [
-      "asset_quality: null -> 0"
+      "asset_quality: null -> 0",
+      "risk_off: null -> 0"
     ],
     "sectors": [
-      {
-        "sector": "IT",
-        "marginal_driver": "currency",
-        "impact": 1.0,
-        "impacts": {
-          "currency": 1.0,
-          "growth": -0.3,
-          "rates": 0.0
-        },
-        "verdict": "own",
-        "why": "INR weakening is the biggest mover and it helps this sector (+1.00)."
-      },
       {
         "sector": "PSU_BANKS",
         "marginal_driver": "credit_level",
@@ -237,35 +226,47 @@
       {
         "sector": "NBFC",
         "marginal_driver": "liquidity",
-        "impact": 0.445,
+        "impact": 0.4,
         "impacts": {
           "funding_cost": -0.0,
-          "liquidity": 0.445
+          "liquidity": 0.4
         },
         "verdict": "own",
-        "why": "Liquidity is the biggest mover and it helps this sector (+0.45)."
+        "why": "Liquidity is the biggest mover and it helps this sector (+0.40)."
       },
       {
         "sector": "REAL_ESTATE",
         "marginal_driver": "liquidity",
-        "impact": 0.389,
+        "impact": 0.35,
         "impacts": {
           "rates": -0.0,
-          "liquidity": 0.389
+          "liquidity": 0.35
         },
         "verdict": "own",
-        "why": "Liquidity is the biggest mover and it helps this sector (+0.39)."
+        "why": "Liquidity is the biggest mover and it helps this sector (+0.35)."
       },
       {
         "sector": "FMCG",
-        "marginal_driver": "risk_off",
-        "impact": 0.2,
+        "marginal_driver": "inflation",
+        "impact": -0.2,
         "impacts": {
-          "risk_off": 0.2,
-          "inflation": -0.1
+          "risk_off": 0.0,
+          "inflation": -0.2
         },
-        "verdict": "own",
-        "why": "Risk-off is the biggest mover and it helps this sector (+0.20)."
+        "verdict": "avoid",
+        "why": "Inflation is the biggest mover and it hurts this sector (-0.20)."
+      },
+      {
+        "sector": "IT",
+        "marginal_driver": "growth",
+        "impact": -0.3,
+        "impacts": {
+          "currency": 0.0,
+          "growth": -0.3,
+          "rates": 0.0
+        },
+        "verdict": "avoid",
+        "why": "Growth is the biggest mover and it hurts this sector (-0.30)."
       },
       {
         "sector": "AUTOS",
@@ -302,7 +303,7 @@
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
     "check_back_date": "2027-01-10",
-    "fragility_level": 1.0,
+    "fragility_level": null,
     "gap_conviction": 0.0
   },
   "indicators": [
@@ -436,25 +437,25 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 87.36000061035156,
+      "value": 84.58000183105469,
       "prior_value": 90.18000030517578,
       "direction": -1,
-      "score": 1,
+      "score": null,
       "weight": 1,
       "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "ice_contract",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=87.36 within 2%"
+        "MISMATCH yahoo=82.83 vs 84.58000183105469 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
       "data_period": "2026-12-11",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
       "release_date": "2026-12-11"
     },
@@ -466,7 +467,7 @@
       "direction": 1,
       "score": -1,
       "weight": 2,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -477,11 +478,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-11",
+      "data_period": "2026-12-12",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-11"
+      "release_date": "2026-12-12"
     },
     {
       "indicator": "india10y",
@@ -489,51 +490,51 @@
       "value": 7.2547,
       "prior_value": 7.2633,
       "direction": -1,
-      "score": 1,
+      "score": null,
       "weight": 1,
       "as_of": "2026-12-10",
-      "is_stale": false,
-      "stale_since": null,
+      "is_stale": true,
+      "stale_since": "excluded: stale (period=2026-12-10, expected=2026-12-11)",
       "source": "ccil",
       "source_url": "https://www.ccilindia.com/tenorwise-indicative-yields",
-      "status": "verified",
+      "status": "stale",
       "checks": [
         "cross-check investing=7.241 within 0.05",
-        "official source"
+        "stale since excluded: stale (period=2026-12-10, expected=2026-12-11)"
       ],
       "note": "CCIL tenor-wise indicative yield, 9Y-10Y benchmark 6.94% GS 2036",
       "source_tier": "official_primary",
       "data_period": "2026-12-10",
       "survey_quarter": null,
-      "diagnostics": "scored",
-      "stale_reason": null,
+      "diagnostics": "excluded: stale (period=2026-12-10, expected=2026-12-11)",
+      "stale_reason": "excluded: stale (period=2026-12-10, expected=2026-12-11)",
       "release_date": "2026-12-10"
     },
     {
       "indicator": "fii_net",
       "dial": "liquidity",
-      "value": 4985.56,
-      "prior_value": 3412.23,
-      "direction": 1,
-      "score": 1,
+      "value": -444.45,
+      "prior_value": 4985.56,
+      "direction": -1,
+      "score": 0,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=4985.56 within 0.05",
+        "cross-check nse=-444.45 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market FII/FPI net (buy 19896.43 / sell 14910.87 cr)",
+      "note": "NSE provisional cash market FII/FPI net (buy 13120.61 / sell 13565.06 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "credit_growth",
@@ -588,61 +589,61 @@
     {
       "indicator": "usdinr_ref",
       "dial": "liquidity",
-      "value": 92.7148,
-      "prior_value": 92.4109,
-      "direction": 1,
-      "score": -1,
+      "value": 92.7024,
+      "prior_value": 92.7148,
+      "direction": 0,
+      "score": 0,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
       "source_url": "https://www.rbi.org.in/",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=92.657 within 1%",
+        "cross-check yahoo=92.318 within 1%",
         "official source"
       ],
       "note": "FBIL USD/INR reference rate as shown on RBI homepage (dated to its publication day)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "us10y",
       "dial": "liquidity",
-      "value": 4.93,
-      "prior_value": 4.92,
-      "direction": 1,
-      "score": -1,
+      "value": 4.88,
+      "prior_value": 4.93,
+      "direction": -1,
+      "score": 1,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=4.929 within 0.06",
+        "cross-check yahoo=4.883 within 0.06",
         "official source"
       ],
       "note": "US Treasury daily par yield curve, 10 Yr",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 105.61499786376953,
+      "value": 105.48600006103516,
       "prior_value": 105.66999816894531,
-      "direction": 0,
+      "direction": -1,
       "score": null,
       "weight": 1,
       "as_of": "2026-12-11",
@@ -665,59 +666,59 @@
     {
       "indicator": "nifty",
       "dial": "vote",
-      "value": 25719.45,
-      "prior_value": 25963.35,
-      "direction": -1,
+      "value": 25921.8,
+      "prior_value": 25719.45,
+      "direction": 1,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=25963.3496 vs 25719.45 (tol ('rel', 0.005))"
+        "MISMATCH yahoo=25719.4492 vs 25921.8 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "nifty_bank",
       "dial": "vote",
-      "value": 63869.55,
-      "prior_value": 64295.95,
-      "direction": -1,
+      "value": 64552.9,
+      "prior_value": 63869.55,
+      "direction": 1,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=64295.9492 vs 63869.55 (tol ('rel', 0.005))"
+        "MISMATCH yahoo=63869.5508 vs 64552.9 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "breadth_200dma",
       "dial": "vote",
-      "value": 68.0,
-      "prior_value": 74.0,
-      "direction": -1,
+      "value": 70.0,
+      "prior_value": 68.0,
+      "direction": 1,
       "score": null,
       "weight": 1,
       "as_of": "2026-12-11",
@@ -729,7 +730,7 @@
       "checks": [
         "single non-official source"
       ],
-      "note": "% of Nifty 50 above 200-DMA (34/50); constituents NSE, prices Yahoo",
+      "note": "% of Nifty 50 above 200-DMA (35/50); constituents NSE, prices Yahoo",
       "source_tier": "market_data",
       "data_period": "2026-12-11",
       "survey_quarter": null,
@@ -740,54 +741,53 @@
     {
       "indicator": "india_vix",
       "dial": "fragility",
-      "value": 14.52,
-      "prior_value": 14.45,
+      "value": 14.85,
+      "prior_value": 14.52,
       "direction": 1,
-      "score": -1,
+      "score": null,
       "weight": 1,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
-      "status": "verified",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=14.45 within 2%",
-        "official source"
+        "MISMATCH yahoo=14.52 vs 14.85 (tol ('rel', 0.02))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "dii_net",
       "dial": "fragility",
-      "value": 3944.39,
-      "prior_value": -654.44,
-      "direction": 1,
+      "value": 1272.32,
+      "prior_value": 3944.39,
+      "direction": -1,
       "score": 0,
       "weight": 0,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=3944.39 within 0.05",
+        "cross-check nse=1272.32 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market DII net (buy 18962.28 / sell 15017.89 cr)",
+      "note": "NSE provisional cash market DII net (buy 15314.1 / sell 14041.78 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "capacity_util",
@@ -824,71 +824,70 @@
       "weight": 0,
       "as_of": "2026-10-30",
       "is_stale": true,
-      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-10)",
+      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-11)",
       "source": "manual",
       "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-for-fourth-straight-month-on-oils-climb/articleshow/135361502.cms",
       "status": "stale",
       "checks": [
-        "stale since excluded: stale (period=2026-10-30, expected=2026-12-10)"
+        "stale since excluded: stale (period=2026-10-30, expected=2026-12-11)"
       ],
       "note": "FBIL MIBOR-OIS 1Y as reported by ET; FBIL site is JS-only so not machine-verified. Display only.",
       "source_tier": "news_llm",
       "data_period": "2026-10-30",
       "survey_quarter": null,
-      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-10)",
-      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-10)",
+      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-11)",
+      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-11)",
       "release_date": "2026-10-30"
     },
     {
       "indicator": "nifty_auto",
       "dial": "stage",
-      "value": 28235.9,
-      "prior_value": 28259.0,
-      "direction": 0,
+      "value": 28700.35,
+      "prior_value": 28235.9,
+      "direction": 1,
       "score": 0,
       "weight": 0,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
-      "status": "verified",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=28259.0 within 0.5%",
-        "official source"
+        "MISMATCH yahoo=28235.9004 vs 28700.35 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     },
     {
       "indicator": "nifty_metal",
       "dial": "stage",
-      "value": 11744.85,
-      "prior_value": 11938.5,
+      "value": 11642.25,
+      "prior_value": 11744.85,
       "direction": -1,
       "score": 0,
       "weight": 0,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=11938.5 vs 11744.85 (tol ('rel', 0.005))"
+        "MISMATCH yahoo=11744.8496 vs 11642.25 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-10",
+      "data_period": "2026-12-11",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-10"
+      "release_date": "2026-12-11"
     }
   ],
   "missing": [
@@ -1073,8 +1072,8 @@
     {
       "indicator": "india10y",
       "source": "tradingeconomics (check)",
-      "ok": false,
-      "error": "value not found: The yield on India 10Y Bond Yield held steady at 7.26% on December 10, 2026. Over the past month, the yield has edged up"
+      "ok": true,
+      "error": null
     },
     {
       "indicator": "iip_yoy",
@@ -1097,8 +1096,8 @@
     {
       "indicator": "india10y",
       "source": "ccil headless",
-      "ok": true,
-      "error": null
+      "ok": false,
+      "error": "9Y-10Y row not found"
     },
     {
       "indicator": "rbi_stance",
@@ -1134,13 +1133,13 @@
       "indicator": "fii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "dii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "india10y",
