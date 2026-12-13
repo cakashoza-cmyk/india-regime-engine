@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "2026-12-12 11:45 IST",
-  "run_id": "20261212T114426-b297e0",
-  "snapshot_date": "2026-12-12",
+  "generated_at_ist": "2026-12-13 07:45 IST",
+  "run_id": "20261213T074419-bd78dd",
+  "snapshot_date": "2026-12-13",
   "regime_label": "Stagflation",
   "sub_label": "transitional",
   "stage": 0,
@@ -302,7 +302,7 @@
       ]
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
-    "check_back_date": "2027-01-11",
+    "check_back_date": "2027-01-12",
     "fragility_level": 1.0,
     "gap_conviction": 0.0
   },
@@ -467,7 +467,7 @@
       "direction": 1,
       "score": -1,
       "weight": 2,
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -478,11 +478,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-12",
+      "data_period": "2026-12-13",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-12"
+      "release_date": "2026-12-13"
     },
     {
       "indicator": "india10y",
@@ -718,8 +718,8 @@
     {
       "indicator": "breadth_200dma",
       "dial": "vote",
-      "value": 70.0,
-      "prior_value": 68.0,
+      "value": 74.0,
+      "prior_value": 70.0,
       "direction": 1,
       "score": null,
       "weight": 1,
@@ -732,7 +732,7 @@
       "checks": [
         "single non-official source"
       ],
-      "note": "% of Nifty 50 above 200-DMA (35/50); constituents NSE, prices Yahoo",
+      "note": "% of Nifty 50 above 200-DMA (37/50); constituents NSE, prices Yahoo",
       "source_tier": "market_data",
       "data_period": "2026-12-11",
       "survey_quarter": null,
@@ -1096,7 +1096,7 @@
       "indicator": "capacity_util",
       "source": "rbi obicus",
       "ok": true,
-      "error": "OBICUS polled within 7 days"
+      "error": null
     },
     {
       "indicator": "india10y",
