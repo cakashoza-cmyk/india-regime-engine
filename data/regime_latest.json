@@ -1,13 +1,13 @@
 {
-  "generated_at_ist": "2026-12-13 07:45 IST",
-  "run_id": "20261213T074419-bd78dd",
-  "snapshot_date": "2026-12-13",
+  "generated_at_ist": "2026-12-14 07:40 IST",
+  "run_id": "20261214T073943-9fbd6a",
+  "snapshot_date": "2026-12-14",
   "regime_label": "Stagflation",
   "sub_label": "transitional",
   "stage": 0,
   "scores": {
     "growth": -1,
-    "inflation": -0.5,
+    "inflation": -1,
     "liquidity": -0.222,
     "vote": 1,
     "fragility": -1
@@ -50,7 +50,7 @@
     "dial_labels": {
       "growth": "Unclear",
       "inflation": "Rising",
-      "liquidity": "Expanding",
+      "liquidity": "Unclear",
       "liquidity_hard": false
     },
     "rbi_stance": "tightening",
@@ -63,7 +63,7 @@
     "liq_signals": {
       "rbi_stance": "con",
       "us10y": "exp",
-      "dxy": "exp",
+      "dxy": "unknown",
       "usdinr_ref": "unknown",
       "india10y": "exp",
       "repo_rate": "con",
@@ -83,7 +83,7 @@
         "max_strength": 1.0,
         "margins": {
           "growth": 0.7,
-          "inflation": 0.2,
+          "inflation": 0.7,
           "liquidity": -0.078
         },
         "checks": {
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 84.7699966430664,
+        "current_value": 85.3499984741211,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -199,8 +199,8 @@
       "credit_direction": 0.0,
       "asset_quality": 0.0,
       "liquidity": -0.222,
-      "commodities": -1.0,
-      "inflation": 0.5,
+      "commodities": 1.0,
+      "inflation": 1.0,
       "risk_off": 1.0
     },
     "driver_nulls": [
@@ -229,10 +229,10 @@
         "impact": 0.2,
         "impacts": {
           "risk_off": 0.2,
-          "inflation": -0.1
+          "inflation": -0.2
         },
-        "verdict": "own",
-        "why": "Risk-off is the biggest mover and it helps this sector (+0.20)."
+        "verdict": "TOO CLOSE TO CALL",
+        "why": "risk-off (+0.20) and inflation (-0.20) pull in opposite directions within 20%."
       },
       {
         "sector": "NBFC",
@@ -275,7 +275,7 @@
         "impacts": {
           "rates": -0.0,
           "growth": -0.6,
-          "commodities": 0.3
+          "commodities": -0.3
         },
         "verdict": "avoid",
         "why": "Growth is the biggest mover and it hurts this sector (-0.60)."
@@ -302,7 +302,7 @@
       ]
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
-    "check_back_date": "2027-01-12",
+    "check_back_date": "2027-01-13",
     "fragility_level": 1.0,
     "gap_conviction": 0.0
   },
@@ -437,27 +437,27 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 84.7699966430664,
-      "prior_value": 90.18000030517578,
-      "direction": -1,
-      "score": 1,
+      "value": 85.3499984741211,
+      "prior_value": 84.7699966430664,
+      "direction": 1,
+      "score": null,
       "weight": 1,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "is_stale": false,
       "stale_since": null,
       "source": "ice_contract",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=84.77 within 2%"
+        "MISMATCH yahoo=83.46 vs 85.3499984741211 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
-      "data_period": "2026-12-11",
+      "data_period": "2026-12-14",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
-      "release_date": "2026-12-11"
+      "release_date": "2026-12-14"
     },
     {
       "indicator": "repo_rate",
@@ -467,7 +467,7 @@
       "direction": 1,
       "score": -1,
       "weight": 2,
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -478,11 +478,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-13",
+      "data_period": "2026-12-14",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-13"
+      "release_date": "2026-12-14"
     },
     {
       "indicator": "india10y",
@@ -499,7 +499,7 @@
       "source_url": "https://www.ccilindia.com/tenorwise-indicative-yields",
       "status": "verified",
       "checks": [
-        "cross-check investing=7.231 within 0.05",
+        "cross-check tradingeconomics=7.22 within 0.05",
         "official source"
       ],
       "note": "CCIL tenor-wise indicative yield, 9Y-10Y benchmark 6.94% GS 2036",
@@ -641,12 +641,12 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 105.51000213623047,
-      "prior_value": 105.66999816894531,
-      "direction": -1,
+      "value": 105.53399658203125,
+      "prior_value": 105.51000213623047,
+      "direction": 0,
       "score": null,
       "weight": 1,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "is_stale": false,
       "stale_since": null,
       "source": "yahoo",
@@ -657,11 +657,11 @@
       ],
       "note": null,
       "source_tier": "market_data",
-      "data_period": "2026-12-11",
+      "data_period": "2026-12-14",
       "survey_quarter": null,
       "diagnostics": "excluded: unverified (validation unverified)",
       "stale_reason": null,
-      "release_date": "2026-12-11"
+      "release_date": "2026-12-14"
     },
     {
       "indicator": "nifty",
@@ -904,7 +904,10 @@
   "warnings": [],
   "release_calendar": {
     "mpc_dates_check": "verified vs rbi.org.in",
-    "today_due": [],
+    "today_due": [
+      "cpi",
+      "obicus_weekly_poll"
+    ],
     "cpi": {
       "day": 12,
       "time_ist": "16:00",
@@ -1096,7 +1099,7 @@
       "indicator": "capacity_util",
       "source": "rbi obicus",
       "ok": true,
-      "error": null
+      "error": "OBICUS polled within 7 days"
     },
     {
       "indicator": "india10y",
@@ -1193,6 +1196,12 @@
       "source": "manual",
       "ok": false,
       "error": "no official print entered in engine/manual_inputs.json"
+    },
+    {
+      "indicator": "rbi_stance",
+      "source": "deepseek",
+      "ok": true,
+      "error": "ran within 7 days - skipped (spec 4.4)"
     }
   ],
   "alert": {
