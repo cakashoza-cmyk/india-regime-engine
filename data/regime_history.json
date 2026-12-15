@@ -1846,5 +1846,27 @@
     },
     "check_back_date": "2027-01-13",
     "outcome": null
+  },
+  {
+    "generated_at_ist": "2026-12-15 09:03 IST",
+    "run_id": "20261215T090226-d27021",
+    "regime_label": "Unclear",
+    "sub_label": "emerging",
+    "stage": 0,
+    "scores": {
+      "growth": null,
+      "inflation": -0.5,
+      "liquidity": 0,
+      "vote": -0.5,
+      "fragility": -1
+    },
+    "position": {
+      "action": "wait",
+      "size": 0.0,
+      "reason": "invalidation triggered",
+      "paper": true
+    },
+    "check_back_date": "2027-01-14",
+    "outcome": null
   }
 ]
