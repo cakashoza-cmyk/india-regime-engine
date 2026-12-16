@@ -1978,5 +1978,27 @@
     },
     "check_back_date": "2027-01-15",
     "outcome": null
+  },
+  {
+    "generated_at_ist": "2026-12-17 01:31 IST",
+    "run_id": "20261217T013040-7ddcdb",
+    "regime_label": "Unclear",
+    "sub_label": "emerging",
+    "stage": 0,
+    "scores": {
+      "growth": null,
+      "inflation": -1,
+      "liquidity": -0.111,
+      "vote": null,
+      "fragility": null
+    },
+    "position": {
+      "action": "wait",
+      "size": 0.0,
+      "reason": "invalidation triggered",
+      "paper": true
+    },
+    "check_back_date": "2027-01-15",
+    "outcome": null
   }
 ]
