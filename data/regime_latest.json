@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-17 16:46 IST",
-  "run_id": "20261217T164609-3f15a1",
+  "generated_at_ist": "2026-12-17 19:47 IST",
+  "run_id": "20261217T194651-8423a9",
   "snapshot_date": "2026-12-17",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -9,8 +9,8 @@
     "growth": null,
     "inflation": -1,
     "liquidity": -0.556,
-    "vote": null,
-    "fragility": null
+    "vote": 0.5,
+    "fragility": 1
   },
   "tier1_flips": 3,
   "tier2_confirmed": false,
@@ -93,7 +93,7 @@
         },
         "all_checks_passed": false,
         "rbi_driver_inflation": true,
-        "rates_biting_signals": 3
+        "rates_biting_signals": 2
       }
     },
     "full_label": "Unclear (emerging) with contracting liquidity (central bank fighting)",
@@ -120,7 +120,7 @@
       },
       {
         "indicator": "india10y",
-        "current_value": 7.2024,
+        "current_value": 7.2313,
         "flip_level": 7.25,
         "flip_direction": "below",
         "is_flipped": true,
@@ -138,7 +138,7 @@
       },
       {
         "indicator": "fii_net",
-        "current_value": 1984.41,
+        "current_value": 1472.66,
         "flip_level": -3000,
         "flip_direction": "below",
         "is_flipped": false,
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 87.69999694824219,
+        "current_value": 89.05000305175781,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -156,7 +156,7 @@
       },
       {
         "indicator": "india_vix",
-        "current_value": 14.58,
+        "current_value": 14.16,
         "flip_level": 20.0,
         "flip_direction": "above",
         "is_flipped": false,
@@ -201,12 +201,11 @@
       "liquidity": -0.556,
       "commodities": 1.0,
       "inflation": 1.0,
-      "risk_off": 0.0
+      "risk_off": -1.0
     },
     "driver_nulls": [
       "growth: null -> 0",
-      "asset_quality: null -> 0",
-      "risk_off: null -> 0"
+      "asset_quality: null -> 0"
     ],
     "sectors": [
       {
@@ -239,14 +238,14 @@
       },
       {
         "sector": "FMCG",
-        "marginal_driver": "inflation",
+        "marginal_driver": "risk_off",
         "impact": -0.2,
         "impacts": {
-          "risk_off": 0.0,
+          "risk_off": -0.2,
           "inflation": -0.2
         },
         "verdict": "avoid",
-        "why": "Inflation is the biggest mover and it hurts this sector (-0.20)."
+        "why": "Risk-off is the biggest mover and it hurts this sector (-0.20)."
       },
       {
         "sector": "AUTOS",
@@ -297,7 +296,7 @@
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
     "check_back_date": "2027-01-16",
-    "fragility_level": null,
+    "fragility_level": 0.0,
     "gap_conviction": 0.0
   },
   "indicators": [
@@ -431,25 +430,25 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 87.69999694824219,
+      "value": 89.05000305175781,
       "prior_value": 86.18000030517578,
       "direction": 1,
-      "score": -1,
+      "score": null,
       "weight": 1,
       "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "ice_contract",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=86.05 within 2%"
+        "MISMATCH yahoo=87.16 vs 89.05000305175781 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
       "data_period": "2026-12-17",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
       "release_date": "2026-12-17"
     },
@@ -481,54 +480,54 @@
     {
       "indicator": "india10y",
       "dial": "liquidity",
-      "value": 7.2024,
-      "prior_value": 7.1735,
+      "value": 7.2313,
+      "prior_value": 7.2024,
       "direction": 1,
       "score": -1,
       "weight": 1,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "ccil",
       "source_url": "https://www.ccilindia.com/tenorwise-indicative-yields",
       "status": "verified",
       "checks": [
-        "cross-check tradingeconomics=7.2 within 0.05",
+        "cross-check tradingeconomics=7.24 within 0.05",
         "official source"
       ],
       "note": "CCIL tenor-wise indicative yield, 9Y-10Y benchmark 6.94% GS 2036",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "fii_net",
       "dial": "liquidity",
-      "value": 1984.41,
-      "prior_value": 1068.2,
-      "direction": 1,
+      "value": 1472.66,
+      "prior_value": 1984.41,
+      "direction": -1,
       "score": 1,
       "weight": 1,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=1984.41 within 0.05",
+        "cross-check nse=1472.66 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market FII/FPI net (buy 15165.96 / sell 13181.55 cr)",
+      "note": "NSE provisional cash market FII/FPI net (buy 14220.8 / sell 12748.14 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "credit_growth",
@@ -596,7 +595,7 @@
       "source_url": "https://www.rbi.org.in/",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=92.09 within 1%",
+        "cross-check yahoo=92.283 within 1%",
         "official source"
       ],
       "note": "FBIL USD/INR reference rate as shown on RBI homepage (dated to its publication day)",
@@ -636,7 +635,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.28099822998047,
+      "value": 106.30400085449219,
       "prior_value": 106.62000274658203,
       "direction": -1,
       "score": null,
@@ -661,52 +660,54 @@
     {
       "indicator": "nifty",
       "dial": "vote",
-      "value": 25666.7,
-      "prior_value": 25900.6,
-      "direction": -1,
-      "score": null,
+      "value": 25660.25,
+      "prior_value": 25666.7,
+      "direction": 0,
+      "score": 0,
       "weight": 1,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
-      "status": "failed",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "status": "verified",
       "checks": [
-        "MISMATCH yahoo=25900.5996 vs 25666.7 (tol ('rel', 0.005))"
+        "cross-check yahoo=25660.25 within 0.5%",
+        "official source"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
-      "diagnostics": "excluded: unverified (validation failed)",
+      "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "nifty_bank",
       "dial": "vote",
-      "value": 63250.95,
-      "prior_value": 64081.75,
-      "direction": -1,
-      "score": null,
+      "value": 63579.75,
+      "prior_value": 63250.95,
+      "direction": 1,
+      "score": 1,
       "weight": 1,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
-      "status": "failed",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "status": "verified",
       "checks": [
-        "MISMATCH yahoo=64081.75 vs 63250.95 (tol ('rel', 0.005))"
+        "cross-check yahoo=63579.75 within 0.5%",
+        "official source"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
-      "diagnostics": "excluded: unverified (validation failed)",
+      "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "breadth_200dma",
@@ -736,53 +737,54 @@
     {
       "indicator": "india_vix",
       "dial": "fragility",
-      "value": 14.58,
-      "prior_value": 14.25,
-      "direction": 1,
-      "score": null,
+      "value": 14.16,
+      "prior_value": 14.58,
+      "direction": -1,
+      "score": 1,
       "weight": 1,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
-      "status": "failed",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "status": "verified",
       "checks": [
-        "MISMATCH yahoo=14.25 vs 14.58 (tol ('rel', 0.02))"
+        "cross-check yahoo=14.1625 within 2%",
+        "official source"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
-      "diagnostics": "excluded: unverified (validation failed)",
+      "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "dii_net",
       "dial": "fragility",
-      "value": -426.36,
-      "prior_value": -2475.95,
+      "value": 1350.49,
+      "prior_value": -426.36,
       "direction": 1,
       "score": 0,
       "weight": 0,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=-426.36 within 0.05",
+        "cross-check nse=1350.49 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market DII net (buy 16890.94 / sell 17317.3 cr)",
+      "note": "NSE provisional cash market DII net (buy 15790.01 / sell 14439.52 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
     },
     {
       "indicator": "capacity_util",
@@ -819,71 +821,72 @@
       "weight": 0,
       "as_of": "2026-10-30",
       "is_stale": true,
-      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-16)",
+      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-17)",
       "source": "manual",
       "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-for-fourth-straight-month-on-oils-climb/articleshow/135361502.cms",
       "status": "stale",
       "checks": [
-        "stale since excluded: stale (period=2026-10-30, expected=2026-12-16)"
+        "stale since excluded: stale (period=2026-10-30, expected=2026-12-17)"
       ],
       "note": "FBIL MIBOR-OIS 1Y as reported by ET; FBIL site is JS-only so not machine-verified. Display only.",
       "source_tier": "news_llm",
       "data_period": "2026-10-30",
       "survey_quarter": null,
-      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-16)",
-      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-16)",
+      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-17)",
+      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-17)",
       "release_date": "2026-10-30"
     },
     {
       "indicator": "nifty_auto",
       "dial": "stage",
-      "value": 28539.8,
-      "prior_value": 28906.65,
+      "value": 28436.25,
+      "prior_value": 28539.8,
       "direction": -1,
-      "score": 0,
+      "score": -1,
       "weight": 0,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
-      "status": "failed",
-      "checks": [
-        "MISMATCH yahoo=28906.6504 vs 28539.8 (tol ('rel', 0.005))"
-      ],
-      "note": "NSE official index close file",
-      "source_tier": "official_primary",
-      "data_period": "2026-12-16",
-      "survey_quarter": null,
-      "diagnostics": "display only",
-      "stale_reason": null,
-      "release_date": "2026-12-16"
-    },
-    {
-      "indicator": "nifty_metal",
-      "dial": "stage",
-      "value": 11647.0,
-      "prior_value": 11640.1,
-      "direction": 0,
-      "score": 0,
-      "weight": 0,
-      "as_of": "2026-12-16",
-      "is_stale": false,
-      "stale_since": null,
-      "source": "nse_archive",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=11640.0996 within 0.5%",
+        "cross-check yahoo=28436.25 within 0.5%",
         "official source"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
-      "data_period": "2026-12-16",
+      "data_period": "2026-12-17",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-17"
+    },
+    {
+      "indicator": "nifty_metal",
+      "dial": "stage",
+      "value": 11590.85,
+      "prior_value": 11647.0,
+      "direction": -1,
+      "score": -1,
+      "weight": 0,
+      "as_of": "2026-12-17",
+      "is_stale": false,
+      "stale_since": null,
+      "source": "nse_archive",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "status": "verified",
+      "checks": [
+        "cross-check yahoo=11590.8496 within 0.5%",
+        "official source"
+      ],
+      "note": "NSE official index close file",
+      "source_tier": "official_primary",
+      "data_period": "2026-12-17",
+      "survey_quarter": null,
+      "diagnostics": "display only",
+      "stale_reason": null,
+      "release_date": "2026-12-17"
     }
   ],
   "missing": [
