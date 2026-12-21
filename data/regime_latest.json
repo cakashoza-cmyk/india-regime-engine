@@ -1,10 +1,10 @@
 {
-  "generated_at_ist": "2026-12-21 17:53 IST",
-  "run_id": "20261221T175233-ed649c",
+  "generated_at_ist": "2026-12-21 22:20 IST",
+  "run_id": "20261221T222005-4ae689",
   "snapshot_date": "2026-12-21",
   "regime_label": "Unclear",
   "sub_label": "emerging",
-  "stage": 0,
+  "stage": 2,
   "scores": {
     "growth": null,
     "inflation": -1,
@@ -12,7 +12,7 @@
     "vote": -1,
     "fragility": -1
   },
-  "tier1_flips": 3,
+  "tier1_flips": 4,
   "tier2_confirmed": false,
   "gap_description": "No macro regime call \u2014 cannot price a gap. STOP.",
   "sizing_recommendation": "[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: STOP \u2014 no regime-driven call (sleeve Unclear; conviction Unclear).",
@@ -65,9 +65,9 @@
       "us10y": "exp",
       "dxy": "unknown",
       "usdinr_ref": "unknown",
-      "india10y": "con",
+      "india10y": "exp",
       "repo_rate": "unknown",
-      "fii_net": "exp"
+      "fii_net": "con"
     },
     "n_indicators": 18,
     "classify_regime": {
@@ -93,7 +93,7 @@
         },
         "all_checks_passed": false,
         "rbi_driver_inflation": true,
-        "rates_biting_signals": 2
+        "rates_biting_signals": 1
       }
     },
     "full_label": "Unclear (emerging) with neutral liquidity (central bank behind curve)",
@@ -104,6 +104,16 @@
       {
         "gate": 1,
         "name": "Rate peak",
+        "passed": true
+      },
+      {
+        "gate": 2,
+        "name": "Credit stabilises",
+        "passed": true
+      },
+      {
+        "gate": 3,
+        "name": "Rate-sensitives bottom",
         "passed": false
       }
     ],
@@ -120,7 +130,7 @@
       },
       {
         "indicator": "india10y",
-        "current_value": 7.2413,
+        "current_value": 7.2277,
         "flip_level": 7.25,
         "flip_direction": "below",
         "is_flipped": true,
@@ -138,16 +148,16 @@
       },
       {
         "indicator": "fii_net",
-        "current_value": 4126.17,
+        "current_value": -9429.67,
         "flip_level": -3000,
         "flip_direction": "below",
-        "is_flipped": false,
+        "is_flipped": true,
         "tier": 1,
         "stale": false
       },
       {
         "indicator": "brent",
-        "current_value": 90.12000274658203,
+        "current_value": 90.11000061035156,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -186,14 +196,15 @@
       "repo_rate",
       "india10y",
       "cpi_headline",
+      "fii_net",
       "brent"
     ],
     "invalidation_status": "triggered",
     "regime_changes": {
       "currency": 0.0,
       "growth": 0.0,
-      "rates": 0.5,
-      "funding_cost": 0.5,
+      "rates": -0.5,
+      "funding_cost": -0.5,
       "credit_growth": 1.0,
       "credit_level": 1.0,
       "credit_direction": 1.0,
@@ -215,7 +226,7 @@
         "impacts": {
           "credit_level": 0.8,
           "asset_quality": 0.0,
-          "rates": -0.2
+          "rates": 0.2
         },
         "verdict": "own",
         "why": "Credit growth level is the biggest mover and it helps this sector (+0.80).",
@@ -223,6 +234,40 @@
           "level_score": 1.0,
           "direction_score": 1.0
         }
+      },
+      {
+        "sector": "REAL_ESTATE",
+        "marginal_driver": "rates",
+        "impact": 0.5,
+        "impacts": {
+          "rates": 0.5,
+          "liquidity": -0.0
+        },
+        "verdict": "own",
+        "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.50)."
+      },
+      {
+        "sector": "NBFC",
+        "marginal_driver": "funding_cost",
+        "impact": 0.5,
+        "impacts": {
+          "funding_cost": 0.5,
+          "liquidity": -0.0
+        },
+        "verdict": "own",
+        "why": "Funding cost is the biggest mover and it helps this sector (+0.50)."
+      },
+      {
+        "sector": "AUTOS",
+        "marginal_driver": "rates",
+        "impact": 0.45,
+        "impacts": {
+          "rates": 0.45,
+          "growth": 0.0,
+          "commodities": -0.0
+        },
+        "verdict": "own",
+        "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.45)."
       },
       {
         "sector": "FMCG",
@@ -238,48 +283,14 @@
       {
         "sector": "IT",
         "marginal_driver": "rates",
-        "impact": 0.05,
+        "impact": -0.05,
         "impacts": {
           "currency": 0.0,
           "growth": 0.0,
-          "rates": 0.05
-        },
-        "verdict": "own",
-        "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.05)."
-      },
-      {
-        "sector": "AUTOS",
-        "marginal_driver": "rates",
-        "impact": -0.45,
-        "impacts": {
-          "rates": -0.45,
-          "growth": 0.0,
-          "commodities": -0.0
+          "rates": -0.05
         },
         "verdict": "avoid",
-        "why": "Rates (repo + 10Y) is the biggest mover and it hurts this sector (-0.45)."
-      },
-      {
-        "sector": "REAL_ESTATE",
-        "marginal_driver": "rates",
-        "impact": -0.5,
-        "impacts": {
-          "rates": -0.5,
-          "liquidity": -0.0
-        },
-        "verdict": "avoid",
-        "why": "Rates (repo + 10Y) is the biggest mover and it hurts this sector (-0.50)."
-      },
-      {
-        "sector": "NBFC",
-        "marginal_driver": "funding_cost",
-        "impact": -0.5,
-        "impacts": {
-          "funding_cost": -0.5,
-          "liquidity": -0.0
-        },
-        "verdict": "avoid",
-        "why": "Funding cost is the biggest mover and it hurts this sector (-0.50)."
+        "why": "Rates (repo + 10Y) is the biggest mover and it hurts this sector (-0.05)."
       }
     ],
     "position": {
@@ -430,7 +441,7 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 90.12000274658203,
+      "value": 90.11000061035156,
       "prior_value": 90.0199966430664,
       "direction": 0,
       "score": null,
@@ -442,7 +453,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=88.08 vs 90.12000274658203 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=88.09 vs 90.11000061035156 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -480,54 +491,54 @@
     {
       "indicator": "india10y",
       "dial": "liquidity",
-      "value": 7.2413,
-      "prior_value": 7.2313,
-      "direction": 1,
-      "score": -1,
+      "value": 7.2277,
+      "prior_value": 7.2413,
+      "direction": -1,
+      "score": 1,
       "weight": 1,
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "is_stale": false,
       "stale_since": null,
       "source": "ccil",
       "source_url": "https://www.ccilindia.com/tenorwise-indicative-yields",
       "status": "verified",
       "checks": [
-        "cross-check tradingeconomics=7.24 within 0.05",
+        "cross-check tradingeconomics=7.26 within 0.05",
         "official source"
       ],
       "note": "CCIL tenor-wise indicative yield, 9Y-10Y benchmark 6.94% GS 2036",
       "source_tier": "official_primary",
-      "data_period": "2026-12-18",
+      "data_period": "2026-12-21",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-21"
     },
     {
       "indicator": "fii_net",
       "dial": "liquidity",
-      "value": 4126.17,
-      "prior_value": 1472.66,
-      "direction": 1,
-      "score": 1,
+      "value": -9429.67,
+      "prior_value": 4126.17,
+      "direction": -1,
+      "score": -1,
       "weight": 1,
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=4126.17 within 0.05",
+        "cross-check nse=-9429.67 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market FII/FPI net (buy 34773.36 / sell 30647.19 cr)",
+      "note": "NSE provisional cash market FII/FPI net (buy 13769.35 / sell 23199.02 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-18",
+      "data_period": "2026-12-21",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-21"
     },
     {
       "indicator": "credit_growth",
@@ -635,7 +646,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.14299774169922,
+      "value": 106.18699645996094,
       "prior_value": 106.29000091552734,
       "direction": 0,
       "score": null,
@@ -763,28 +774,28 @@
     {
       "indicator": "dii_net",
       "dial": "fragility",
-      "value": -150.79,
-      "prior_value": 1350.49,
-      "direction": -1,
+      "value": 7654.64,
+      "prior_value": -150.79,
+      "direction": 1,
       "score": 0,
       "weight": 0,
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_api",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
       "status": "verified",
       "checks": [
-        "cross-check nse=-150.79 within 0.05",
+        "cross-check nse=7654.64 within 0.05",
         "official source"
       ],
-      "note": "NSE provisional cash market DII net (buy 22763.41 / sell 22914.2 cr)",
+      "note": "NSE provisional cash market DII net (buy 21493.93 / sell 13839.29 cr)",
       "source_tier": "official_primary",
-      "data_period": "2026-12-18",
+      "data_period": "2026-12-21",
       "survey_quarter": null,
       "diagnostics": "display only",
       "stale_reason": null,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-21"
     },
     {
       "indicator": "capacity_util",
@@ -821,19 +832,19 @@
       "weight": 0,
       "as_of": "2026-10-30",
       "is_stale": true,
-      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-18)",
+      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-21)",
       "source": "manual",
       "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-for-fourth-straight-month-on-oils-climb/articleshow/135361502.cms",
       "status": "stale",
       "checks": [
-        "stale since excluded: stale (period=2026-10-30, expected=2026-12-18)"
+        "stale since excluded: stale (period=2026-10-30, expected=2026-12-21)"
       ],
       "note": "FBIL MIBOR-OIS 1Y as reported by ET; FBIL site is JS-only so not machine-verified. Display only.",
       "source_tier": "news_llm",
       "data_period": "2026-10-30",
       "survey_quarter": null,
-      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-18)",
-      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-18)",
+      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-21)",
+      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-21)",
       "release_date": "2026-10-30"
     },
     {
@@ -1144,9 +1155,9 @@
     },
     {
       "indicator": "india10y",
-      "source": "Investing.com India 10-Year Bond Yield",
-      "ok": true,
-      "error": "CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden).; CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden)."
+      "source": "ccil/investing",
+      "ok": false,
+      "error": "Investing.com India 10Y failed (HTTPError: HTTP Error 403: Forbidden). india10y left null \u2014 do not invent."
     },
     {
       "indicator": "cpi_headline",
@@ -1192,14 +1203,14 @@
     },
     {
       "indicator": "rbi_stance",
-      "source": "deepseek (cross-check)",
+      "source": "deepseek",
       "ok": true,
-      "error": null
+      "error": "ran within 7 days - skipped (spec 4.4)"
     }
   ],
   "alert": {
     "sent": [],
-    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: STOP \u2014 no regime-driven call (sleeve Unclear; conviction Unclear).",
+    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\nSource failures (stale carried): india10y\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: STOP \u2014 no regime-driven call (sleeve Unclear; conviction Unclear).",
     "note": "skipped: no TELEGRAM_*/SMTP_* secrets"
   }
 }
