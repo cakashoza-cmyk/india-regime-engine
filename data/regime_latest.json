@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-22 01:27 IST",
-  "run_id": "20261222T012617-67b7f6",
+  "generated_at_ist": "2026-12-22 02:52 IST",
+  "run_id": "20261222T025104-124cdb",
   "snapshot_date": "2026-12-21",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -8,7 +8,7 @@
   "scores": {
     "growth": null,
     "inflation": -1,
-    "liquidity": 0,
+    "liquidity": -0.222,
     "vote": null,
     "fragility": -1
   },
@@ -34,7 +34,7 @@
     {
       "indicator": "us10y",
       "rule": "US10Y > 5.5%",
-      "value": 4.98,
+      "value": 5.02,
       "status": "not triggered",
       "note": null
     },
@@ -50,8 +50,8 @@
     "dial_labels": {
       "growth": "Unclear",
       "inflation": "Rising",
-      "liquidity": "Unclear",
-      "liquidity_hard": false
+      "liquidity": "Contracting",
+      "liquidity_hard": true
     },
     "rbi_stance": "tightening",
     "quadrant": "Unclear",
@@ -62,7 +62,7 @@
     "change": "no change",
     "liq_signals": {
       "rbi_stance": "con",
-      "us10y": "exp",
+      "us10y": "con",
       "dxy": "unknown",
       "usdinr_ref": "unknown",
       "india10y": "exp",
@@ -84,7 +84,7 @@
         "margins": {
           "growth": null,
           "inflation": 0.7,
-          "liquidity": -0.3
+          "liquidity": -0.078
         },
         "checks": {
           "growth_pointing": false,
@@ -157,7 +157,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 90.48999786376953,
+        "current_value": 90.69000244140625,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -184,7 +184,7 @@
       },
       {
         "indicator": "us10y",
-        "current_value": 4.98,
+        "current_value": 5.02,
         "flip_level": 5.5,
         "flip_direction": "above",
         "is_flipped": false,
@@ -209,7 +209,7 @@
       "credit_level": 1.0,
       "credit_direction": 1.0,
       "asset_quality": 0.0,
-      "liquidity": 0.0,
+      "liquidity": -0.222,
       "commodities": 1.0,
       "inflation": 1.0,
       "risk_off": 1.0
@@ -241,7 +241,7 @@
         "impact": 0.5,
         "impacts": {
           "rates": 0.5,
-          "liquidity": -0.0
+          "liquidity": 0.155
         },
         "verdict": "own",
         "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.50)."
@@ -252,7 +252,7 @@
         "impact": 0.5,
         "impacts": {
           "funding_cost": 0.5,
-          "liquidity": -0.0
+          "liquidity": 0.178
         },
         "verdict": "own",
         "why": "Funding cost is the biggest mover and it helps this sector (+0.50)."
@@ -441,7 +441,7 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 90.48999786376953,
+      "value": 90.69000244140625,
       "prior_value": 90.0199966430664,
       "direction": 1,
       "score": null,
@@ -453,7 +453,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=88.52 vs 90.48999786376953 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=88.67 vs 90.69000244140625 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -620,33 +620,33 @@
     {
       "indicator": "us10y",
       "dial": "liquidity",
-      "value": 4.98,
-      "prior_value": 4.99,
-      "direction": -1,
-      "score": 1,
+      "value": 5.02,
+      "prior_value": 4.98,
+      "direction": 1,
+      "score": -1,
       "weight": 1,
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "is_stale": false,
       "stale_since": null,
       "source": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=4.979 within 0.06",
+        "cross-check yahoo=5.01 within 0.06",
         "official source"
       ],
       "note": "US Treasury daily par yield curve, 10 Yr",
       "source_tier": "official_primary",
-      "data_period": "2026-12-18",
+      "data_period": "2026-12-21",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-21"
     },
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.18199920654297,
+      "value": 106.21299743652344,
       "prior_value": 106.29000091552734,
       "direction": 0,
       "score": null,
@@ -1149,9 +1149,9 @@
     },
     {
       "indicator": "india10y",
-      "source": "Investing.com India 10-Year Bond Yield",
-      "ok": true,
-      "error": "CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden).; CCIL tenorwise failed (HTTPError: HTTP Error 403: Forbidden)."
+      "source": "ccil/investing",
+      "ok": false,
+      "error": "Investing.com India 10Y failed (HTTPError: HTTP Error 403: Forbidden). india10y left null \u2014 do not invent."
     },
     {
       "indicator": "cpi_headline",
@@ -1198,7 +1198,7 @@
   ],
   "alert": {
     "sent": [],
-    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: STOP \u2014 no regime-driven call (sleeve Unclear; conviction Unclear).",
+    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\nSource failures (stale carried): india10y\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: STOP \u2014 no regime-driven call (sleeve Unclear; conviction Unclear).",
     "note": "skipped: no TELEGRAM_*/SMTP_* secrets"
   }
 }
