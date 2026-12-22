@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-22 20:27 IST",
-  "run_id": "20261222T202704-13c2f9",
+  "generated_at_ist": "2026-12-22 23:13 IST",
+  "run_id": "20261222T231231-e7f400",
   "snapshot_date": "2026-12-22",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -147,7 +147,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 92.83999633789062,
+        "current_value": 93.56999969482422,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -429,7 +429,7 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 92.83999633789062,
+      "value": 93.56999969482422,
       "prior_value": 90.61000061035156,
       "direction": 1,
       "score": null,
@@ -441,7 +441,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=90.8 vs 92.83999633789062 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=91.18 vs 93.56999969482422 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -634,7 +634,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.08100128173828,
+      "value": 106.15899658203125,
       "prior_value": 106.16000366210938,
       "direction": 0,
       "score": null,
