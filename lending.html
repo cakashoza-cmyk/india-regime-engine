@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lending Radar: is it OK to lend here?</title>
+<title>Lending Radar — Industry &amp; Credit Briefing</title>
 <meta name="robots" content="noindex">
 <style>
-:root{--bg:#f4f6fa;--card:#fff;--ink:#0f172a;--mut:#64748b;--line:#e2e8f0;--ok:#15803d;--okb:#dcfce7;--ca:#b45309;--cab:#fef3c7;--av:#b91c1c;--avb:#fee2e2;--un:#475569;--unb:#e2e8f0;--acc:#2563eb}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:14px 14px 40px}
-h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mut);font-size:13px;margin:0 0 12px}
+:root{--bg:#f4f6fa;--card:#fff;--ink:#0f172a;--mut:#64748b;--line:#e2e8f0;--acc:#2563eb;--up:#15803d;--dn:#b91c1c;--warn:#b45309;--warnb:#fffbeb;--warnl:#fde68a;--info:#1e40af;--infob:#dbeafe}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:780px;margin:0 auto;padding:14px 14px 44px}
+h1{font-size:21px;margin:6px 0 3px;letter-spacing:-.2px}.sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .pick{display:grid;gap:10px;grid-template-columns:1fr;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
 @media(min-width:640px){.pick{grid-template-columns:1fr 1fr 1.4fr}}
 label{font-size:12px;color:var(--mut);display:block;margin-bottom:4px;font-weight:600;text-transform:uppercase;letter-spacing:.4px}
@@ -13,223 +13,454 @@ select,input{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--li
 select:focus,input:focus{outline:2px solid var(--acc);border-color:transparent}
 .cb{position:relative}.lb{position:absolute;left:0;right:0;top:100%;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:10px;max-height:320px;overflow:auto;z-index:20;box-shadow:0 12px 30px #0f172a22;display:none}
 .lb.open{display:block}.lb div{padding:9px 12px;cursor:pointer;font-size:14px}.lb div:hover,.lb div.act{background:#eff6ff}.lb .g{font-size:11px;color:var(--mut);text-transform:uppercase;font-weight:700;cursor:default;background:#f8fafc}.lb .hub::after{content:" · local hub";color:var(--acc);font-size:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px;box-shadow:0 1px 2px #0f172a0d}
-.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.badge{font-weight:750;font-size:15px;padding:7px 14px;border-radius:999px}.ok{background:var(--okb);color:var(--ok)}.caution{background:var(--cab);color:var(--ca)}.avoid{background:var(--avb);color:var(--av)}.unknown{background:var(--unb);color:var(--un)}.pxy{background:repeating-linear-gradient(45deg,#e2e8f0 0 6px,#f8fafc 6px 12px);color:#334155;border:1px dashed #94a3b8}.dlr{background:#ccfbf1;color:#115e59}.bas{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:8px}.bas.l{background:#dbeafe;color:#1e40af}.bas.h{background:#dcfce7;color:#166534}.bas.p{background:#f1f5f9;color:#475569;border:1px dashed #94a3b8}.bas.d{background:#ccfbf1;color:#115e59}
-.score{font-size:28px;font-weight:750}.score small{font-size:13px;color:var(--mut);font-weight:500}
-.head{font-size:17px;font-weight:600;margin:10px 0 4px}.meta{color:var(--mut);font-size:12.5px}
-h3{font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);margin:18px 0 6px}
-ul,ol{margin:0;padding-left:20px}li{margin:4px 0}a{color:var(--acc)}
-.pill{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:999px;background:#eef2ff;color:#3730a3;margin-left:6px;vertical-align:middle;text-transform:none;letter-spacing:0;font-weight:600}
-.proxy{background:#fff7ed;color:#9a3412}.conf.high{background:#dcfce7;color:#166534}.conf.med{background:#fef9c3;color:#854d0e}.conf.low{background:#fee2e2;color:#991b1b}.tent .vp,.tent .badge{opacity:.6;border:2px dashed #64748b}.note{background:#f8fafc;border-left:3px solid var(--line);padding:8px 10px;border-radius:6px;font-size:13.5px;color:#334155;margin-top:8px}
-details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:600;font-size:14px}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
-.spark{display:flex;align-items:flex-end;gap:3px;height:46px;margin:6px 0}.spark i{flex:1;background:#93c5fd;border-radius:3px 3px 0 0;position:relative}.spark i.neg{background:#fca5a5}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;box-shadow:0 1px 2px #0f172a0d}
+.ctitle{font-weight:750;font-size:18px;margin-bottom:6px;line-height:1.3}.ctitle span{color:var(--mut);font-weight:500}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{display:inline-block;font-size:11.5px;font-weight:650;padding:3px 10px;border-radius:999px;background:#f1f5f9;color:#334155}
+.tag.hub{background:var(--infob);color:var(--info)}.tag.dlr{background:#ccfbf1;color:#115e59}.tag.pxy{background:#f8fafc;color:#475569;border:1px dashed #94a3b8}
+.meta{color:var(--mut);font-size:12.5px}
+ul,ol{margin:0;padding-left:20px}li{margin:5px 0}a{color:var(--acc)}
+.cs{border-top:1px solid var(--line);padding:14px 0 6px}.cs h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:var(--ink);font-size:14.5px;font-weight:700;text-transform:none;letter-spacing:0}
+.cs h3 span{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#0f172a;color:#fff;font-size:12px;flex-shrink:0}
+.cs p{margin:0 0 8px}.cs ul{margin:0 0 10px}.cs .src{font-size:12px;color:var(--mut)}.cs .src a{color:var(--acc)}
+.nd{color:#475569;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13.5px}
+.sh{font-weight:650;font-size:13px;color:#334155;text-transform:uppercase;letter-spacing:.35px;margin:10px 0 6px!important}
+.sh:first-of-type{margin-top:2px!important}
+.sig{list-style:none;padding-left:0}.sig li{padding-left:18px;position:relative}.sig li i{position:absolute;left:0;top:3px;font-style:normal;font-size:11px}
+.up{color:var(--up)}.dn{color:var(--dn)}.nt{color:var(--mut)}
+.stale-tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:999px;background:#f1f5f9;color:#64748b;margin-left:5px;vertical-align:middle}
+.kpi-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin:0 0 10px}
+.kpi{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.kpi .kl{font-size:11.5px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.3px}
+.kpi .kv{font-size:16px;font-weight:750;color:var(--ink);margin:2px 0}.kpi .ks{font-size:11.5px;color:var(--mut)}
+.news{background:var(--warnb);border:1px solid var(--warnl);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:13.5px}.news ul{margin:6px 0 0}.news li.stale,.news li.stale a{color:#94a3b8}
+.sens{background:#f8fafc;border-left:3px solid #94a3b8;padding:8px 11px;border-radius:6px;font-size:13.5px;color:#334155;margin-top:8px}
+.checks li{margin:6px 0}
+.upd{color:var(--mut);font-size:12px;margin:12px 0 0;border-top:1px solid var(--line);padding-top:9px}
 .foot{color:var(--mut);font-size:12px;margin-top:18px}.empty{color:var(--mut);text-align:center;padding:30px 10px}
-.spin{display:inline-block;width:12px;height:12px;border:2px solid #f5a623;border-right-color:transparent;border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:-2px}@keyframes sp{to{transform:rotate(360deg)}}
-#mapwrap{position:relative;background:linear-gradient(180deg,#0b1220,#111a2e);border-radius:18px;padding:10px 10px 6px;margin:6px 0 14px;box-shadow:0 10px 30px #0003}
+.maph{font-size:15px;margin:22px 0 8px;color:var(--mut)}
+#mapwrap{position:relative;background:linear-gradient(180deg,#0b1220,#111a2e);border-radius:18px;padding:10px 10px 8px;margin:6px 0 14px;box-shadow:0 10px 30px #0003}
 #mapbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}#mapbar select{flex:1;min-width:180px;font:inherit;padding:9px 10px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#e2e8f0}
 #mapbar button{font:inherit;font-size:13px;padding:8px 12px;border-radius:999px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;cursor:pointer}
-#imap{width:100%;height:auto;max-height:72vh;display:block;touch-action:manipulation}#imap path{vector-effect:non-scaling-stroke;stroke:#0b1220;stroke-width:.7;cursor:pointer;transition:fill .5s,opacity .3s}
-#imap path:hover,#imap path.on{stroke:#fff;stroke-width:1.4}#imap path.dim{opacity:.35}#imap circle{vector-effect:non-scaling-stroke;stroke:#0b1220;stroke-width:1.2;cursor:pointer;transition:fill .4s,r .3s}#imap circle.on{stroke:#fff;stroke-width:2.5}
-#mtip{position:absolute;pointer-events:none;background:#0f172aee;color:#e2e8f0;border:1px solid #334155;border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.35;opacity:0;transition:opacity .15s;max-width:230px;z-index:5}
-.mleg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#cbd5e1;padding:4px 2px}.mleg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.mleg .q{cursor:help;border-bottom:1px dotted #94a3b8}.msrc{font-size:10.5px;color:#64748b;padding:0 2px 2px}
+#imap{width:100%;height:auto;max-height:72vh;display:block;touch-action:manipulation}#imap path{vector-effect:non-scaling-stroke;stroke:#0b1220;stroke-width:.7;cursor:pointer;transition:fill .4s,opacity .3s}
+#imap path:hover,#imap path.on{stroke:#fff;stroke-width:1.4}#imap path.dim{opacity:.35}#imap circle{vector-effect:non-scaling-stroke;stroke:#0b1220;stroke-width:1.2;cursor:pointer;transition:fill .3s,r .3s}#imap circle.on{stroke:#fff;stroke-width:2.5}
+#mtip{position:absolute;pointer-events:none;background:#0f172aee;color:#e2e8f0;border:1px solid #334155;border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.4;opacity:0;transition:opacity .15s;max-width:250px;z-index:5}
+.mleg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#cbd5e1;padding:6px 2px 4px}.mleg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.msrc{font-size:10.5px;color:#64748b;padding:0 2px 2px}
 .fb select,.fb input[name=employee_id],.fb textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;font:inherit;padding:9px 10px;border-radius:10px;border:1px solid #cbd5e1;background:#fff}
-.fbrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.fbrow label,.fb label{font-size:13px;font-weight:600;color:#334155}
+.fbrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.fbrow label,.fb label{font-size:13px;font-weight:600;color:#334155;text-transform:none;letter-spacing:0}
 .fbscale{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.fbscale label{position:relative}.fbscale input{position:absolute;opacity:0}
 .fbscale span{display:block;text-align:center;padding:9px 0;border-radius:8px;border:1px solid #cbd5e1;font-weight:700;cursor:pointer;background:#f8fafc}
-.fbscale input:checked+span{background:#2563eb;color:#fff;border-color:#2563eb}.fbwarn{color:#b45309;font-size:12.5px;font-weight:600;margin:8px 0}
+.fbscale input:checked+span{background:#2563eb;color:#fff;border-color:#2563eb}.fbwarn{color:var(--warn);font-size:12.5px;font-weight:600;margin:8px 0}
 .fbbtn{font:inherit;font-weight:700;background:#0f172a;color:#fff;border:0;border-radius:999px;padding:10px 20px;cursor:pointer}.fbbtn:disabled{opacity:.5}
 @media(max-width:480px){.fbrow{grid-template-columns:1fr}.fbscale span{padding:8px 0;font-size:13px}}
-.simple .ctitle{font-weight:700;font-size:16px;margin-bottom:4px}.simple .ctitle span{color:var(--mut);font-weight:500}
-.cs{border-top:1px solid var(--line);padding:12px 0 4px}.cs h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;color:var(--ink);font-size:14px}.cs h3 span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#0f172a;color:#fff;font-size:12px}
-.cs p{margin:0 0 8px}.cs ul{margin:0 0 8px}.cs .src{font-size:12px;color:var(--mut)}.cs .src a{color:var(--acc)}.nd{color:#64748b;background:#f1f5f9;border-radius:8px;padding:8px 10px;font-size:13.5px}
-.why{list-style:none;padding-left:0}.why li{padding-left:20px;position:relative}.cs i{font-style:normal;font-size:11px;margin-right:6px}.why li i{position:absolute;left:0;top:3px}.up{color:var(--ok)}.dn{color:var(--av)}.nt{color:var(--mut)}
-.news{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:8px 10px;margin-top:6px;font-size:13.5px}.news ul{margin:6px 0 0}.news li.stale,.news li.stale a{color:#94a3b8}.sh{font-weight:650;font-size:13.5px;margin:6px 0 4px!important}
-.maph{font-size:15px;margin:22px 0 8px;color:var(--mut)}
-.upd{color:var(--mut);font-size:12px;margin:10px 0 0;border-top:1px solid var(--line);padding-top:8px}
 </style></head><body>
 <main>
-<h1>Lending Radar</h1><p class="sub">Pick a state, a city and an industry. You get one card: what the business is, how it makes money, our view, why, and what to monitor. A decision aid, not a substitute for credit judgment. Internal use only.</p>
+<h1>Lending Radar</h1>
+<p class="sub">Pick a state, a city and an industry. One plain-English credit briefing: how the industry works and makes money, latest developments, key risks to watch, and what to check with the borrower. Decision aid, not a substitute for credit judgment.</p>
 <div class="pick">
  <div><label for="st">State</label><select id="st"></select></div>
  <div><label for="ct">City</label><select id="ct"></select></div>
  <div class="cb"><label for="ind">Industry</label><input id="ind" placeholder="Search industry…" autocomplete="off" role="combobox" aria-expanded="false"><div class="lb" id="lb" role="listbox"></div></div>
 </div>
 <div id="result"><div class="card empty">Loading…</div></div>
-<h2 class="maph">Or tap the map</h2>
-<div id="mapwrap"><div id="mapbar"><select id="mind" aria-label="Colour map by industry"><option value="">All industries (state average)</option></select><button id="mreset" type="button">India view</button></div>
-<svg id="imap" viewBox="0 0 600 640" role="img" aria-label="India lending stance map"><defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#475569"/><line x1="0" y1="0" x2="0" y2="5" stroke="#94a3b8" stroke-width="2"/></pattern></defs><g id="gst"></g><g id="gct"></g></svg><div id="mtip"></div>
-<div class="mleg"><span>Our view:</span><span><i style="background:#22c55e"></i>OK to lend</span><span><i style="background:#f59e0b"></i>Caution</span><span><i style="background:#ef4444"></i>Avoid</span><span><i style="background:#475569"></i>No data</span><span><i style="background:repeating-linear-gradient(45deg,#475569 0 2px,#94a3b8 2px 4px)"></i>Not scored (no own data)</span><span><i style="background:#14b8a6"></i>Not scored: judge each borrower</span><span><i style="background:none;border:2px solid #7dd3fc;border-radius:50%"></i>Cut by local news</span><span class="q" title="All industries: each state's colour is the simple average of its industry scores in radar.json (national score plus a state adjustment capped at ±10 points), banded OK at or above 65, Avoid below 45. With an industry chosen, the state takes that industry's call. Fetched notes override: their news-adjusted call replaces the base call for that city and industry; for averages a downgraded pair counts at most 64 (Caution) or 44 (Avoid), and a state takes the worst of its base call and its city notes. Proxy, not assessed (hatched): the industry has no own data series, no local note and is not a hub there, so the parent-sector score is not shown as a colour and is left out of averages. Dealer (teal): administered-margin dealers such as fuel stations are judged borrower by borrower, not on the generic retail score. City dots: average of the city's hub-industry scores (or the chosen industry if it is a hub there).">How colours work ⓘ</span></div>
-<div class="msrc">Boundaries: DataMeet India states (MIT licence; J&amp;K incl. Ladakh shown as one polygon, per Government of India's external boundary). City positions: GeoNames (CC BY 4.0). Tap a state, then a city dot, to open its card.</div></div>
+<h2 class="maph">Or pick on the map</h2>
+<div id="mapwrap">
+ <div id="mapbar"><select id="mind" aria-label="Highlight hubs for an industry"><option value="">All covered industrial clusters</option></select><button id="mreset" type="button">India view</button></div>
+ <svg id="imap" viewBox="0 0 600 640" role="img" aria-label="India industrial cluster map"><g id="gst"></g><g id="gct"></g></svg>
+ <div id="mtip"></div>
+ <div class="mleg">
+  <span><i style="background:#2563eb"></i>Major cluster state / selected hub</span>
+  <span><i style="background:#334155"></i>Covered state</span>
+  <span><i style="background:#38bdf8;border-radius:50%"></i>Cluster with local profile</span>
+  <span><i style="background:#93c5fd;border-radius:50%"></i>Other covered city</span>
+  <span><i style="background:none;border:2px solid #fbbf24;border-radius:50%"></i>Recent local news</span>
+ </div>
+ <div class="msrc">Boundaries: DataMeet India states (MIT licence; J&amp;K incl. Ladakh shown as one polygon, per Government of India's external boundary). City positions: GeoNames (CC BY 4.0). Tap a state, then a city dot, to open its briefing.</div>
+</div>
 <p class="foot" id="foot"></p>
 </main>
 <script src="assets/nav.js"></script>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const LBL={ok:'OK to lend',caution:'Caution',avoid:'Avoid',proxy:'Not scored (no own data)',dealer:'Not scored: judge each borrower'};
 const DEALER={fuel_stations:1,fertiliser:1};
-const FERT_CHECKS=['Subsidy receivable ageing from the Department of Fertilisers (days outstanding)','Company / co-op parent support and rating of the manufacturer or principal','Dealer: authorisation and point-of-sale (iFMS/PoS) sales record vs stock','Debtors to farmers and retailers over 90 days','Seasonal stock build-up (kharif/rabi) vs sanctioned drawing power'];
-const DEALER_CHECKS=['Last 12 months throughput (KL/month) vs breakeven for this outlet','OMC / principal dealer statements and dealership agreement validity','Fleet and trade debtors over 60 days, and concentration in a few fleet accounts','Remaining lease or land tenure vs loan tenor','New competing outlets opened or approved within 5 km'];
+const FERT_CHECKS=[
+ 'Subsidy receivable ageing from the Department of Fertilisers (days outstanding)',
+ 'Company or co-op parent support and external rating of the manufacturer or principal',
+ 'Dealer authorisation and point-of-sale (iFMS/PoS) sales record reconciled against physical stock',
+ 'Debtors to farmers and retailers over 90 days',
+ 'Seasonal stock build-up (kharif/rabi) against sanctioned drawing power'
+];
+const DEALER_CHECKS=[
+ 'Last 12 months throughput (KL/month) versus breakeven for this outlet',
+ 'OMC / principal dealer statements and dealership agreement validity',
+ 'Fleet and trade debtors over 60 days, and concentration in a few fleet accounts',
+ 'Remaining lease or land tenure versus loan tenor',
+ 'New competing outlets opened or approved within 5 km'
+];
+const DEALER_RISKS=[
+ 'Monthly throughput falling below outlet breakeven due to highway diversion or nearby competition',
+ 'Rising fleet or credit-customer debtors over 60 days tying up working capital',
+ 'Land lease or dealership agreement expiring before the proposed loan tenor',
+ 'Unreconciled stock evaporation, pump downtime, or principal-company supply disruption'
+];
+const FERT_RISKS=[
+ 'Delays in Department of Fertilisers subsidy payouts stretching working-capital cycles',
+ 'Delayed or uneven monsoon hitting kharif/rabi off-take and leaving unsold seasonal stock',
+ 'High credit sales to farmers or sub-dealers past 90 days',
+ 'Changes in nutrient-based subsidy (NBS) rates or principal-company dealer margins'
+];
 const isPx=i=>IND[i]&&IND[i].mapping!='direct';
 const misOf=i=>IND[i]&&(IND[i].series_misfit||(D.sectors[IND[i].parent]||{}).misfit)||'';
-function restate(st,i,n){if(!n||!IND[i])return n;const x={...n},o=[n.call,n.score];if(DEALER[i]){x.call='dealer';x.score=null}else if(misOf(i)){x.call='proxy';x.score=null}else{const e=D.calls[st+'|'+IND[i].parent];const b=e&&e[1]!=null?(e[0]||band(e[1])):null;x.base_call=b;x.score=e?e[1]:null;x.call=(b=='ok'&&(n.nudged_by_news||n.news_direction=='Worse'))?'caution':b;x.nudged_by_news=x.call!=b}if(x.call!==o[0]||x.score!==o[1])x.restated={call:o[0],score:o[1]};return x}
-function basisOf(st,ct,i){if(DEALER[i])return 'dealer';if(misOf(i))return 'proxy';if(OV[`${st}|${ct}|${i}`]||NOTES[`${st}_${ct}_${i}`])return 'local';if(isPx(i)&&!(CITY[ct]?.hubs||[]).includes(i))return 'proxy';return 'hub'}
-const BASL={local:['l','Local assessment'],hub:['h','Hub, official data'],proxy:['p','Proxy, not assessed'],dealer:['d','Dealer: borrower-specific, not scored']};
-let FB={};
-function confOf(st,ct,i,score){const b=basisOf(st,ct,i);if(b=='proxy'||b=='dealer'||score==null)return null;const sec=D.sectors[IND[i].parent]||{drivers:[]};const dv=sec.drivers.filter(d=>d.st=='verified'&&d.s!=null&&!/Brent|Repo |^Regime/.test(d.t));const stale=sec.drivers.some(d=>d.st=='stale');let p=0,why=[];
- p+=dv.length>=3?2:dv.length==2?1:0;why.push(dv.length+' verified sector series');if(b=='local'||IND[i].mapping=='direct'){p+=1}else why.push('parent-sector data');if(stale){p-=1;why.push('some data stale')}
- const m=Math.min(Math.abs(score-D.geo.ok_at_or_above),Math.abs(score-D.geo.avoid_below));if(m>=8)p+=1;else{p-=1;why.push('score within '+m+' of a cut-off')}
- const f=FB[`${st}|${ct}|${i}`];if(f&&f.n>=5){const r=f.agree/f.n;if(r>=0.6){p+=1;why.push(f.n+' banker views, mostly agree')}else if(r<0.4){p-=2;why.push(f.n+' banker views, mostly disagree')}}else why.push('fewer than 5 banker views');
- const lv=p>=4?'high':p>=2?'med':'low';return {lv,why:why.join('; ')}}
-const confBadge=c=>c?`<span class="bas conf ${c.lv}" title="${esc(c.why)}">Confidence: ${c.lv=='med'?'medium':c.lv}${c.lv=='low'?' · tentative':''}</span>`:'';
-const basBadge=b=>`<span class="bas ${BASL[b][0]}">Basis: ${BASL[b][1]}</span>`;let D,NOTES={},FCFG=null,V4={},B={},IND={},CITY={},sel={st:'',ct:'',ind:''};
+let D,CARDS=null,FCFG=null,IND={},CITY={},sel={st:'',ct:'',ind:''};
+const SC={};
 const qp=new URLSearchParams(location.search);
-Promise.all([fetch('data/radar.json?'+Date.now()).then(r=>r.json()),fetch('data/cards/common.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),fetch('data/fetch_config.json?'+Date.now()).then(r=>r.json()).catch(()=>({}))]).then(([d,c,fc])=>{D=d;CARDS=c;FCFG=fc;if(fc&&fc.worker_url)fetch(fc.worker_url+'/fbcounts').then(r=>r.ok?r.json():{}).then(j=>{FB=j||{}}).catch(()=>{});init()});
-function init(){D.industries.forEach(i=>IND[i.id]=i);D.cities.forEach(c=>CITY[c.id]=c);
+
+Promise.all([
+ fetch('data/radar.json?'+Date.now()).then(r=>r.json()),
+ fetch('data/cards/common.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),
+ fetch('data/fetch_config.json?'+Date.now()).then(r=>r.json()).catch(()=>({}))
+]).then(([d,c,fc])=>{D=d;CARDS=c;FCFG=fc;init()});
+
+function init(){
+ D.industries.forEach(i=>IND[i.id]=i);
+ D.cities.forEach(c=>CITY[c.id]=c);
  const sts=Object.entries(D.states).filter(([k])=>D.cities.some(c=>c.state==k)).sort((a,b)=>a[1].name.localeCompare(b[1].name));
  $('#st').innerHTML=sts.map(([k,v])=>`<option value="${k}">${esc(v.name)}</option>`).join('');
- sel.st=qp.get('state')&&D.states[qp.get('state')]?qp.get('state'):'GJ';$('#st').value=sel.st;fillCities(qp.get('city'));
- sel.ind=IND[qp.get('ind')]?qp.get('ind'):(CITY[sel.ct]?.hubs[0]||'');$('#ind').value=IND[sel.ind]?.name||'';
- $('#st').onchange=()=>{sel.st=$('#st').value;fillCities();if(!CITY[sel.ct]?.hubs.includes(sel.ind)){}render()};
+ sel.st=qp.get('state')&&D.states[qp.get('state')]?qp.get('state'):'GJ';
+ $('#st').value=sel.st;
+ fillCities(qp.get('city'));
+ sel.ind=IND[qp.get('ind')]?qp.get('ind'):(CITY[sel.ct]?.hubs[0]||'');
+ $('#ind').value=IND[sel.ind]?.name||'';
+ $('#st').onchange=()=>{sel.st=$('#st').value;fillCities();render()};
  $('#ct').onchange=()=>{sel.ct=$('#ct').value;render()};
  const inp=$('#ind'),lb=$('#lb');let act=-1;
- const list=()=>{const q=inp.value.toLowerCase().trim(),hubs=sel.ct?CITY[sel.ct].hubs:[];const m=D.industries.filter(i=>!q||(i.name+' '+i.group+' '+(i.nic||'')).toLowerCase().includes(q)||(IND[sel.ind]&&inp.value==IND[sel.ind].name));
-  const hub=m.filter(i=>hubs.includes(i.id)),rest=m.filter(i=>!hubs.includes(i.id));let h='';
+ const list=()=>{
+  const q=inp.value.toLowerCase().trim(),hubs=sel.ct?CITY[sel.ct].hubs:[];
+  const m=D.industries.filter(i=>!q||(i.name+' '+i.group+' '+(i.nic||'')).toLowerCase().includes(q)||(IND[sel.ind]&&inp.value==IND[sel.ind].name));
+  const hub=m.filter(i=>hubs.includes(i.id)),rest=m.filter(i=>!hubs.includes(i.id));
+  let h='';
   if(hub.length)h+=`<div class="g">Main industries in ${esc(CITY[sel.ct].name)}</div>`+hub.map(i=>`<div data-id="${i.id}" class="hub" role="option">${esc(i.name)}</div>`).join('');
-  const gs=[...new Set(rest.map(i=>i.group))];gs.forEach(g=>{h+=`<div class="g">${esc(g)}</div>`+rest.filter(i=>i.group==g).map(i=>`<div data-id="${i.id}" role="option">${esc(i.name)}</div>`).join('')});
-  lb.innerHTML=h||'<div class="g">No match</div>';lb.classList.add('open');inp.setAttribute('aria-expanded','true');act=-1};
+  const gs=[...new Set(rest.map(i=>i.group))];
+  gs.forEach(g=>{h+=`<div class="g">${esc(g)}</div>`+rest.filter(i=>i.group==g).map(i=>`<div data-id="${i.id}" role="option">${esc(i.name)}</div>`).join('')});
+  lb.innerHTML=h||'<div class="g">No match</div>';lb.classList.add('open');inp.setAttribute('aria-expanded','true');act=-1;
+ };
  inp.onfocus=()=>{inp.select();list()};inp.oninput=list;
- inp.onkeydown=e=>{const o=[...lb.querySelectorAll('[data-id]')];if(e.key=='ArrowDown'||e.key=='ArrowUp'){act=Math.max(0,Math.min(o.length-1,act+(e.key=='ArrowDown'?1:-1)));o.forEach((x,i)=>x.classList.toggle('act',i==act));o[act]?.scrollIntoView({block:'nearest'});e.preventDefault()}if(e.key=='Enter'&&o[Math.max(act,0)]){pick(o[Math.max(act,0)].dataset.id)}if(e.key=='Escape')close()};
+ inp.onkeydown=e=>{
+  const o=[...lb.querySelectorAll('[data-id]')];
+  if(e.key=='ArrowDown'||e.key=='ArrowUp'){act=Math.max(0,Math.min(o.length-1,act+(e.key=='ArrowDown'?1:-1)));o.forEach((x,i)=>x.classList.toggle('act',i==act));o[act]?.scrollIntoView({block:'nearest'});e.preventDefault()}
+  if(e.key=='Enter'&&o[Math.max(act,0)]){pick(o[Math.max(act,0)].dataset.id)}
+  if(e.key=='Escape')close();
+ };
  lb.onmousedown=e=>{const t=e.target.closest('[data-id]');if(t){e.preventDefault();pick(t.dataset.id)}};
  inp.onblur=()=>setTimeout(close,120);
  function pick(id){sel.ind=id;inp.value=IND[id].name;close();inp.blur();render()}
  function close(){lb.classList.remove('open');inp.setAttribute('aria-expanded','false');if(IND[sel.ind])inp.value=IND[sel.ind].name}
- $('#foot').innerHTML=`Data refreshed ${esc(D.generated_at_ist)}. ${esc(D.disclaimer)} Our view uses only official figures, each linked with its date; local news can only make a view more cautious. How this works: <a href="methodology.html">methodology</a> · <a href="audit.html">data audit</a>.`;
- render();initMap()}
+ $('#foot').innerHTML=`Data refreshed ${esc(D.generated_at_ist)}. ${esc(D.disclaimer)} Official figures are linked with their dates; local news is unverified context. <a href="methodology.html">Data sources &amp; methodology</a> · <a href="audit.html">Data audit</a>.`;
+ render();initMap();
+}
 
 // ---------- banker feedback (stored by the Worker) ----------
-function fbBox(n,ind,ct){if(!FCFG||!FCFG.worker_url)return '';const ai=n.call||'';return `<div class="card fb" id="fbc" style="margin-top:12px">
- <h3 style="margin:0 0 4px">Does this match your local credit view?</h3>
- <p class="meta" style="margin:0 0 10px">AI stance here: <b>${esc(LBL[ai]||'—')}</b>${n.score!=null?' · score '+esc(n.score):''}. Your answer goes to the credit team's report.</p>
- <form id="fbf" novalidate>
- <div class="meta" style="margin-bottom:4px">1 = AI matches the local credit view · 10 = AI does not match</div>
- <div class="fbscale">${[...Array(10)].map((_,i)=>`<label><input type="radio" name="rating" value="${i+1}"><span>${i+1}</span></label>`).join('')}</div>
- <div class="fbrow"><label>Your view<select name="user_view"><option value="">Choose…</option><option value="ok">OK to lend</option><option value="caution">Caution</option><option value="avoid">Avoid</option></select></label>
- <label>Employee ID<input name="employee_id" maxlength="12" autocomplete="off" placeholder="e.g. E12345" pattern="[A-Za-z0-9]{3,12}"></label></div>
- <label style="display:block;margin-top:8px">Comment (optional)<textarea name="comment" maxlength="300" rows="2" placeholder="Short reason, no customer details"></textarea></label>
- <p class="fbwarn">⚠️ Do not enter customer names or account details.</p>
- <button type="submit" class="fbbtn">Submit feedback</button> <span class="meta" id="fbmsg"></span></form></div>`}
-document.addEventListener('submit',async e=>{if(e.target.id!=='fbf')return;e.preventDefault();const f=new FormData(e.target),m=$('#fbmsg'),n=CUR||{};
+function fbBox(){
+ if(!FCFG||!FCFG.worker_url)return '';
+ return `<div class="card fb" id="fbc" style="margin-top:12px">
+  <h3 style="margin:0 0 4px;font-size:14.5px">Does this briefing match ground reality?</h3>
+  <p class="meta" style="margin:0 0 10px">Rate how accurate and useful this briefing is for your local market. Your input goes to the credit team's report.</p>
+  <form id="fbf" novalidate>
+  <div class="meta" style="margin-bottom:4px">1 = matches ground reality well · 10 = misses key local facts</div>
+  <div class="fbscale">${[...Array(10)].map((_,i)=>`<label><input type="radio" name="rating" value="${i+1}"><span>${i+1}</span></label>`).join('')}</div>
+  <div class="fbrow"><label>Ground conditions you see<select name="user_view"><option value="">Choose…</option><option value="ok">Healthy / normal conditions</option><option value="caution">Mixed / watch closely</option><option value="avoid">Under visible stress</option></select></label>
+  <label>Employee ID<input name="employee_id" maxlength="12" autocomplete="off" placeholder="e.g. E12345" pattern="[A-Za-z0-9]{3,12}"></label></div>
+  <label style="display:block;margin-top:8px">Local observation (optional)<textarea name="comment" maxlength="300" rows="2" placeholder="What changed on the ground? No customer details."></textarea></label>
+  <p class="fbwarn">⚠️ Do not enter customer names or account details.</p>
+  <button type="submit" class="fbbtn">Submit feedback</button> <span class="meta" id="fbmsg"></span></form></div>`;
+}
+document.addEventListener('submit',async e=>{
+ if(e.target.id!=='fbf')return;e.preventDefault();
+ const f=new FormData(e.target),m=$('#fbmsg');
  const emp=(f.get('employee_id')||'').trim(),rating=f.get('rating'),view=f.get('user_view');
- if(!rating){m.textContent='Pick a rating from 1 to 10.';return}if(!view){m.textContent='Choose your view.';return}if(!/^[A-Za-z0-9]{3,12}$/.test(emp)){m.textContent='Employee ID: 3–12 letters or digits.';return}
+ if(!rating){m.textContent='Pick a rating from 1 to 10.';return}
+ if(!view){m.textContent='Choose ground conditions.';return}
+ if(!/^[A-Za-z0-9]{3,12}$/.test(emp)){m.textContent='Employee ID: 3–12 letters or digits.';return}
  const b=e.target.querySelector('button');b.disabled=true;m.textContent='Sending…';
- try{const r=await fetch(FCFG.worker_url+'/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({state:sel.st,city:sel.ct,industry:sel.ind,ai_stance:n.call,ai_score:n.score,rating:+rating,user_view:view,employee_id:emp,comment:f.get('comment')||''})});
-  const j=await r.json().catch(()=>({}));if(r.ok){$('#fbc').innerHTML='<h3 style="margin:0">Thank you — feedback recorded.</h3><p class="meta">It will appear in the credit team\'s report.</p>'}else{m.textContent=j.error||('Could not save ('+r.status+')');b.disabled=false}}
- catch(err){m.textContent='Could not reach the feedback service.';b.disabled=false}});
+ try{
+  const r=await fetch(FCFG.worker_url+'/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({state:sel.st,city:sel.ct,industry:sel.ind,ai_stance:'',ai_score:'',rating:+rating,user_view:view,employee_id:emp,comment:f.get('comment')||''})});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok){$('#fbc').innerHTML='<h3 style="margin:0;font-size:15px">Thank you — feedback recorded.</h3><p class="meta">It will appear in the credit team\'s report.</p>'}
+  else{m.textContent=j.error||('Could not save ('+r.status+')');b.disabled=false}
+ }catch(err){m.textContent='Could not reach the feedback service.';b.disabled=false}
+});
 
-// ---------- India heat map (plain SVG, no external libs) ----------
+// ---------- India cluster map (plain SVG, neutral coverage view) ----------
 const MAPNM={'Jammu & Kashmir':'JK','Himachal Pradesh':'HP','Punjab':'PB','Chandigarh':'CH','Uttarakhand':'UK','Haryana':'HR','NCT of Delhi':'DL','Rajasthan':'RJ','Uttar Pradesh':'UP','Bihar':'BR','Sikkim':'SK','Arunanchal Pradesh':'AR','Nagaland':'NL','Manipur':'MN','Mizoram':'MZ','Tripura':'TR','Meghalaya':'ML','Assam':'AS','West Bengal':'WB','Jharkhand':'JH','Odisha':'OD','Chhattisgarh':'CG','Madhya Pradesh':'MP','Gujarat':'GJ','Dadara & Nagar Havelli':'DN','Daman & Diu':'DN','Maharashtra':'MH','Karnataka':'KA','Goa':'GA','Kerala':'KL','Tamil Nadu':'TN','Puducherry':'PY','Telangana':'TS','Andhra Pradesh':'AP','Andaman & Nicobar Island':'AN','Lakshadweep':null};
-const MCOL={ok:'#22c55e',caution:'#f59e0b',avoid:'#ef4444',none:'#475569',proxy:'url(#hatch)',dealer:'#14b8a6'};let GEO=null,CC={},MV=[0,0,600,640],mapInd='',mapAnim=null;
-const band=sc=>sc==null?'none':sc>=D.geo.ok_at_or_above?'ok':sc<D.geo.avoid_below?'avoid':'caution';
+let GEO=null,CC={},MV=[0,0,600,640],mapInd='',mapAnim=null,mapReady=false,mapSt=null,NEWS_CITIES=new Set();
 const prj=([lo,la])=>[(lo-67.5)*Math.cos(23*Math.PI/180)*21.5+12,(37.6-la)*21.5+8];
-let OV={};const RK={avoid:0,caution:1,ok:2};
-function eff(call,sc){if(sc==null)return null;if(call=='caution'&&sc>=D.geo.ok_at_or_above)return D.geo.ok_at_or_above-1;if(call=='avoid'&&sc>=D.geo.avoid_below)return D.geo.avoid_below-1;return sc}
-function addOV(st,ct,ind,n){n=restate(st,ind,n);if(!n||!['ok','caution','avoid'].includes(n.call))return;const k=`${st}|${ct}|${ind}`,o=OV[k];const at=(n.at||n.generated_at||'').slice(0,16);if(!o||at>=o.at)OV[k]={call:n.call,base:n.base??n.base_call,score:n.score,at}}
-const ovFor=(st,pred)=>Object.entries(OV).filter(([k])=>k.startsWith(st+'|')).map(([k,v])=>{const [,c,i]=k.split('|');return {c,i,...v}}).filter(pred);
-function stateScore(k){if(mapInd){const ns=ovFor(k,o=>o.i==mapInd),nb=DEALER[mapInd]||misOf(mapInd)||(isPx(mapInd)&&!D.cities.some(c=>c.state==k&&c.hubs.includes(mapInd)));const e=nb?null:D.calls[k+'|'+IND[mapInd].parent];if(!(e&&e[1]!=null)&&!ns.length)return nb?{sc:null,b:DEALER[mapInd]?'dealer':'proxy',n:0,adj:0}:null;
-  let b=e&&e[1]!=null?(e[0]||band(e[1])):null,sc=e?e[1]:null;for(const o of ns){if(b==null||RK[o.call]<RK[b]){b=o.call;sc=eff(o.call,o.score??sc)}}return {sc,b,n:1,adj:ns.length}}
- let adj=0;const v=Object.entries(D.calls).filter(([kk,e])=>kk.startsWith(k+'|')&&e[1]!=null).map(([kk,e])=>{const par=kk.split('|')[1],ns=ovFor(k,o=>IND[o.i]?.parent==par&&!DEALER[o.i]);let sc=e[1];
-  for(const o of ns){const x=eff(o.call,o.score??e[1]);if(x<sc){sc=x;}adj++}return sc});if(!v.length)return null;const sc=Math.round(v.reduce((a,b)=>a+b,0)/v.length);return {sc,b:band(sc),n:v.length,adj}}
-function cityScore(c){const ids=mapInd&&c.hubs.includes(mapInd)?[mapInd]:mapInd?[]:c.hubs;const nk=id=>OV[`${c.state}|${c.id}|${id}`];
- if(mapInd&&nk(mapInd)&&!ids.length)ids.push(mapInd);
- const r=ids.map(i=>{const o=nk(i),e=IND[i]&&D.calls[c.state+'|'+IND[i].parent];if(o)return {sc:eff(o.call,o.score??(e&&e[1])),b:o.call};if(DEALER[i]||misOf(i))return null;return e&&e[1]!=null?{sc:e[1],b:e[0]||band(e[1])}:null}).filter(Boolean);
- if(!r.length){if(mapInd){const b=basisOf(c.state,c.id,mapInd);if(b=='proxy'||b=='dealer')return {sc:null,b}}return null}if(r.length==1)return r[0];const sc=Math.round(r.reduce((a,x)=>a+x.sc,0)/r.length);return {sc,b:band(sc)}}
-const cityNotes=c=>Object.entries(OV).filter(([k])=>k.startsWith(`${c.state}|${c.id}|`)).map(([k,v])=>({i:k.split('|')[2],...v}));
 function ringD(r){return r.map((p,i)=>(i?'L':'M')+prj(p).map(x=>x.toFixed(1)).join(',')).join('')+'Z'}
 function geomD(g){const ps=g.type=='MultiPolygon'?g.coordinates:[g.coordinates];return ps.map(p=>p.map(ringD).join('')).join('')}
-async function initMap(){if(!FCFG)FCFG=await fetch('data/fetch_config.json?'+Date.now()).then(r=>r.json()).catch(()=>({}));
- let IX=[];try{[GEO,CC,...IX]=await Promise.all([fetch('data/notes/index.json?'+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})),FCFG.worker_url?fetch(FCFG.worker_url+'/index').then(r=>r.ok?r.json():{}).catch(()=>({})):{},fetch('data/india_states.geo.json').then(r=>r.json()),fetch('data/city_coords.json').then(r=>r.json()).then(j=>j.coords)]).then(a=>[a[2],a[3],a[0],a[1]]);IX.forEach(x=>Object.entries((x&&x.notes)||{}).forEach(([k,v])=>{const [a,b,c]=k.split('|');addOV(a,b,c,v)}))}catch(e){$('#mapwrap').style.display='none';return}
- const ms=$('#mind');ms.innerHTML+=[...new Set(D.industries.map(i=>i.group))].map(g=>`<optgroup label="${esc(g)}">`+D.industries.filter(i=>i.group==g).map(i=>`<option value="${i.id}">${esc(i.name)}</option>`).join('')+'</optgroup>').join('');
+function hasLocalProfile(cityId,indId){if(!CARDS||!CARDS.local)return false;if(indId)return !!CARDS.local[cityId+'|'+indId];return Object.keys(CARDS.local).some(k=>k.startsWith(cityId+'|'))}
+function stateFill(k){
+ if(!k||!D.states[k])return '#1e293b';
+ const cs=D.cities.filter(c=>c.state==k);
+ if(!cs.length)return '#1e293b';
+ if(mapInd){
+  const hasHub=cs.some(c=>c.hubs.includes(mapInd));
+  return hasHub?'#2563eb':'#334155';
+ }
+ const hubs=cs.reduce((a,c)=>a+c.hubs.length,0);
+ return hubs>=12?'#1d4ed8':hubs>=5?'#2563eb':'#334155';
+}
+async function initMap(){
+ try{
+  [GEO,CC]=await Promise.all([
+   fetch('data/india_states.geo.json').then(r=>r.json()),
+   fetch('data/city_coords.json').then(r=>r.json()).then(j=>j.coords)
+  ]);
+ }catch(e){$('#mapwrap').style.display='none';return}
+ const ms=$('#mind');
+ ms.innerHTML+=[...new Set(D.industries.map(i=>i.group))].map(g=>`<optgroup label="${esc(g)}">`+D.industries.filter(i=>i.group==g).map(i=>`<option value="${i.id}">${esc(i.name)}</option>`).join('')+'</optgroup>').join('');
  ms.onchange=()=>{mapInd=ms.value;if(mapInd){sel.ind=mapInd;$('#ind').value=IND[mapInd].name;render()}else paintMap()};
  $('#mreset').onclick=()=>{zoomTo([0,0,600,640]);mapSt=null;paintMap()};
  $('#gst').innerHTML=GEO.features.map(f=>{const k=MAPNM[f.properties.ST_NM];return `<path d="${geomD(f.geometry)}" data-k="${k||''}" data-n="${esc(f.properties.ST_NM)}"></path>`}).join('');
  const svg=$('#imap'),tip=$('#mtip');
- const show=(ev,h)=>{tip.innerHTML=h;tip.style.opacity=1;const r=$('#mapwrap').getBoundingClientRect();let x=ev.clientX-r.left+12,y=ev.clientY-r.top+12;if(x>r.width-235)x=ev.clientX-r.left-240;tip.style.left=x+'px';tip.style.top=y+'px'};
- svg.addEventListener('pointermove',ev=>{const t=ev.target;if(t.tagName=='path'){const k=t.dataset.k,s=k&&stateScore(k),nm=k=='JK'?'Jammu & Kashmir and Ladakh':(k&&D.states[k]?.name)||t.dataset.n;
-   show(ev,`<b>${esc(nm)}</b><br>${s?`Our view: ${LBL[s.b]}${s.sc!=null?` · ${s.sc}/100`:''}${mapInd?' · '+esc(IND[mapInd].name):` (average of ${s.n} industries)`}`:'Our view: no data'}${s&&s.adj?`<br><span style="color:#7dd3fc">${s.adj} view${s.adj>1?'s':''} cut by local news</span>`:''}<br><span style="color:#94a3b8">Tap for the card: what it is · how it makes money · our view · why · what to monitor</span>`)}
-  else if(t.tagName=='circle'){const c=CITY[t.dataset.c],s=cityScore(c);show(ev,`<b>${esc(c.name)}</b><br>${s?'Our view: '+LBL[s.b]+(s.sc!=null?' · '+s.sc+'/100':''):'Our view: no data for this industry'}${cityNotes(c).map(o=>`<br><span style="color:#7dd3fc">◎ ${esc(IND[o.i]?.name.split(' (')[0]||o.i)}: ${LBL[o.call]}, cut by local news ${esc(o.at.slice(0,10))}</span>`).join('')}<br><span style="color:#cbd5e1">Main industries: ${c.hubs.map(h=>esc(IND[h]?.name.split(' (')[0]||h)).join(', ')}</span><br><span style="color:#94a3b8">Tap for the card: what it is · how it makes money · our view · why · what to monitor</span>`)}
-  else tip.style.opacity=0});
+ const show=(ev,h)=>{tip.innerHTML=h;tip.style.opacity=1;const r=$('#mapwrap').getBoundingClientRect();let x=ev.clientX-r.left+12,y=ev.clientY-r.top+12;if(x>r.width-255)x=ev.clientX-r.left-260;tip.style.left=x+'px';tip.style.top=y+'px'};
+ svg.addEventListener('pointermove',ev=>{
+  const t=ev.target;
+  if(t.tagName=='path'){
+   const k=t.dataset.k,st=k&&D.states[k],nm=k=='JK'?'Jammu & Kashmir and Ladakh':(st&&st.name)||t.dataset.n;
+   const cs=k?D.cities.filter(c=>c.state==k):[];
+   const sig=st&&st.signals||{};
+   const parts=[];
+   if(sig.gst&&sig.gst.value!=null)parts.push(`GST ${sig.gst.value>=0?'+':''}${sig.gst.value}%`);
+   if(sig.power&&sig.power.value!=null)parts.push(`Power ${sig.power.value>=0?'+':''}${sig.power.value}%`);
+   const hubCount=mapInd?cs.filter(c=>c.hubs.includes(mapInd)).length:cs.length;
+   const sub=mapInd?(hubCount?`${hubCount} hub${hubCount>1?'s':''} for ${esc(IND[mapInd].name)}`:`No local hub for ${esc(IND[mapInd].name)}`):`${cs.length} covered cit${cs.length==1?'y':'ies'}`;
+   show(ev,`<b>${esc(nm)}</b><br>${sub}${parts.length?'<br><span style="color:#cbd5e1">'+esc(parts.join(' · '))+' FYTD</span>':''}<br><span style="color:#94a3b8">Tap to zoom and open briefing</span>`);
+  }else if(t.tagName=='circle'){
+   const c=CITY[t.dataset.c];
+   const hubs=c.hubs.slice(0,5).map(h=>esc(IND[h]?.name.split(' (')[0]||h)).join(', ');
+   show(ev,`<b>${esc(c.name)}</b><br><span style="color:#cbd5e1">Main industries: ${hubs}${c.hubs.length>5?'…':''}</span>${hasLocalProfile(c.id,mapInd)?'<br><span style="color:#38bdf8">● Local cluster profile available</span>':''}<br><span style="color:#94a3b8">Tap to open credit briefing</span>`);
+  }else tip.style.opacity=0;
+ });
  svg.addEventListener('pointerleave',()=>tip.style.opacity=0);
- svg.addEventListener('click',ev=>{const t=ev.target;
-  if(t.tagName=='circle'){const c=CITY[t.dataset.c];sel.st=c.state;$('#st').value=c.state;fillCities(c.id);if(!c.hubs.includes(sel.ind)){sel.ind=mapInd&&c.hubs.includes(mapInd)?mapInd:c.hubs[0];$('#ind').value=IND[sel.ind]?.name||''}render();setTimeout(()=>$('#result').scrollIntoView({behavior:'smooth',block:'start'}),150);return}
-  if(t.tagName=='path'&&t.dataset.k&&$('#st').querySelector(`option[value="${t.dataset.k}"]`)){mapSt=t.dataset.k;sel.st=t.dataset.k;$('#st').value=sel.st;fillCities();if(!CITY[sel.ct]?.hubs.includes(sel.ind)&&!mapInd){sel.ind=CITY[sel.ct]?.hubs[0]||sel.ind;$('#ind').value=IND[sel.ind]?.name||''}render();focusState(sel.st)}});
- mapReady=true;paintMap();if(qp.get('state'))focusState(sel.st,true)}
-let mapReady=false,mapSt=null;
-function focusState(k,instant){const ps=[...document.querySelectorAll(`#gst path[data-k="${k}"]`)];if(!ps.length)return;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ps.forEach(p=>{const b=p.getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)});
- let w=x1-x0,h=y1-y0,pad=Math.max(w,h)*.35+20;const W=Math.max(w+pad*2,h*600/640+pad*2,150),H=W*640/600;mapSt=k;zoomTo([(x0+x1)/2-W/2,(y0+y1)/2-H/2,W,H],instant);paintMap()}
-function zoomTo(v,instant){cancelAnimationFrame(mapAnim);const a=MV.slice(),t0=performance.now(),svg=$('#imap');const step=t=>{const k=instant?1:Math.min(1,(t-t0)/550),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;MV=a.map((x,i)=>x+(v[i]-x)*e);svg.setAttribute('viewBox',MV.join(' '));
- const s=MV[2]/600;document.querySelectorAll('#gct circle').forEach(c=>c.setAttribute('r',(c.classList.contains('on')?7:5)*Math.max(s,.18)*(c.classList.contains('ring')?1.75:1)));document.querySelectorAll('#gst path').forEach(p=>p.style.strokeWidth='');if(k<1)mapAnim=requestAnimationFrame(step)};mapAnim=requestAnimationFrame(step)}
-function paintMap(){if(!mapReady)return;if($('#mind').value!==mapInd)$('#mind').value=mapInd;
- document.querySelectorAll('#gst path').forEach(p=>{const k=p.dataset.k,s=k&&stateScore(k);p.style.fill=MCOL[s?s.b:'none'];p.classList.toggle('on',!!mapSt&&k==sel.st);p.classList.toggle('dim',!!mapSt&&k!=sel.st)});
- const st=mapSt||null,s=MV[2]/600;const cs=D.cities.filter(c=>CC[c.id]&&(!st||c.state==st)&&(!mapInd||c.hubs.includes(mapInd)||c.state==st));
- $('#gct').innerHTML=cs.map(c=>{const p=prj(CC[c.id]),sc=cityScore(c),on=c.id==sel.ct&&c.state==sel.st;return `<circle data-c="${c.id}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${((on?7:5)*Math.max(s,.18)).toFixed(2)}" class="${on?'on':''}" style="fill:${MCOL[sc?sc.b:'none']}"></circle>${cityNotes(c).length?`<circle class="ring" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${((on?7:5)*Math.max(s,.18)*1.75).toFixed(2)}" style="fill:none;stroke:#7dd3fc;stroke-width:1.6;pointer-events:none"></circle>`:''}`}).join('')}
-function fillCities(want){const cs=D.cities.filter(c=>c.state==sel.st).sort((a,b)=>a.name.localeCompare(b.name));$('#ct').innerHTML=cs.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('');sel.ct=cs.find(c=>c.id==want)?want:(cs[0]?.id||'');$('#ct').value=sel.ct}
-const mon=iso=>{if(!iso)return'';const m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return m[+iso.slice(5,7)-1]+'-'+iso.slice(0,4)};
-function spark(pts,key,lab){if(!pts||pts.length<2)return'';const v=pts.map(p=>p[key]),mx=Math.max(...v.map(Math.abs),1);return `<div class="spark" aria-label="${esc(lab)}">${pts.map(p=>`<i class="${p[key]<0?'neg':''}" style="height:${Math.max(6,Math.abs(p[key])/mx*100)}%" title="${esc(p.period)}: ${p[key]}%"></i>`).join('')}</div><div class="meta">${pts.map(p=>esc(p.period)+' '+p[key]+'%').join(' · ')}</div>`}
+ svg.addEventListener('click',ev=>{
+  const t=ev.target;
+  if(t.tagName=='circle'){
+   const c=CITY[t.dataset.c];sel.st=c.state;$('#st').value=c.state;fillCities(c.id);
+   if(!c.hubs.includes(sel.ind)){sel.ind=mapInd&&c.hubs.includes(mapInd)?mapInd:c.hubs[0];$('#ind').value=IND[sel.ind]?.name||''}
+   render();setTimeout(()=>$('#result').scrollIntoView({behavior:'smooth',block:'start'}),150);return;
+  }
+  if(t.tagName=='path'&&t.dataset.k&&$('#st').querySelector(`option[value="${t.dataset.k}"]`)){
+   mapSt=t.dataset.k;sel.st=t.dataset.k;$('#st').value=sel.st;fillCities();
+   if(!CITY[sel.ct]?.hubs.includes(sel.ind)&&!mapInd){sel.ind=CITY[sel.ct]?.hubs[0]||sel.ind;$('#ind').value=IND[sel.ind]?.name||''}
+   render();focusState(sel.st);
+  }
+ });
+ mapReady=true;paintMap();
+ if(qp.get('state'))focusState(sel.st,true);
+}
+function focusState(k,instant){
+ const ps=[...document.querySelectorAll(`#gst path[data-k="${k}"]`)];if(!ps.length)return;
+ let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+ ps.forEach(p=>{const b=p.getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)});
+ let w=x1-x0,h=y1-y0,pad=Math.max(w,h)*.35+20;
+ const W=Math.max(w+pad*2,h*600/640+pad*2,150),H=W*640/600;
+ mapSt=k;zoomTo([(x0+x1)/2-W/2,(y0+y1)/2-H/2,W,H],instant);paintMap();
+}
+function zoomTo(v,instant){
+ cancelAnimationFrame(mapAnim);const a=MV.slice(),t0=performance.now(),svg=$('#imap');
+ const step=t=>{
+  const k=instant?1:Math.min(1,(t-t0)/550),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+  MV=a.map((x,i)=>x+(v[i]-x)*e);svg.setAttribute('viewBox',MV.join(' '));
+  const s=MV[2]/600;
+  document.querySelectorAll('#gct circle').forEach(c=>c.setAttribute('r',(c.classList.contains('on')?7:5)*Math.max(s,.18)*(c.classList.contains('ring')?1.75:1)));
+  if(k<1)mapAnim=requestAnimationFrame(step);
+ };
+ mapAnim=requestAnimationFrame(step);
+}
+function paintMap(){
+ if(!mapReady)return;
+ if($('#mind').value!==mapInd)$('#mind').value=mapInd;
+ document.querySelectorAll('#gst path').forEach(p=>{
+  const k=p.dataset.k;
+  p.style.fill=stateFill(k);
+  p.classList.toggle('on',!!mapSt&&k==sel.st);
+  p.classList.toggle('dim',!!mapSt&&k!=sel.st);
+ });
+ const st=mapSt||null,s=MV[2]/600;
+ const cs=D.cities.filter(c=>CC[c.id]&&(!st||c.state==st)&&(!mapInd||c.hubs.includes(mapInd)||c.state==st));
+ $('#gct').innerHTML=cs.map(c=>{
+  const p=prj(CC[c.id]),on=c.id==sel.ct&&c.state==sel.st;
+  const local=hasLocalProfile(c.id,mapInd),hasNews=NEWS_CITIES.has(c.id);
+  const fill=on?'#ffffff':local?'#38bdf8':'#93c5fd';
+  return `<circle data-c="${c.id}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${((on?7:5)*Math.max(s,.18)).toFixed(2)}" class="${on?'on':''}" style="fill:${fill}"></circle>`
+   +(hasNews?`<circle class="ring" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${((on?7:5)*Math.max(s,.18)*1.75).toFixed(2)}" style="fill:none;stroke:#fbbf24;stroke-width:1.6;pointer-events:none"></circle>`:'');
+ }).join('');
+}
+function fillCities(want){
+ const cs=D.cities.filter(c=>c.state==sel.st).sort((a,b)=>a.name.localeCompare(b.name));
+ $('#ct').innerHTML=cs.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('');
+ sel.ct=cs.find(c=>c.id==want)?want:(cs[0]?.id||'');
+ $('#ct').value=sel.ct;
+}
 
-// ---------- simple card: five sections, built from data/cards/*.json (engine/cards.py, rebuilt on every data refresh) ----------
-let CARDS=null,CUR={};const SC={};
-const ABBR=[['GSTN','Goods and Services Tax Network'],['GST','Goods and Services Tax'],['WPI','Wholesale Price Index'],['IIP','Index of Industrial Production'],['GNPA','gross non-performing assets, i.e. bad loans'],['RBI','Reserve Bank of India'],['CEA','Central Electricity Authority'],['EBITDA','earnings before interest, tax, depreciation and amortisation'],['NSE','National Stock Exchange'],['MSME','micro, small and medium enterprises'],['SME','small and medium enterprise'],['PTA/MEG','purified terephthalic acid and mono-ethylene glycol, made from crude oil'],['POY/FDY','partially oriented and fully drawn polyester yarn'],['EBLR','external benchmark lending rate, linked to the repo rate'],['FIR','first information report, a police complaint'],['MMF','man-made fibre'],['USFDA','US Food and Drug Administration'],['SMA','special mention account'],['PLI','Production Linked Incentive scheme'],['CRISIL','a rating agency'],['OMC','oil marketing company'],['KL','kilolitres'],['LNG','liquefied natural gas'],['OEM','original equipment maker']];
+// ---------- four-section credit briefing card ----------
+const ABBR=[['GSTN','Goods and Services Tax Network'],['GST','Goods and Services Tax'],['WPI','Wholesale Price Index'],['IIP','Index of Industrial Production'],['GNPA','gross non-performing assets, i.e. bad loans'],['RBI','Reserve Bank of India'],['CEA','Central Electricity Authority'],['EBITDA','earnings before interest, tax, depreciation and amortisation'],['NSE','National Stock Exchange'],['MSME','micro, small and medium enterprises'],['SME','small and medium enterprise'],['PTA/MEG','purified terephthalic acid and mono-ethylene glycol, made from crude oil'],['POY/FDY','partially oriented and fully drawn polyester yarn'],['EBLR','external benchmark lending rate, linked to the repo rate'],['FIR','first information report'],['MMF','man-made fibre'],['USFDA','US Food and Drug Administration'],['SMA','special mention account'],['PLI','Production Linked Incentive scheme'],['CRISIL','a rating agency'],['OMC','oil marketing company'],['KL','kilolitres'],['LNG','liquefied natural gas'],['OEM','original equipment maker'],['FSR','Financial Stability Report']];
 function xp(t,seen){t=String(t??'');for(const [a,f] of ABBR){if(seen.has(a))continue;const re=new RegExp('(^|[^A-Za-z/])('+a.replace('/','\\/')+')(?![A-Za-z/])');const m=t.match(re);if(!m)continue;seen.add(a);const i=m.index+m[1].length,after=t.slice(i+a.length);if(t[i-1]=='('||after.startsWith(' ('))continue;t=t.slice(0,i)+a+' ('+f+')'+after}return t}
 const fmtIST=s=>{const m=String(s||'').match(/^(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})/);if(!m)return s||'';const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return `${+m[3]} ${M[+m[2]-1]} ${m[1]}, ${m[4]} IST`};
 const dLab=iso=>{const m=String(iso||'').match(/^(\d{4})-(\d{2})-(\d{2})$/);if(!m)return iso||'';const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return `${+m[3]} ${M[+m[2]-1]} ${m[1]}`};
-const srcHtml=ss=>(ss||[]).length?` <span class="src">${ss.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.label?' · data to '+esc(s.label):''}`).join('; ')}</span>`:'';
+const srcHtml=ss=>(ss||[]).length?` <span class="src">${ss.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.label?' · '+esc(s.label):''}`).join('; ')}</span>`:'';
 const lineHtml=(l,seen,city)=>`${esc(xp(String(l.t).replace(/\{city\}/g,city),seen))}${srcHtml(l.src)}`;
 const grey=t=>`<p class="nd">${esc(t)}</p>`;
-function stateCards(st){if(!SC[st])SC[st]=fetch(`data/cards/${st}.json?`+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);return SC[st]}
-function render(){const st=D.states[sel.st],ct=CITY[sel.ct],ind=IND[sel.ind];history.replaceState(null,'',`?state=${sel.st}&city=${sel.ct}${ind?'&ind='+ind.id:''}`);if(mapReady){if(mapInd&&sel.ind!==mapInd)mapInd=sel.ind;if(mapSt&&mapSt!==sel.st)focusState(sel.st);else paintMap()}
+const fmtCr=n=>n==null?'—':'₹'+Number(n).toLocaleString('en-IN')+' Cr';
+const fmtPct=n=>n==null?'—':(n>=0?'+':'')+Number(n).toFixed(1)+'%';
+
+function stateCards(st){
+ if(!SC[st])SC[st]=fetch(`data/cards/${st}.json?`+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
+  if(j&&j.news){Object.keys(j.news).forEach(k=>{const [cid]=k.split('|');if(j.news[k]&&j.news[k].fresh)NEWS_CITIES.add(cid)});paintMap()}
+  return j;
+ }).catch(()=>null);
+ return SC[st];
+}
+
+function render(){
+ const st=D.states[sel.st],ct=CITY[sel.ct],ind=IND[sel.ind];
+ history.replaceState(null,'',`?state=${sel.st}&city=${sel.ct}${ind?'&ind='+ind.id:''}`);
+ if(mapReady){if(mapInd&&sel.ind!==mapInd)mapInd=sel.ind;if(mapSt&&mapSt!==sel.st)focusState(sel.st);else paintMap()}
  if(!ind||!ct){$('#result').innerHTML='<div class="card empty">Choose a city and an industry.</div>';return}
  if(!CARDS){$('#result').innerHTML='<div class="card empty">Loading…</div>';return}
- const want=`${sel.st}|${sel.ct}|${sel.ind}`;stateCards(sel.st).then(S=>{if(`${sel.st}|${sel.ct}|${sel.ind}`!==want)return;$('#result').innerHTML=S?cardHtml(S,st,ct,ind):'<div class="card empty">Card data not available right now. Try again in a minute.</div>'})}
-function cardHtml(S,st,ct,ind){const seen=new Set(),L=CARDS.local[ct.id+'|'+ind.id],I=CARDS.industries[ind.id]||{what:[],money:[],checks:[]},v=S.views[ind.parent],N=S.news[ct.id+'|'+ind.id],th=CARDS.thresholds,city=ct.name;
- const hub=ct.hubs.includes(ind.id),local=!!(OV[`${sel.st}|${ct.id}|${ind.id}`]),dealer=!!DEALER[ind.id];
+ const want=`${sel.st}|${sel.ct}|${sel.ind}`;
+ stateCards(sel.st).then(S=>{
+  if(`${sel.st}|${sel.ct}|${sel.ind}`!==want)return;
+  $('#result').innerHTML=S?cardHtml(S,st,ct,ind):'<div class="card empty">Briefing data not available right now. Try again in a minute.</div>';
+ });
+}
+
+function cleanMoveText(t){
+ return /not enough current official data to score|stays grey until|once two official series are checked/i.test(String(t||''));
+}
+
+function buildSensRisks(sens){
+ if(!sens)return [];
+ const out=[];
+ if(sens.crude<=-2)out.push('High crude-oil sensitivity: input costs jump quickly when crude rises; check whether the borrower can pass through raw-material hikes without losing volume.');
+ else if(sens.crude==-1)out.push('Crude-linked input or freight exposure: sudden fuel or feedstock spikes can squeeze margins between order booking and dispatch.');
+ if(sens.inr<=-1)out.push('Rupee depreciation pressure: imported raw materials or energy become costlier if the rupee weakens.');
+ else if(sens.inr>=2)out.push('Export currency exposure: sharp rupee moves or global buyer slowdowns directly swing realizations and receivables.');
+ if(sens.rate<=-1)out.push('Interest-rate sensitivity: higher borrowing costs can dampen end-buyer demand or raise debt-service burden on leveraged units.');
+ if(sens.cyclical)out.push('Cyclical demand profile: avoid projecting peak-cycle margins or full utilisation across the entire loan tenor.');
+ return out;
+}
+
+function cardHtml(S,st,ct,ind){
+ const seen=new Set(),L=CARDS.local[ct.id+'|'+ind.id],I=CARDS.industries[ind.id]||{what:[],money:[],checks:[]};
+ const v=S.views[ind.parent],secObj=D.sectors[ind.parent]||{},N=S.news[ct.id+'|'+ind.id],city=ct.name;
+ const hub=ct.hubs.includes(ind.id),dealer=!!DEALER[ind.id],misfit=!!(I.misfit||(v&&v.misfit)||misOf(ind.id));
  const lh=l=>lineHtml(l,seen,city),ul=ls=>`<ul>${ls.map(l=>`<li>${lh(l)}</li>`).join('')}</ul>`;
- // 1. what it is
+
+ // Context tags (neutral, no lending verdict)
+ const tags=[];
+ tags.push(hub?`<span class="tag hub">Local hub in ${esc(city)}</span>`:`<span class="tag">${esc(st.name)}-level coverage</span>`);
+ if(L)tags.push('<span class="tag hub">Local cluster profile</span>');
+ if(dealer)tags.push('<span class="tag dlr">Dealer / outlet: borrower-specific margins</span>');
+ else if(I.proxy&&!hub)tags.push('<span class="tag pxy">Uses broader sector data</span>');
+
+ // 1. Understand the industry & how it makes money
  const what=(L&&L.what&&L.what.length?L.what:I.what);
- const s1=what.length?what.map(l=>`<p>${lh(l)}</p>`).join(''):grey('Not enough reliable data to describe this industry here yet.');
- // 2. how it makes money
  const money=[...((L&&L.money&&L.money.length)?L.money:I.money.filter(l=>l.kind!='filing')),...I.money.filter(l=>l.kind=='filing')];
- const s2=money.length?ul(money):grey('Not enough reliable data on how this industry earns its margin.');
- // 3. our view
- let call=v?v.call:null,score=v?v.score:null,why0='',conf=v&&v.conf?{...v.conf}:{level:'none',text:'No score, so no confidence level.'};
- if(dealer){call=null;why0='Not scored: margins are set by the oil company or the government, so each outlet or dealer is judged on its own numbers, not on a sector score.'}
- else if(I.misfit||(v&&v.misfit)){call=null;why0='Not scored: the official output series for this group mostly tracks other products, so it does not fit this industry.'}
- else if(I.proxy&&!hub&&!local){call=null;why0=`Not scored: there is no official data series for this industry on its own, and ${city} is not a known hub for it.`}
- else if(score==null){call=null;why0='Not scored: not enough current official data for this sector.'}
- const newsCut=call=='ok'&&N&&N.worse&&N.fresh;if(newsCut)call='caution';
- if(call&&!hub)conf={level:'low',text:`Low: ${city} is not a known hub for this industry, so this is the ${st.name}-wide view. `+conf.text.replace(/\{city\}/g,city)};
- else if(call&&I.proxy)conf={level:'low',text:`Low: this industry has no official series of its own; it uses the wider sector's data. `+conf.text.replace(/\{city\}/g,city)};
- else if(call&&conf.level=='low'&&!/^Low/.test(conf.text))conf.text='Low: '+conf.text;
- else if(call&&conf.level=='medium'&&!/^Medium/.test(conf.text))conf.text='Medium: '+conf.text;
- const cls=call||'unknown',label=call?LBL[call]:'Not scored';CUR={call,score:call?score:null};
- const eng=v&&v.conf&&v.conf.src||[];
- const s3=`<div class="top"><span class="badge ${cls}">${esc(label)}</span>${call&&score!=null?`<span class="score">${score}<small>/100</small></span>`:''}</div>
-  ${call?`<p class="meta">OK to lend at ${th.ok} or above · Caution ${th.avoid} to ${th.ok-1} · Avoid below ${th.avoid}.${v.nat!=null&&v.adj!=null?` India score ${v.nat}, ${esc(st.name)} adjustment ${v.adj>=0?'+':''}${v.adj} (capped at ±${D.geo.local_adj_max_points}).`:''}${srcHtml(eng)}</p>`:`<p class="meta">${esc(why0)}</p>`}
-  ${newsCut?`<p class="note">The data alone says OK to lend (score ${score}), but recent local news reads worse, so the view is cut to Caution. News can only make a view more cautious.</p>`:''}
-  ${call?`<p><b>Confidence: ${conf.level=='medium'?'medium':'low'}.</b> ${esc(xp(conf.text.replace(/\{city\}/g,city).replace(/^(Low|Medium): (.)/,(m,a,b)=>b.toUpperCase()),seen))}</p>`:''}`;
- // 4. why
- const why=(v&&call?v.why:[]).slice(0,N?4:5);
- const arrow=s=>s>0?'<i class="up">▲</i>':s<0?'<i class="dn">▼</i>':'<i class="nt">•</i>';
- let s4=why.length?`<ul class="why">${why.map(l=>`<li>${arrow(l.sign)}${lh(l)}</li>`).join('')}</ul>`:grey(call?'No current official figures to explain the score.':'No score, so no rationale. The parent sector\'s figures are not shown so they are not mistaken for a view on this industry.');
- if(N){s4+=`<div class="news"><b>In the news</b> <span class="meta">News, not data: unverified, never raises a view, ${N.worse?'and it reads worse than the data':'and it does not read worse than the data'}. Items older than ${CARDS.news_stale_days} days are greyed out.</span><ul>${N.items.map(n=>`<li class="${n.stale?'stale':''}"><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">news · ${esc(dLab(n.date))}${n.stale?' · stale':''}</span></li>`).join('')}</ul></div>`}
- // 5. monitor
- const checks=dealer?(ind.id=='fertiliser'?FERT_CHECKS:DEALER_CHECKS).map(c=>c.replace(/\b\d+\b/g,m=>({'12':'twelve','60':'sixty','90':'ninety','5':'five'}[m]||m))):(L&&L.checks&&L.checks.length?L.checks:I.checks);
- const s5=`<p class="sh">Check with the borrower</p>${checks.length?`<ul>${checks.map(c=>`<li>${esc(xp(c,seen))}</li>`).join('')}</ul>`:grey('No standard checks recorded for this industry yet.')}
-  <p class="sh">What would move the view</p>${call&&v&&v.move&&v.move.length?`<ul>${v.move.map(l=>`<li>${l.dir=='up'?'<i class="up">▲</i>':l.dir=='down'?'<i class="dn">▼</i>':''}${lh(l)}</li>`).join('')}</ul>`:grey(call?'Not enough data to work out what would move the view.':dealer?'Move to Caution if throughput is below breakeven, fleet debtors are rising, the lease ends before the loan, or a new outlet opens nearby. No sector cycle signal is used.':'Get a local note or a branch view before relying on any stance for this industry here.')}`;
+ let s1='';
+ if(what.length)s1+=`<p class="sh">How it works</p>${what.map(l=>`<p>${lh(l)}</p>`).join('')}`;
+ else s1+=grey('Not enough reliable data to describe this industry here yet.');
+ if(money.length)s1+=`<p class="sh">How it makes money</p>${ul(money)}`;
+ if(secObj.sens&&secObj.sens.why)s1+=`<div class="sens"><b>Key margin drivers:</b> ${esc(xp(secObj.sens.why,seen))}</div>`;
+
+ // 2. Latest developments (official state + sector figures + rating actions + local news)
+ let s2='';
+ const kpis=[];
+ const sig=st.signals||{};
+ if(sig.gst&&sig.gst.value!=null)kpis.push({l:st.name+' GST (FYTD)',v:fmtPct(sig.gst.value),s:`India ${fmtPct(sig.gst.india)} · ${dLab(sig.gst.as_of)}`,u:sig.gst.source_url});
+ if(sig.power&&sig.power.value!=null)kpis.push({l:st.name+' Power demand',v:fmtPct(sig.power.value),s:`India ${fmtPct(sig.power.india)} · ${dLab(sig.power.as_of)}`,u:sig.power.source_url});
+ if(!dealer&&!misfit&&secObj.credit&&secObj.credit.yoy_pct!=null){
+  kpis.push({l:'Bank credit YoY',v:fmtPct(secObj.credit.yoy_pct),s:`${fmtCr(secObj.credit.outstanding_cr)} · ${dLab(secObj.credit.as_of)}`,u:''});
+ }
+ if(!dealer&&!misfit&&secObj.gnpa&&secObj.gnpa.points&&secObj.gnpa.points.length){
+  const pts=secObj.gnpa.points,last=pts[pts.length-1],prev=pts.length>1?pts[pts.length-2]:null;
+  kpis.push({l:'Sector GNPA (RBI FSR)',v:last.value+'%',s:(prev?`vs ${prev.value}% (${prev.period}) · `:'')+last.period,u:last.source_url});
+ }
+ if(kpis.length){
+  s2+=`<div class="kpi-strip">${kpis.map(k=>`<div class="kpi"><div class="kl">${esc(k.l)}</div><div class="kv">${esc(k.v)}</div><div class="ks">${k.u?`<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.s)}</a>`:esc(k.s)}</div></div>`).join('')}</div>`;
+ }
+
+ const devItems=[];
+ if(dealer){
+  s2+=grey('Margins for this business are set by the principal company or the government, so national sector output series are not shown. Focus on outlet-level throughput, local demand, and borrower accounts.');
+ }else if(misfit){
+  s2+=grey('The official industrial output series for this group mostly tracks other products, so broad sector output is omitted to avoid misleading figures.');
+ }else{
+  // Use official drivers from radar.json (showing both current and older releases transparently, skipping internal regime points)
+  const rawDrivers=(secObj.drivers||[]).filter(d=>d.t&&!/^Regime \(/i.test(d.t));
+  if(rawDrivers.length){
+   rawDrivers.slice(0,6).forEach(d=>{
+    const cleanT=String(d.t).replace(/\s*:\s*(helps|hurts)\.?$/i,'');
+    const isStale=d.st==='stale';
+    const src=d.u?` <span class="src"><a href="${esc(d.u)}" target="_blank" rel="noopener">Official source</a>${d.d?' · '+esc(dLab(d.d)):''}</span>`:(d.d?` <span class="src">${esc(dLab(d.d))}</span>`:'');
+    devItems.push(`<li><i class="nt">•</i>${esc(xp(cleanT,seen))}${isStale?'<span class="stale-tag">older release</span>':''}${src}</li>`);
+   });
+  }else if(v&&v.why&&v.why.length){
+   v.why.slice(0,5).forEach(l=>{
+    const cleanL={...l,t:String(l.t).replace(/\s*:\s*(helps|hurts)\.?$/i,'')};
+    devItems.push(`<li><i class="nt">•</i>${lh(cleanL)}</li>`);
+   });
+  }
+ }
+ if(devItems.length)s2+=`<p class="sh">Official sector indicators</p><ul class="sig">${devItems.join('')}</ul>`;
+
+ // Gujarat rating-agency actions if present
+ if(sel.st==='GJ'&&D.ratings_gj&&D.ratings_gj.industries&&D.ratings_gj.industries[ind.parent]){
+  const rg=D.ratings_gj.industries[ind.parent];
+  if(rg&&rg.total>0){
+   s2+=`<p class="sh">External rating actions (Gujarat)</p><p>${esc(rg.total)} official agency actions logged in the window (${esc(rg.upgrades||0)} upgrades, ${esc(rg.downgrades||0)} downgrades, ${esc(rg.reaffirmations||0)} reaffirmations/other). <span class="src">Coverage from ${esc(dLab(D.ratings_gj.coverage_from))}</span></p>`;
+  }
+ }
+
+ // Recent local news
+ if(N&&N.items&&N.items.length){
+  s2+=`<div class="news"><b>Recent local news</b> <span class="meta">Unverified press reports for local context. Items older than ${CARDS.news_stale_days} days are greyed out.</span><ul>${N.items.map(n=>`<li class="${n.stale?'stale':''}"><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(dLab(n.date))}${n.stale?' · older':''}</span></li>`).join('')}</ul></div>`;
+ }else if(!kpis.length&&!devItems.length){
+  s2+=grey('No recent official sector series or local press items logged for this combination yet.');
+ }
+
+ // 3. Key risks & what to watch
+ const riskLis=[];
+ if(dealer){
+  (ind.id=='fertiliser'?FERT_RISKS:DEALER_RISKS).forEach(r=>riskLis.push(`<li>${esc(xp(r,seen))}</li>`));
+ }else{
+  const watchMoves=(v&&v.move?v.move:[]).filter(l=>!cleanMoveText(l.t));
+  watchMoves.forEach(l=>riskLis.push(`<li>${lh(l)}</li>`));
+  buildSensRisks(secObj.sens).forEach(r=>riskLis.push(`<li>${esc(xp(r,seen))}</li>`));
+ }
+ const s3=riskLis.length?`<ul>${riskLis.join('')}</ul>`:grey('Watch working-capital stretch, raw-material price swings, customer concentration, and local demand signals before sanctioning.');
+
+ // 4. What to check with the borrower
+ const baseChecks=dealer?(ind.id=='fertiliser'?FERT_CHECKS:DEALER_CHECKS):(L&&L.checks&&L.checks.length?L.checks:I.checks);
+ const extraChecks=(!dealer&&Array.isArray(secObj.checks))?secObj.checks:[];
+ const seenChk=new Set();
+ const allChecks=[];
+ [...baseChecks,...extraChecks].forEach(c=>{
+  const norm=String(c||'').trim();
+  const key=norm.toLowerCase().slice(0,32);
+  if(norm&&!seenChk.has(key)){seenChk.add(key);allChecks.push(norm[0].toUpperCase()+norm.slice(1))}
+ });
+ const s4=allChecks.length?`<ul class="checks">${allChecks.map(c=>`<li>${esc(xp(c,seen))}</li>`).join('')}</ul>`:grey('Verify latest GST filings against bank-statement turnover, debtor ageing over 90 days, stock velocity, and unit-level cash flows.');
+
  const sec=(n,t,b)=>`<section class="cs"><h3><span>${n}</span>${t}</h3>${b}</section>`;
- return `<div class="card simple" data-call="${cls}"><div class="ctitle">${esc(ind.name)} <span>· ${esc(city)}, ${esc(st.name)}</span></div>
-  ${sec(1,'What it is',s1)}${sec(2,'How it makes money',s2)}${sec(3,'Our view',s3)}${sec(4,'Why',s4)}${sec(5,'What to monitor',s5)}
-  <p class="upd">Updated ${esc(fmtIST(S.updated_ist||CARDS.updated_ist))}${CARDS.filings_fetched?` · company filings checked ${esc(dLab(CARDS.filings_fetched))}`:''}. Refreshes automatically with each official-data run. Decision aid, not a substitute for credit judgment.</p></div>`+fbBox(CUR,ind,ct)}
+ return `<div class="card simple">
+  <div class="ctitle">${esc(ind.name)} <span>· ${esc(city)}, ${esc(st.name)}</span></div>
+  <div class="tags">${tags.join('')}</div>
+  ${sec(1,'Understand the industry & how it makes money',s1)}
+  ${sec(2,'Latest developments',s2)}
+  ${sec(3,'Key risks & what to watch',s3)}
+  ${sec(4,'What to check with the borrower',s4)}
+  <p class="upd">Updated ${esc(fmtIST(S.updated_ist||CARDS.updated_ist))}${CARDS.filings_fetched?` · company filings checked ${esc(dLab(CARDS.filings_fetched))}`:''}. Refreshes automatically with each official-data run. Credit briefing aid, not a substitute for independent appraisal.</p>
+ </div>`+fbBox();
+}
 </script></body></html>
