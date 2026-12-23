@@ -203,9 +203,12 @@ def discover(dataset, cfg, state, health, today=None, validator=None):
             if not cands:
                 raise RuntimeError("no candidate URL found")
             last_err = None
+            prev_period = (state.get(dataset) or {}).get("period")
             for u in cands:
                 try:
                     payload, period = validator(u)
+                    if prev_period and period and period < prev_period and sid not in ("last_known", "cache"):
+                        raise RuntimeError(f"older than cached period {prev_period} (got {period})")
                     health.append({"dataset": dataset, "source": sid, "ok": True, "error": None, "url": u, "period": period})
                     prev = state.get(dataset, {})
                     state[dataset] = {"url": u, "period": period, "discovered_by": sid, "payload": payload,
@@ -276,7 +279,7 @@ def validate_exports(url):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(b); f.flush()
         t = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, timeout=60).stdout
-    m = re.search(r"Quick%20Estimates%20(\w+)%20(\d{4})", url) or re.search(r"Quick Estimates (\w+) (\d{4})", url)
+    m = re.search(r"Quick(?:%20|[\s_-])+Estimates(?:%20|[\s_-])+(\w+)(?:%20|[\s_-])+(\d{4})", url, re.I)
     period = month_end(int(m.group(2)), MON3[m.group(1)[:3].lower()]).isoformat() if m else None
     data = parse_exports_text(t, period)
     if len(data) < 25:

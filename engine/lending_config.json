@@ -103,7 +103,7 @@
         {
           "id": "seed",
           "method": "static",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329475"
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343772&reg=48&lang=2"
         },
         {
           "id": "cache",
@@ -117,6 +117,12 @@
       "release": "~15th of month+1",
       "max_age_days": 70,
       "chain": [
+        {
+          "id": "commerce_pattern_lg",
+          "method": "url_pattern",
+          "url": "https://www.commerce.gov.in/files/{rel_yyyy_mm}/Quick%20Estimates%20{month_name}%20{year}_LG.pdf",
+          "lookback_months": 3
+        },
         {
           "id": "commerce_pattern",
           "method": "url_pattern",
@@ -168,6 +174,12 @@
       "release": "1st of month+1",
       "max_age_days": 70,
       "chain": [
+        {
+          "id": "gstn_pattern_v2",
+          "method": "url_pattern",
+          "url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_{mon3_lower}_{year}_for_publishing.pdf",
+          "lookback_months": 3
+        },
         {
           "id": "gstn_pattern",
           "method": "url_pattern",
