@@ -204,7 +204,7 @@
   }
  },
  "exports_qe": {
-  "checked_ist": "2026-12-23 17:23",
+  "checked_ist": "2026-12-23 20:22",
   "discovered_by": "commerce_pattern_lg",
   "first_seen": "2026-12-23",
   "payload": {
@@ -663,7 +663,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2026-12-23 17:23",
+  "checked_ist": "2026-12-23 20:22",
   "discovered_by": "gstn_pattern_v2",
   "first_seen": "2026-12-23",
   "payload": {
@@ -1020,7 +1020,7 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2026-12-23 17:23",
+  "checked_ist": "2026-12-23 20:22",
   "discovered_by": "deepseek_site_search",
   "first_seen": "2026-12-23",
   "payload": {
@@ -1229,12 +1229,12 @@
   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343772&lang=1&reg=3#4"
  },
  "power_state": {
-  "checked_ist": "2026-12-23 17:23",
+  "checked_ist": "2026-12-23 20:24",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/9be78101-e529-49cb-a14e-20eace36a3b6",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/571c0c12-dca6-411e-8a45-16b4adfa1e2e",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1453,13 +1453,13 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/05538dbc-891b-4ebb-9c01-484743eb6c4d"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/956f2e19-9770-49a4-b99a-2896ba234aee"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
  },
  "rbi_sibc": {
-  "checked_ist": "2026-12-23 17:23",
+  "checked_ist": "2026-12-23 20:22",
   "discovered_by": "last_known",
   "first_seen": "2026-11-30",
   "payload": {
