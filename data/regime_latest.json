@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-24 20:19 IST",
-  "run_id": "20261224T201839-178fb7",
+  "generated_at_ist": "2026-12-24 22:56 IST",
+  "run_id": "20261224T225531-bca4c6",
   "snapshot_date": "2026-12-24",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -157,7 +157,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 90.06999969482422,
+        "current_value": 90.7300033569336,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -208,7 +208,7 @@
       "credit_direction": 0.0,
       "asset_quality": 0.0,
       "liquidity": -0.333,
-      "commodities": -1.0,
+      "commodities": 0.0,
       "inflation": 1.0,
       "risk_off": -1.0
     },
@@ -262,7 +262,7 @@
         "impacts": {
           "rates": 0.45,
           "growth": 0.0,
-          "commodities": 0.3
+          "commodities": -0.0
         },
         "verdict": "own",
         "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.45)."
@@ -439,9 +439,9 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 90.06999969482422,
+      "value": 90.7300033569336,
       "prior_value": 90.6500015258789,
-      "direction": -1,
+      "direction": 0,
       "score": null,
       "weight": 1,
       "as_of": "2026-12-24",
@@ -451,7 +451,7 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
       "status": "failed",
       "checks": [
-        "MISMATCH yahoo=87.84 vs 90.06999969482422 (tol ('rel', 0.02))"
+        "MISMATCH yahoo=88.28 vs 90.7300033569336 (tol ('rel', 0.02))"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
@@ -644,7 +644,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.072998046875,
+      "value": 106.05799865722656,
       "prior_value": 106.37000274658203,
       "direction": -1,
       "score": null,
