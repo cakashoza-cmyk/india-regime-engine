@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-25 17:19 IST",
-  "run_id": "20261225T171859-cd11e2",
+  "generated_at_ist": "2026-12-26 00:37 IST",
+  "run_id": "20261226T003658-d093e1",
   "snapshot_date": "2026-12-25",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -469,7 +469,7 @@
       "direction": 0,
       "score": 0,
       "weight": 2,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -480,11 +480,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-25",
+      "data_period": "2026-12-26",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-25"
+      "release_date": "2026-12-26"
     },
     {
       "indicator": "india10y",
@@ -1080,8 +1080,8 @@
     {
       "indicator": "india10y",
       "source": "tradingeconomics (check)",
-      "ok": true,
-      "error": null
+      "ok": false,
+      "error": "value not found: The yield on India 10Y Bond Yield held steady at 7.25% on December 24, 2026. Over the past month, the yield has edged up"
     },
     {
       "indicator": "iip_yoy",
@@ -1141,13 +1141,13 @@
       "indicator": "fii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "dii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "india10y",
