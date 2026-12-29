@@ -1,9 +1,9 @@
 {
  "usdinr_yoy": {
-  "value": 93.48,
+  "value": 93.573,
   "year_ago": 89.829,
-  "yoy_pct": 4.1,
-  "as_of": "2026-12-28",
+  "yoy_pct": 4.2,
+  "as_of": "2026-12-29",
   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?range=1y&interval=1d",
   "source_tier": "market_data"
  }
