@@ -1,21 +1,21 @@
 {
-  "generated_at_ist": "2026-12-30 23:28 IST",
-  "run_id": "20261230T232735-a9f17f",
+  "generated_at_ist": "2026-12-31 01:28 IST",
+  "run_id": "20261231T012810-1820c7",
   "snapshot_date": "2026-12-30",
   "regime_label": "Unclear",
   "sub_label": "emerging",
   "stage": 2,
   "scores": {
     "growth": null,
-    "inflation": -1,
+    "inflation": -0.5,
     "liquidity": -0.222,
     "vote": -1,
-    "fragility": -1
+    "fragility": null
   },
   "tier1_flips": 2,
   "tier2_confirmed": false,
   "gap_description": "No macro regime call \u2014 cannot price a gap. STOP.",
-  "sizing_recommendation": "[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, emerging, fragility rising).",
+  "sizing_recommendation": "[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, emerging).",
   "invalidation_conditions": [
     {
       "indicator": "capacity_util",
@@ -80,10 +80,10 @@
       "action": "no change; watch for dials to point",
       "diagnostics": {
         "dials_pointing": 1,
-        "max_strength": 1.0,
+        "max_strength": 0.5,
         "margins": {
           "growth": null,
-          "inflation": 0.7,
+          "inflation": 0.2,
           "liquidity": -0.078
         },
         "checks": {
@@ -157,7 +157,7 @@
       },
       {
         "indicator": "brent",
-        "current_value": 86.94999694824219,
+        "current_value": 84.61000061035156,
         "flip_level": 100.0,
         "flip_direction": "below",
         "is_flipped": true,
@@ -209,12 +209,13 @@
       "asset_quality": 0.0,
       "liquidity": -0.222,
       "commodities": -1.0,
-      "inflation": 1.0,
-      "risk_off": 1.0
+      "inflation": 0.5,
+      "risk_off": 0.0
     },
     "driver_nulls": [
       "growth: null -> 0",
-      "asset_quality: null -> 0"
+      "asset_quality: null -> 0",
+      "risk_off: null -> 0"
     ],
     "sectors": [
       {
@@ -268,17 +269,6 @@
         "why": "Rates (repo + 10Y) is the biggest mover and it helps this sector (+0.45)."
       },
       {
-        "sector": "FMCG",
-        "marginal_driver": "risk_off",
-        "impact": 0.2,
-        "impacts": {
-          "risk_off": 0.2,
-          "inflation": -0.2
-        },
-        "verdict": "TOO CLOSE TO CALL",
-        "why": "risk-off (+0.20) and inflation (-0.20) pull in opposite directions within 20%."
-      },
-      {
         "sector": "IT",
         "marginal_driver": "rates",
         "impact": -0.05,
@@ -289,6 +279,17 @@
         },
         "verdict": "avoid",
         "why": "Rates (repo + 10Y) is the biggest mover and it hurts this sector (-0.05)."
+      },
+      {
+        "sector": "FMCG",
+        "marginal_driver": "inflation",
+        "impact": -0.1,
+        "impacts": {
+          "risk_off": 0.0,
+          "inflation": -0.1
+        },
+        "verdict": "avoid",
+        "why": "Inflation is the biggest mover and it hurts this sector (-0.10)."
       }
     ],
     "position": {
@@ -299,7 +300,7 @@
     },
     "sleeve_view": {
       "action": "PROCEED",
-      "text": "Risk-Off (Strong, emerging, fragility rising).",
+      "text": "Risk-Off (Strong, emerging).",
       "own": [
         "Cash/short-duration",
         "Gold",
@@ -313,7 +314,7 @@
     },
     "paper_label": "PAPER / FOR REVIEW \u2014 not a live trade instruction (backtests showed no confirmed edge).",
     "check_back_date": "2027-01-29",
-    "fragility_level": 1.0,
+    "fragility_level": null,
     "gap_conviction": 1.0
   },
   "indicators": [
@@ -447,25 +448,25 @@
     {
       "indicator": "brent",
       "dial": "inflation",
-      "value": 86.94999694824219,
-      "prior_value": 89.37000274658203,
+      "value": 84.61000061035156,
+      "prior_value": 87.18000030517578,
       "direction": -1,
-      "score": null,
+      "score": 1,
       "weight": 1,
       "as_of": "2026-12-30",
       "is_stale": false,
       "stale_since": null,
       "source": "ice_contract",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZG27.NYM?range=1mo&interval=1d",
-      "status": "failed",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZH27.NYM?range=1mo&interval=1d",
+      "status": "verified",
       "checks": [
-        "MISMATCH yahoo=84.94 vs 86.94999694824219 (tol ('rel', 0.02))"
+        "cross-check yahoo=84.61 within 2%"
       ],
       "note": "ICE Brent active contract (value and prior from the same contract)",
       "source_tier": "market_data",
       "data_period": "2026-12-30",
       "survey_quarter": null,
-      "diagnostics": "excluded: unverified (validation failed)",
+      "diagnostics": "scored",
       "stale_reason": null,
       "release_date": "2026-12-30"
     },
@@ -477,7 +478,7 @@
       "direction": 0,
       "score": 0,
       "weight": 2,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "is_stale": false,
       "stale_since": null,
       "source": "rbi",
@@ -488,11 +489,11 @@
       ],
       "note": "RBI homepage rates panel",
       "source_tier": "official_primary",
-      "data_period": "2026-12-30",
+      "data_period": "2026-12-31",
       "survey_quarter": null,
       "diagnostics": "scored",
       "stale_reason": null,
-      "release_date": "2026-12-30"
+      "release_date": "2026-12-31"
     },
     {
       "indicator": "india10y",
@@ -509,7 +510,7 @@
       "source_url": "https://www.ccilindia.com/tenorwise-indicative-yields",
       "status": "verified",
       "checks": [
-        "cross-check tradingeconomics=7.27 within 0.05",
+        "cross-check tradingeconomics=7.28 within 0.05",
         "official source"
       ],
       "note": "CCIL tenor-wise indicative yield, 9Y-10Y benchmark 6.94% GS 2036",
@@ -652,7 +653,7 @@
     {
       "indicator": "dxy",
       "dial": "liquidity",
-      "value": 106.94300079345703,
+      "value": 106.95600128173828,
       "prior_value": 106.80999755859375,
       "direction": 0,
       "score": null,
@@ -680,23 +681,22 @@
       "value": 25078.65,
       "prior_value": 25274.85,
       "direction": -1,
-      "score": -1,
+      "score": null,
       "weight": 1,
       "as_of": "2026-12-30",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=25078.6504 within 0.5%",
-        "official source"
+        "MISMATCH yahoo=25274.8496 vs 25078.65 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
       "data_period": "2026-12-30",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
       "release_date": "2026-12-30"
     },
@@ -715,7 +715,7 @@
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv",
       "status": "verified",
       "checks": [
-        "cross-check yahoo=62653.4492 within 0.5%",
+        "cross-check yahoo=62849.75 within 0.5%",
         "official source"
       ],
       "note": "NSE official index close file",
@@ -729,9 +729,9 @@
     {
       "indicator": "breadth_200dma",
       "dial": "vote",
-      "value": 60.0,
-      "prior_value": 66.0,
-      "direction": -1,
+      "value": 62.0,
+      "prior_value": 60.0,
+      "direction": 1,
       "score": null,
       "weight": 1,
       "as_of": "2026-12-30",
@@ -743,7 +743,7 @@
       "checks": [
         "single non-official source"
       ],
-      "note": "% of Nifty 50 above 200-DMA (30/50); constituents NSE, prices Yahoo",
+      "note": "% of Nifty 50 above 200-DMA (31/50); constituents NSE, prices Yahoo",
       "source_tier": "market_data",
       "data_period": "2026-12-30",
       "survey_quarter": null,
@@ -757,23 +757,22 @@
       "value": 13.39,
       "prior_value": 13.1,
       "direction": 1,
-      "score": -1,
+      "score": null,
       "weight": 1,
       "as_of": "2026-12-30",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=13.3875 within 2%",
-        "official source"
+        "MISMATCH yahoo=13.1 vs 13.39 (tol ('rel', 0.02))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
       "data_period": "2026-12-30",
       "survey_quarter": null,
-      "diagnostics": "scored",
+      "diagnostics": "excluded: unverified (validation failed)",
       "stale_reason": null,
       "release_date": "2026-12-30"
     },
@@ -859,17 +858,16 @@
       "value": 27725.3,
       "prior_value": 27956.05,
       "direction": -1,
-      "score": -1,
+      "score": 0,
       "weight": 0,
       "as_of": "2026-12-30",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=27725.3008 within 0.5%",
-        "official source"
+        "MISMATCH yahoo=27956.0508 vs 27725.3 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
@@ -885,17 +883,16 @@
       "value": 11060.25,
       "prior_value": 11313.65,
       "direction": -1,
-      "score": -1,
+      "score": 0,
       "weight": 0,
       "as_of": "2026-12-30",
       "is_stale": false,
       "stale_since": null,
       "source": "nse_archive",
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv",
-      "status": "verified",
+      "status": "failed",
       "checks": [
-        "cross-check yahoo=11060.25 within 0.5%",
-        "official source"
+        "MISMATCH yahoo=11313.6504 vs 11060.25 (tol ('rel', 0.005))"
       ],
       "note": "NSE official index close file",
       "source_tier": "official_primary",
@@ -1149,13 +1146,13 @@
       "indicator": "fii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "dii_net",
       "source": "NSE provisional cash CM (fiidiiTradeReact) \u2014 equity only, not NSDL grand total",
       "ok": true,
-      "error": "Moneycontrol FII/DII page fetched but cash CM numbers not parsed; trying NSE."
+      "error": "Moneycontrol FII/DII scrape failed (HTTPError: HTTP Error 403: Forbidden); trying NSE cash CM API."
     },
     {
       "indicator": "india10y",
@@ -1208,7 +1205,7 @@
   ],
   "alert": {
     "sent": [],
-    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\nSource failures (stale carried): india10y\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, emerging, fragility rising).",
+    "text": "Macro Regime Engine\nInvalidation triggered: CPI > 6.0%\nSource failures (stale carried): india10y\n[PAPER] WAIT size 0.00 (invalidation triggered); sleeve: Risk-Off (Strong, emerging).",
     "note": "skipped: no TELEGRAM_*/SMTP_* secrets"
   }
 }
