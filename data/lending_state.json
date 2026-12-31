@@ -201,10 +201,111 @@
    "S1:4.7": 12.32,
    "S1:4.8": 72.95,
    "S1:4.9": 13.7
+  },
+  "2026-11-30": {
+   "1": 17.97,
+   "2": 19.89,
+   "2.1": 23.48,
+   "2.10": 23.42,
+   "2.11": 18.64,
+   "2.12": 19.19,
+   "2.13": 17.2,
+   "2.13.1": 21.39,
+   "2.13.2": 8.18,
+   "2.14": 36.71,
+   "2.14.1": 35.15,
+   "2.14.2": 37.15,
+   "2.15": 35.34,
+   "2.16": 23.11,
+   "2.17": 26.38,
+   "2.18": 12.83,
+   "2.18.1": 21.4,
+   "2.18.2": -13.15,
+   "2.18.3": 4.42,
+   "2.18.4": 44.19,
+   "2.18.5": 38.55,
+   "2.18.6": -14.27,
+   "2.18.7": 8.25,
+   "2.19": 17.35,
+   "2.2": 29.82,
+   "2.2.1": -1.26,
+   "2.2.2": 56.77,
+   "2.2.3": 28.23,
+   "2.2.4": 29.33,
+   "2.3": 9.19,
+   "2.4": 19.64,
+   "2.4.1": 14.93,
+   "2.4.2": 32.33,
+   "2.4.3": 18.68,
+   "2.4.4": 23.39,
+   "2.5": 10.16,
+   "2.6": 20.06,
+   "2.7": 16.08,
+   "2.8": 21.02,
+   "2.9": 26.81,
+   "2.9.1": 63.99,
+   "2.9.2": 22.42,
+   "2.9.3": 22.05,
+   "2.9.4": 21.84,
+   "3": 25.14,
+   "3.1": 23.12,
+   "3.10": 17.42,
+   "3.2": 38.46,
+   "3.3": 24.91,
+   "3.4": -1.04,
+   "3.5": 31.67,
+   "3.6": 16.43,
+   "3.7": 21.03,
+   "3.7.1": 26.66,
+   "3.7.2": 14.61,
+   "3.8": 26.76,
+   "3.9": 33.6,
+   "3.9.1": 7.12,
+   "3.9.2": 43.71,
+   "4": 15.88,
+   "4.1": 6.61,
+   "4.2": 10.7,
+   "4.3": 53.85,
+   "4.4": 25.9,
+   "4.5": 9.17,
+   "4.6": 12.38,
+   "4.7": 13.85,
+   "4.8": 62.98,
+   "4.9": 14.84,
+   "S1:1": 17.97,
+   "S1:2": 19.89,
+   "S1:2.1": 23.75,
+   "S1:2.2": 32.27,
+   "S1:2.3": 16.92,
+   "S1:3": 25.14,
+   "S1:3.1": 23.12,
+   "S1:3.10": 17.42,
+   "S1:3.2": 38.46,
+   "S1:3.3": 24.91,
+   "S1:3.4": -1.04,
+   "S1:3.5": 31.67,
+   "S1:3.6": 16.43,
+   "S1:3.7": 21.03,
+   "S1:3.7.1": 26.66,
+   "S1:3.7.2": 14.61,
+   "S1:3.8": 26.76,
+   "S1:3.9": 33.6,
+   "S1:3.9.1": 7.12,
+   "S1:3.9.2": 43.71,
+   "S1:4": 15.88,
+   "S1:4.1": 6.61,
+   "S1:4.2": 10.7,
+   "S1:4.3": 53.85,
+   "S1:4.4": 25.9,
+   "S1:4.5": 9.17,
+   "S1:4.6": 12.38,
+   "S1:4.7": 13.85,
+   "S1:4.8": 62.98,
+   "S1:4.9": 14.84
   }
  },
  "exports_qe": {
-  "checked_ist": "2026-12-31 01:32",
+  "checked_ist": "2026-12-31 18:15",
   "discovered_by": "commerce_pattern_lg",
   "first_seen": "2026-12-23",
   "payload": {
@@ -663,7 +764,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2026-12-31 01:33",
+  "checked_ist": "2026-12-31 18:15",
   "discovered_by": "gstn_pattern_v2",
   "first_seen": "2026-12-23",
   "payload": {
@@ -1020,9 +1121,9 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2026-12-31 01:32",
+  "checked_ist": "2026-12-31 18:15",
   "discovered_by": "deepseek_site_search",
-  "first_seen": "2026-12-28",
+  "first_seen": "2026-12-31",
   "payload": {
    "rows": {
     "10": {
@@ -1226,15 +1327,15 @@
    }
   },
   "period": "2026-11-30",
-  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355902&reg=48&lang=2#1"
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355902&reg=48&lang=2#3"
  },
  "power_state": {
-  "checked_ist": "2026-12-31 01:33",
+  "checked_ist": "2026-12-31 18:15",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/0b972207-79c3-4d0c-a047-f10ded7d7014",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/cffb2b4f-27f2-45ac-b443-ccbfa6557e16",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1453,914 +1554,914 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/717cc402-d54a-472b-8d4b-583ba027627e"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/c4e2e3c2-39b0-4db1-ad97-f240109ed21e"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
  },
  "rbi_sibc": {
-  "checked_ist": "2026-12-31 01:32",
-  "discovered_by": "last_known",
-  "first_seen": "2026-11-30",
+  "checked_ist": "2026-12-31 18:15",
+  "discovered_by": "rbi_press_list",
+  "first_seen": "2026-12-31",
   "payload": {
-   "release_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64074",
+   "release_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64297",
    "rows": {
     "1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.85,
+     "fy_pct": 7.86,
      "name": "Agriculture and Allied Activities",
-     "outstanding_cr": 2824625,
-     "outstanding_yago_cr": 2402610,
-     "yoy_pct": 17.56
+     "outstanding_cr": 2851485,
+     "outstanding_yago_cr": 2417205,
+     "yoy_pct": 17.97
     },
     "2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.13,
+     "fy_pct": 10.44,
      "name": "Industry (Micro and Small, Medium and Large)",
-     "outstanding_cr": 4985495,
-     "outstanding_yago_cr": 4221347,
-     "yoy_pct": 18.1
+     "outstanding_cr": 5091706,
+     "outstanding_yago_cr": 4246903,
+     "yoy_pct": 19.89
     },
     "2.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 26.11,
+     "fy_pct": 27.65,
      "name": "Mining and Quarrying (incl. Coal)",
-     "outstanding_cr": 77331,
-     "outstanding_yago_cr": 62383,
-     "yoy_pct": 23.96
+     "outstanding_cr": 78280,
+     "outstanding_yago_cr": 63395,
+     "yoy_pct": 23.48
     },
     "2.10": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 14.1,
+     "fy_pct": 16.15,
      "name": "Rubber, Plastic and their Products",
-     "outstanding_cr": 128668,
-     "outstanding_yago_cr": 106769,
-     "yoy_pct": 20.51
+     "outstanding_cr": 130976,
+     "outstanding_yago_cr": 106119,
+     "yoy_pct": 23.42
     },
     "2.11": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": -2.32,
+     "fy_pct": -1.18,
      "name": "Glass and Glassware",
-     "outstanding_cr": 16070,
-     "outstanding_yago_cr": 13774,
-     "yoy_pct": 16.67
+     "outstanding_cr": 16258,
+     "outstanding_yago_cr": 13704,
+     "yoy_pct": 18.64
     },
     "2.12": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 12.43,
+     "fy_pct": 15.59,
      "name": "Cement and Cement Products",
-     "outstanding_cr": 73360,
-     "outstanding_yago_cr": 62076,
-     "yoy_pct": 18.18
+     "outstanding_cr": 75421,
+     "outstanding_yago_cr": 63279,
+     "yoy_pct": 19.19
     },
     "2.13": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.37,
+     "fy_pct": 8.31,
      "name": "Basic Metal and Metal Product",
-     "outstanding_cr": 552165,
-     "outstanding_yago_cr": 479418,
-     "yoy_pct": 15.17
+     "outstanding_cr": 562231,
+     "outstanding_yago_cr": 479726,
+     "yoy_pct": 17.2
     },
     "2.13.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.46,
+     "fy_pct": 10.86,
      "name": "Iron and Steel",
-     "outstanding_cr": 388841,
-     "outstanding_yago_cr": 326341,
-     "yoy_pct": 19.15
+     "outstanding_cr": 397460,
+     "outstanding_yago_cr": 327414,
+     "yoy_pct": 21.39
     },
     "2.13.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 1.7,
+     "fy_pct": 2.6,
      "name": "Other Metal and Metal Product",
-     "outstanding_cr": 163324,
-     "outstanding_yago_cr": 153077,
-     "yoy_pct": 6.69
+     "outstanding_cr": 164771,
+     "outstanding_yago_cr": 152312,
+     "yoy_pct": 8.18
     },
     "2.14": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 16.1,
+     "fy_pct": 18.74,
      "name": "All Engineering",
-     "outstanding_cr": 369467,
-     "outstanding_yago_cr": 276357,
-     "yoy_pct": 33.69
+     "outstanding_cr": 377883,
+     "outstanding_yago_cr": 276408,
+     "yoy_pct": 36.71
     },
     "2.14.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 38.07,
+     "fy_pct": 37.75,
      "name": "Electronics",
-     "outstanding_cr": 82713,
-     "outstanding_yago_cr": 60962,
-     "yoy_pct": 35.68
+     "outstanding_cr": 82517,
+     "outstanding_yago_cr": 61056,
+     "yoy_pct": 35.15
     },
     "2.14.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 11.0,
+     "fy_pct": 14.33,
      "name": "Others",
-     "outstanding_cr": 286754,
-     "outstanding_yago_cr": 215395,
-     "yoy_pct": 33.13
+     "outstanding_cr": 295366,
+     "outstanding_yago_cr": 215352,
+     "yoy_pct": 37.15
     },
     "2.15": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 21.4,
+     "fy_pct": 22.2,
      "name": "Vehicles, Vehicle Parts and Transport Equipment",
-     "outstanding_cr": 172464,
-     "outstanding_yago_cr": 128206,
-     "yoy_pct": 34.52
+     "outstanding_cr": 173607,
+     "outstanding_yago_cr": 128273,
+     "yoy_pct": 35.34
     },
     "2.16": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.75,
+     "fy_pct": 4.54,
      "name": "Gems and Jewellery",
-     "outstanding_cr": 133822,
-     "outstanding_yago_cr": 104188,
-     "yoy_pct": 28.44
+     "outstanding_cr": 129839,
+     "outstanding_yago_cr": 105463,
+     "yoy_pct": 23.11
     },
     "2.17": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 15.15,
+     "fy_pct": 16.09,
      "name": "Construction",
-     "outstanding_cr": 211115,
-     "outstanding_yago_cr": 167018,
-     "yoy_pct": 26.4
+     "outstanding_cr": 212846,
+     "outstanding_yago_cr": 168415,
+     "yoy_pct": 26.38
     },
     "2.18": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 4.06,
+     "fy_pct": 6.39,
      "name": "Infrastructure",
-     "outstanding_cr": 1560954,
-     "outstanding_yago_cr": 1403090,
-     "yoy_pct": 11.25
+     "outstanding_cr": 1595902,
+     "outstanding_yago_cr": 1414456,
+     "yoy_pct": 12.83
     },
     "2.18.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.05,
+     "fy_pct": 9.08,
      "name": "Power",
-     "outstanding_cr": 897791,
-     "outstanding_yago_cr": 749161,
-     "yoy_pct": 19.84
+     "outstanding_cr": 923453,
+     "outstanding_yago_cr": 760686,
+     "yoy_pct": 21.4
     },
     "2.18.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": -10.63,
+     "fy_pct": -10.16,
      "name": "Telecommunications",
-     "outstanding_cr": 100159,
-     "outstanding_yago_cr": 114625,
-     "yoy_pct": -12.62
+     "outstanding_cr": 100690,
+     "outstanding_yago_cr": 115929,
+     "yoy_pct": -13.15
     },
     "2.18.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 2.69,
+     "fy_pct": 4.48,
      "name": "Roads",
-     "outstanding_cr": 349936,
-     "outstanding_yago_cr": 339924,
-     "yoy_pct": 2.95
+     "outstanding_cr": 356033,
+     "outstanding_yago_cr": 340969,
+     "yoy_pct": 4.42
     },
     "2.18.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 35.12,
+     "fy_pct": 33.03,
      "name": "Airports",
-     "outstanding_cr": 9322,
-     "outstanding_yago_cr": 6263,
-     "yoy_pct": 48.84
+     "outstanding_cr": 9178,
+     "outstanding_yago_cr": 6365,
+     "yoy_pct": 44.19
     },
     "2.18.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 4.67,
+     "fy_pct": 21.04,
      "name": "Ports",
-     "outstanding_cr": 9205,
-     "outstanding_yago_cr": 7588,
-     "yoy_pct": 21.3
+     "outstanding_cr": 10644,
+     "outstanding_yago_cr": 7683,
+     "yoy_pct": 38.55
     },
     "2.18.6": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 12.83,
+     "fy_pct": 13.63,
      "name": "Railways (other than Indian Railways)",
-     "outstanding_cr": 7594,
-     "outstanding_yago_cr": 7197,
-     "yoy_pct": 5.5
+     "outstanding_cr": 7648,
+     "outstanding_yago_cr": 8921,
+     "yoy_pct": -14.27
     },
     "2.18.7": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 4.94,
+     "fy_pct": 5.68,
      "name": "Other Infrastructure",
-     "outstanding_cr": 186949,
-     "outstanding_yago_cr": 178331,
-     "yoy_pct": 4.83
+     "outstanding_cr": 188256,
+     "outstanding_yago_cr": 173903,
+     "yoy_pct": 8.25
     },
     "2.19": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.21,
+     "fy_pct": 10.07,
      "name": "Other Industries",
-     "outstanding_cr": 380439,
-     "outstanding_yago_cr": 330458,
-     "yoy_pct": 15.12
+     "outstanding_cr": 394263,
+     "outstanding_yago_cr": 335957,
+     "yoy_pct": 17.35
     },
     "2.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 3.76,
+     "fy_pct": 9.23,
      "name": "Food Processing",
-     "outstanding_cr": 261227,
-     "outstanding_yago_cr": 211429,
-     "yoy_pct": 23.55
+     "outstanding_cr": 274991,
+     "outstanding_yago_cr": 211824,
+     "yoy_pct": 29.82
     },
     "2.2.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": -50.74,
+     "fy_pct": -48.61,
      "name": "Sugar",
-     "outstanding_cr": 14652,
-     "outstanding_yago_cr": 15164,
-     "yoy_pct": -3.38
+     "outstanding_cr": 15283,
+     "outstanding_yago_cr": 15478,
+     "yoy_pct": -1.26
     },
     "2.2.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 18.29,
+     "fy_pct": 27.0,
      "name": "Edible Oils and Vanaspati",
-     "outstanding_cr": 31026,
-     "outstanding_yago_cr": 21228,
-     "yoy_pct": 46.16
+     "outstanding_cr": 33313,
+     "outstanding_yago_cr": 21249,
+     "yoy_pct": 56.77
     },
     "2.2.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 22.52,
+     "fy_pct": 24.2,
      "name": "Tea",
-     "outstanding_cr": 6292,
-     "outstanding_yago_cr": 5131,
-     "yoy_pct": 22.64
+     "outstanding_cr": 6378,
+     "outstanding_yago_cr": 4974,
+     "yoy_pct": 28.23
     },
     "2.2.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 9.76,
+     "fy_pct": 15.41,
      "name": "Others",
-     "outstanding_cr": 209256,
-     "outstanding_yago_cr": 169905,
-     "yoy_pct": 23.16
+     "outstanding_cr": 220016,
+     "outstanding_yago_cr": 170123,
+     "yoy_pct": 29.33
     },
     "2.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": -2.04,
+     "fy_pct": 0.51,
      "name": "Beverage and Tobacco",
-     "outstanding_cr": 37928,
-     "outstanding_yago_cr": 33896,
-     "yoy_pct": 11.89
+     "outstanding_cr": 38914,
+     "outstanding_yago_cr": 35639,
+     "yoy_pct": 9.19
     },
     "2.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 9.32,
+     "fy_pct": 11.19,
      "name": "Textiles",
-     "outstanding_cr": 330162,
-     "outstanding_yago_cr": 280457,
-     "yoy_pct": 17.72
+     "outstanding_cr": 335807,
+     "outstanding_yago_cr": 280690,
+     "yoy_pct": 19.64
     },
     "2.4.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 2.86,
+     "fy_pct": 6.07,
      "name": "Cotton Textiles",
-     "outstanding_cr": 113450,
-     "outstanding_yago_cr": 100482,
-     "yoy_pct": 12.91
+     "outstanding_cr": 116992,
+     "outstanding_yago_cr": 101796,
+     "yoy_pct": 14.93
     },
     "2.4.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 23.09,
+     "fy_pct": 26.39,
      "name": "Jute Textiles",
-     "outstanding_cr": 6147,
-     "outstanding_yago_cr": 4844,
-     "yoy_pct": 26.91
+     "outstanding_cr": 6312,
+     "outstanding_yago_cr": 4770,
+     "yoy_pct": 32.33
     },
     "2.4.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 11.08,
+     "fy_pct": 13.6,
      "name": "Man-Made Textiles",
-     "outstanding_cr": 57828,
-     "outstanding_yago_cr": 50231,
-     "yoy_pct": 15.12
+     "outstanding_cr": 59142,
+     "outstanding_yago_cr": 49833,
+     "yoy_pct": 18.68
     },
     "2.4.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 13.42,
+     "fy_pct": 13.89,
      "name": "Other Textiles",
-     "outstanding_cr": 152736,
-     "outstanding_yago_cr": 124900,
-     "yoy_pct": 22.29
+     "outstanding_cr": 153361,
+     "outstanding_yago_cr": 124291,
+     "yoy_pct": 23.39
     },
     "2.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 5.37,
+     "fy_pct": 4.07,
      "name": "Leather and Leather Products",
-     "outstanding_cr": 14890,
-     "outstanding_yago_cr": 13313,
-     "yoy_pct": 11.85
+     "outstanding_cr": 14707,
+     "outstanding_yago_cr": 13350,
+     "yoy_pct": 10.16
     },
     "2.6": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 10.7,
+     "fy_pct": 12.2,
      "name": "Wood and Wood Products",
-     "outstanding_cr": 34376,
-     "outstanding_yago_cr": 29076,
-     "yoy_pct": 18.23
+     "outstanding_cr": 34842,
+     "outstanding_yago_cr": 29020,
+     "yoy_pct": 20.06
     },
     "2.7": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.41,
+     "fy_pct": 9.56,
      "name": "Paper and Paper Products",
-     "outstanding_cr": 64150,
-     "outstanding_yago_cr": 56133,
-     "yoy_pct": 14.28
+     "outstanding_cr": 64828,
+     "outstanding_yago_cr": 55848,
+     "yoy_pct": 16.08
     },
     "2.8": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 1.38,
+     "fy_pct": 2.15,
      "name": "Petroleum, Coal Products and Nuclear Fuels",
-     "outstanding_cr": 207011,
-     "outstanding_yago_cr": 170664,
-     "yoy_pct": 21.3
+     "outstanding_cr": 208592,
+     "outstanding_yago_cr": 172362,
+     "yoy_pct": 21.02
     },
     "2.9": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 16.65,
+     "fy_pct": 20.41,
      "name": "Chemicals and Chemical Products",
-     "outstanding_cr": 359896,
-     "outstanding_yago_cr": 292641,
-     "yoy_pct": 22.98
+     "outstanding_cr": 371520,
+     "outstanding_yago_cr": 292974,
+     "yoy_pct": 26.81
     },
     "2.9.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 74.43,
+     "fy_pct": 76.94,
      "name": "Fertiliser",
-     "outstanding_cr": 53526,
-     "outstanding_yago_cr": 31736,
-     "yoy_pct": 68.66
+     "outstanding_cr": 54296,
+     "outstanding_yago_cr": 33109,
+     "yoy_pct": 63.99
     },
     "2.9.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.78,
+     "fy_pct": 8.08,
      "name": "Drugs and Pharmaceuticals",
-     "outstanding_cr": 111724,
-     "outstanding_yago_cr": 93393,
-     "yoy_pct": 19.63
+     "outstanding_cr": 113087,
+     "outstanding_yago_cr": 92377,
+     "yoy_pct": 22.42
     },
     "2.9.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.63,
+     "fy_pct": 18.2,
      "name": "Petro Chemicals",
-     "outstanding_cr": 39239,
-     "outstanding_yago_cr": 36411,
-     "yoy_pct": 7.76
+     "outstanding_cr": 43494,
+     "outstanding_yago_cr": 35637,
+     "yoy_pct": 22.05
     },
     "2.9.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 13.91,
+     "fy_pct": 17.75,
      "name": "Others",
-     "outstanding_cr": 155408,
-     "outstanding_yago_cr": 131101,
-     "yoy_pct": 18.54
+     "outstanding_cr": 160643,
+     "outstanding_yago_cr": 131851,
+     "yoy_pct": 21.84
     },
     "3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.86,
+     "fy_pct": 9.95,
      "name": "Services",
-     "outstanding_cr": 6529574,
-     "outstanding_yago_cr": 5254559,
-     "yoy_pct": 24.26
+     "outstanding_cr": 6595274,
+     "outstanding_yago_cr": 5270311,
+     "yoy_pct": 25.14
     },
     "3.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.92,
+     "fy_pct": 7.82,
      "name": "Transport Operators",
-     "outstanding_cr": 249687,
-     "outstanding_yago_cr": 203778,
-     "yoy_pct": 22.53
+     "outstanding_cr": 251771,
+     "outstanding_yago_cr": 204487,
+     "yoy_pct": 23.12
     },
     "3.10": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.08,
+     "fy_pct": 6.91,
      "name": "Other Services3",
-     "outstanding_cr": 1332467,
-     "outstanding_yago_cr": 1157425,
-     "yoy_pct": 15.12
+     "outstanding_cr": 1342980,
+     "outstanding_yago_cr": 1143723,
+     "yoy_pct": 17.42
     },
     "3.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 18.46,
+     "fy_pct": 23.7,
      "name": "Computer Software",
-     "outstanding_cr": 54144,
-     "outstanding_yago_cr": 39546,
-     "yoy_pct": 36.91
+     "outstanding_cr": 56542,
+     "outstanding_yago_cr": 40838,
+     "yoy_pct": 38.46
     },
     "3.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 11.38,
+     "fy_pct": 12.19,
      "name": "Tourism, Hotels and Restaurants",
-     "outstanding_cr": 114233,
-     "outstanding_yago_cr": 91533,
-     "yoy_pct": 24.8
+     "outstanding_cr": 115059,
+     "outstanding_yago_cr": 92110,
+     "yoy_pct": 24.91
     },
     "3.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 0.29,
+     "fy_pct": 2.71,
      "name": "Shipping",
-     "outstanding_cr": 10420,
-     "outstanding_yago_cr": 9958,
-     "yoy_pct": 4.65
+     "outstanding_cr": 10672,
+     "outstanding_yago_cr": 10784,
+     "yoy_pct": -1.04
     },
     "3.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 21.61,
+     "fy_pct": 21.57,
      "name": "Aviation",
-     "outstanding_cr": 64078,
-     "outstanding_yago_cr": 47561,
-     "yoy_pct": 34.73
+     "outstanding_cr": 64055,
+     "outstanding_yago_cr": 48648,
+     "yoy_pct": 31.67
     },
     "3.6": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.41,
+     "fy_pct": 7.55,
      "name": "Professional Services",
-     "outstanding_cr": 233324,
-     "outstanding_yago_cr": 201327,
-     "yoy_pct": 15.89
+     "outstanding_cr": 235826,
+     "outstanding_yago_cr": 202552,
+     "yoy_pct": 16.43
     },
     "3.7": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.49,
+     "fy_pct": 7.78,
      "name": "Trade",
-     "outstanding_cr": 1487535,
-     "outstanding_yago_cr": 1229974,
-     "yoy_pct": 20.94
+     "outstanding_cr": 1491537,
+     "outstanding_yago_cr": 1232338,
+     "yoy_pct": 21.03
     },
     "3.7.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.43,
+     "fy_pct": 7.36,
      "name": "Wholesale Trade1",
-     "outstanding_cr": 825052,
-     "outstanding_yago_cr": 655438,
-     "yoy_pct": 25.88
+     "outstanding_cr": 832257,
+     "outstanding_yago_cr": 657093,
+     "yoy_pct": 26.66
     },
     "3.7.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.84,
+     "fy_pct": 8.32,
      "name": "Retail Trade",
-     "outstanding_cr": 662483,
-     "outstanding_yago_cr": 574537,
-     "yoy_pct": 15.31
+     "outstanding_cr": 659280,
+     "outstanding_yago_cr": 575246,
+     "yoy_pct": 14.61
     },
     "3.8": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 14.81,
+     "fy_pct": 15.92,
      "name": "Commercial Real Estate",
-     "outstanding_cr": 716555,
-     "outstanding_yago_cr": 569798,
-     "yoy_pct": 25.76
+     "outstanding_cr": 723498,
+     "outstanding_yago_cr": 570769,
+     "yoy_pct": 26.76
     },
     "3.9": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 9.53,
+     "fy_pct": 11.28,
      "name": "Non-Banking Financial Companies (NBFCs)2 of which,",
-     "outstanding_cr": 2267130,
-     "outstanding_yago_cr": 1703659,
-     "yoy_pct": 33.07
+     "outstanding_cr": 2303334,
+     "outstanding_yago_cr": 1724061,
+     "yoy_pct": 33.6
     },
     "3.9.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 0.87,
+     "fy_pct": -0.64,
      "name": "Housing Finance Companies (HFCs)",
-     "outstanding_cr": 376578,
-     "outstanding_yago_cr": 332125,
-     "yoy_pct": 13.38
+     "outstanding_cr": 370957,
+     "outstanding_yago_cr": 346314,
+     "yoy_pct": 7.12
     },
     "3.9.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.03,
+     "fy_pct": 4.35,
      "name": "Public Financial Institutions (PFIs)",
-     "outstanding_cr": 369780,
-     "outstanding_yago_cr": 247504,
-     "yoy_pct": 49.4
+     "outstanding_cr": 363930,
+     "outstanding_yago_cr": 253237,
+     "yoy_pct": 43.71
     },
     "4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.55,
+     "fy_pct": 8.77,
      "name": "Personal Loans",
-     "outstanding_cr": 7503944,
-     "outstanding_yago_cr": 6517986,
-     "yoy_pct": 15.13
+     "outstanding_cr": 7589126,
+     "outstanding_yago_cr": 6549004,
+     "yoy_pct": 15.88
     },
     "4.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.2,
+     "fy_pct": 11.78,
      "name": "Consumer Durables",
-     "outstanding_cr": 23763,
-     "outstanding_yago_cr": 23646,
-     "yoy_pct": 0.5
+     "outstanding_cr": 24550,
+     "outstanding_yago_cr": 23028,
+     "yoy_pct": 6.61
     },
     "4.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 4.6,
+     "fy_pct": 5.41,
      "name": "Housing (Including Priority Sector Housing)",
-     "outstanding_cr": 3510243,
-     "outstanding_yago_cr": 3187260,
-     "yoy_pct": 10.13
+     "outstanding_cr": 3537240,
+     "outstanding_yago_cr": 3195233,
+     "yoy_pct": 10.7
     },
     "4.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 28.12,
+     "fy_pct": 31.11,
      "name": "Advances against Fixed Deposits (Including FCNR (B), NRNR Deposits etc.)",
-     "outstanding_cr": 216668,
-     "outstanding_yago_cr": 147374,
-     "yoy_pct": 47.02
+     "outstanding_cr": 221722,
+     "outstanding_yago_cr": 144115,
+     "yoy_pct": 53.85
     },
     "4.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 12.08,
+     "fy_pct": 16.15,
      "name": "Advances to Individuals against share, bonds, etc.",
-     "outstanding_cr": 11820,
-     "outstanding_yago_cr": 9971,
-     "yoy_pct": 18.55
+     "outstanding_cr": 12249,
+     "outstanding_yago_cr": 9729,
+     "yoy_pct": 25.9
     },
     "4.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.91,
+     "fy_pct": 9.73,
      "name": "Credit Card Outstanding",
-     "outstanding_cr": 317747,
-     "outstanding_yago_cr": 303073,
-     "yoy_pct": 4.84
+     "outstanding_cr": 323118,
+     "outstanding_yago_cr": 295978,
+     "yoy_pct": 9.17
     },
     "4.6": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.09,
+     "fy_pct": 8.04,
      "name": "Education",
-     "outstanding_cr": 166875,
-     "outstanding_yago_cr": 149442,
-     "yoy_pct": 11.67
+     "outstanding_cr": 168345,
+     "outstanding_yago_cr": 149800,
+     "yoy_pct": 12.38
     },
     "4.7": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.01,
+     "fy_pct": 9.05,
      "name": "Vehicle Loans",
-     "outstanding_cr": 826409,
-     "outstanding_yago_cr": 735763,
-     "yoy_pct": 12.32
+     "outstanding_cr": 842167,
+     "outstanding_yago_cr": 739749,
+     "yoy_pct": 13.85
     },
     "4.8": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 26.7,
+     "fy_pct": 26.84,
      "name": "Loans against gold jewellery4",
-     "outstanding_cr": 584568,
-     "outstanding_yago_cr": 337995,
-     "yoy_pct": 72.95
+     "outstanding_cr": 585188,
+     "outstanding_yago_cr": 359062,
+     "yoy_pct": 62.98
     },
     "4.9": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.32,
+     "fy_pct": 7.97,
      "name": "Other Personal Loans",
-     "outstanding_cr": 1845850,
-     "outstanding_yago_cr": 1623462,
-     "yoy_pct": 13.7
+     "outstanding_cr": 1874546,
+     "outstanding_yago_cr": 1632311,
+     "yoy_pct": 14.84
     },
     "S1:1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.85,
+     "fy_pct": 7.86,
      "name": "Agriculture and Allied Activities",
-     "outstanding_cr": 2824625,
-     "outstanding_yago_cr": 2402610,
-     "yoy_pct": 17.56
+     "outstanding_cr": 2851485,
+     "outstanding_yago_cr": 2417205,
+     "yoy_pct": 17.97
     },
     "S1:2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.13,
+     "fy_pct": 10.44,
      "name": "Industry (Micro and Small, Medium and Large)",
-     "outstanding_cr": 4985495,
-     "outstanding_yago_cr": 4221347,
-     "yoy_pct": 18.1
+     "outstanding_cr": 5091706,
+     "outstanding_yago_cr": 4246903,
+     "yoy_pct": 19.89
     },
     "S1:2.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 9.1,
+     "fy_pct": 11.18,
      "name": "Micro and Small",
-     "outstanding_cr": 1161243,
-     "outstanding_yago_cr": 957529,
-     "yoy_pct": 21.28
+     "outstanding_cr": 1183356,
+     "outstanding_yago_cr": 956274,
+     "yoy_pct": 23.75
     },
     "S1:2.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 17.05,
+     "fy_pct": 18.69,
      "name": "Medium",
-     "outstanding_cr": 518277,
-     "outstanding_yago_cr": 398247,
-     "yoy_pct": 30.14
+     "outstanding_cr": 525511,
+     "outstanding_yago_cr": 397294,
+     "yoy_pct": 32.27
     },
     "S1:2.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.53,
+     "fy_pct": 9.0,
      "name": "Large",
-     "outstanding_cr": 3305975,
-     "outstanding_yago_cr": 2865572,
-     "yoy_pct": 15.37
+     "outstanding_cr": 3382839,
+     "outstanding_yago_cr": 2893336,
+     "yoy_pct": 16.92
     },
     "S1:3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.86,
+     "fy_pct": 9.95,
      "name": "Services",
-     "outstanding_cr": 6529574,
-     "outstanding_yago_cr": 5254559,
-     "yoy_pct": 24.26
+     "outstanding_cr": 6595274,
+     "outstanding_yago_cr": 5270311,
+     "yoy_pct": 25.14
     },
     "S1:3.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.92,
+     "fy_pct": 7.82,
      "name": "Transport Operators",
-     "outstanding_cr": 249687,
-     "outstanding_yago_cr": 203778,
-     "yoy_pct": 22.53
+     "outstanding_cr": 251771,
+     "outstanding_yago_cr": 204487,
+     "yoy_pct": 23.12
     },
     "S1:3.10": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.08,
+     "fy_pct": 6.91,
      "name": "Other Services3",
-     "outstanding_cr": 1332467,
-     "outstanding_yago_cr": 1157425,
-     "yoy_pct": 15.12
+     "outstanding_cr": 1342980,
+     "outstanding_yago_cr": 1143723,
+     "yoy_pct": 17.42
     },
     "S1:3.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 18.46,
+     "fy_pct": 23.7,
      "name": "Computer Software",
-     "outstanding_cr": 54144,
-     "outstanding_yago_cr": 39546,
-     "yoy_pct": 36.91
+     "outstanding_cr": 56542,
+     "outstanding_yago_cr": 40838,
+     "yoy_pct": 38.46
     },
     "S1:3.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 11.38,
+     "fy_pct": 12.19,
      "name": "Tourism, Hotels and Restaurants",
-     "outstanding_cr": 114233,
-     "outstanding_yago_cr": 91533,
-     "yoy_pct": 24.8
+     "outstanding_cr": 115059,
+     "outstanding_yago_cr": 92110,
+     "yoy_pct": 24.91
     },
     "S1:3.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 0.29,
+     "fy_pct": 2.71,
      "name": "Shipping",
-     "outstanding_cr": 10420,
-     "outstanding_yago_cr": 9958,
-     "yoy_pct": 4.65
+     "outstanding_cr": 10672,
+     "outstanding_yago_cr": 10784,
+     "yoy_pct": -1.04
     },
     "S1:3.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 21.61,
+     "fy_pct": 21.57,
      "name": "Aviation",
-     "outstanding_cr": 64078,
-     "outstanding_yago_cr": 47561,
-     "yoy_pct": 34.73
+     "outstanding_cr": 64055,
+     "outstanding_yago_cr": 48648,
+     "yoy_pct": 31.67
     },
     "S1:3.6": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 6.41,
-     "name": "Professional Services",
-     "outstanding_cr": 233324,
-     "outstanding_yago_cr": 201327,
-     "yoy_pct": 15.89
-    },
-    "S1:3.7": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 7.49,
-     "name": "Trade",
-     "outstanding_cr": 1487535,
-     "outstanding_yago_cr": 1229974,
-     "yoy_pct": 20.94
-    },
-    "S1:3.7.1": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 6.43,
-     "name": "Wholesale Trade1",
-     "outstanding_cr": 825052,
-     "outstanding_yago_cr": 655438,
-     "yoy_pct": 25.88
-    },
-    "S1:3.7.2": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 8.84,
-     "name": "Retail Trade",
-     "outstanding_cr": 662483,
-     "outstanding_yago_cr": 574537,
-     "yoy_pct": 15.31
-    },
-    "S1:3.8": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 14.81,
-     "name": "Commercial Real Estate",
-     "outstanding_cr": 716555,
-     "outstanding_yago_cr": 569798,
-     "yoy_pct": 25.76
-    },
-    "S1:3.9": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 9.53,
-     "name": "Non-Banking Financial Companies (NBFCs)2 of which,",
-     "outstanding_cr": 2267130,
-     "outstanding_yago_cr": 1703659,
-     "yoy_pct": 33.07
-    },
-    "S1:3.9.1": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 0.87,
-     "name": "Housing Finance Companies (HFCs)",
-     "outstanding_cr": 376578,
-     "outstanding_yago_cr": 332125,
-     "yoy_pct": 13.38
-    },
-    "S1:3.9.2": {
-     "as_of": "2026-10-31",
-     "check_ok": true,
-     "fy_pct": 6.03,
-     "name": "Public Financial Institutions (PFIs)",
-     "outstanding_cr": 369780,
-     "outstanding_yago_cr": 247504,
-     "yoy_pct": 49.4
-    },
-    "S1:4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
      "fy_pct": 7.55,
+     "name": "Professional Services",
+     "outstanding_cr": 235826,
+     "outstanding_yago_cr": 202552,
+     "yoy_pct": 16.43
+    },
+    "S1:3.7": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 7.78,
+     "name": "Trade",
+     "outstanding_cr": 1491537,
+     "outstanding_yago_cr": 1232338,
+     "yoy_pct": 21.03
+    },
+    "S1:3.7.1": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 7.36,
+     "name": "Wholesale Trade1",
+     "outstanding_cr": 832257,
+     "outstanding_yago_cr": 657093,
+     "yoy_pct": 26.66
+    },
+    "S1:3.7.2": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 8.32,
+     "name": "Retail Trade",
+     "outstanding_cr": 659280,
+     "outstanding_yago_cr": 575246,
+     "yoy_pct": 14.61
+    },
+    "S1:3.8": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 15.92,
+     "name": "Commercial Real Estate",
+     "outstanding_cr": 723498,
+     "outstanding_yago_cr": 570769,
+     "yoy_pct": 26.76
+    },
+    "S1:3.9": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 11.28,
+     "name": "Non-Banking Financial Companies (NBFCs)2 of which,",
+     "outstanding_cr": 2303334,
+     "outstanding_yago_cr": 1724061,
+     "yoy_pct": 33.6
+    },
+    "S1:3.9.1": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": -0.64,
+     "name": "Housing Finance Companies (HFCs)",
+     "outstanding_cr": 370957,
+     "outstanding_yago_cr": 346314,
+     "yoy_pct": 7.12
+    },
+    "S1:3.9.2": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 4.35,
+     "name": "Public Financial Institutions (PFIs)",
+     "outstanding_cr": 363930,
+     "outstanding_yago_cr": 253237,
+     "yoy_pct": 43.71
+    },
+    "S1:4": {
+     "as_of": "2026-11-30",
+     "check_ok": true,
+     "fy_pct": 8.77,
      "name": "Personal Loans",
-     "outstanding_cr": 7503944,
-     "outstanding_yago_cr": 6517986,
-     "yoy_pct": 15.13
+     "outstanding_cr": 7589126,
+     "outstanding_yago_cr": 6549004,
+     "yoy_pct": 15.88
     },
     "S1:4.1": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 8.2,
+     "fy_pct": 11.78,
      "name": "Consumer Durables",
-     "outstanding_cr": 23763,
-     "outstanding_yago_cr": 23646,
-     "yoy_pct": 0.5
+     "outstanding_cr": 24550,
+     "outstanding_yago_cr": 23028,
+     "yoy_pct": 6.61
     },
     "S1:4.2": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 4.6,
+     "fy_pct": 5.41,
      "name": "Housing (Including Priority Sector Housing)",
-     "outstanding_cr": 3510243,
-     "outstanding_yago_cr": 3187260,
-     "yoy_pct": 10.13
+     "outstanding_cr": 3537240,
+     "outstanding_yago_cr": 3195233,
+     "yoy_pct": 10.7
     },
     "S1:4.3": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 28.12,
+     "fy_pct": 31.11,
      "name": "Advances against Fixed Deposits (Including FCNR (B), NRNR Deposits etc.)",
-     "outstanding_cr": 216668,
-     "outstanding_yago_cr": 147374,
-     "yoy_pct": 47.02
+     "outstanding_cr": 221722,
+     "outstanding_yago_cr": 144115,
+     "yoy_pct": 53.85
     },
     "S1:4.4": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 12.08,
+     "fy_pct": 16.15,
      "name": "Advances to Individuals against share, bonds, etc.",
-     "outstanding_cr": 11820,
-     "outstanding_yago_cr": 9971,
-     "yoy_pct": 18.55
+     "outstanding_cr": 12249,
+     "outstanding_yago_cr": 9729,
+     "yoy_pct": 25.9
     },
     "S1:4.5": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.91,
+     "fy_pct": 9.73,
      "name": "Credit Card Outstanding",
-     "outstanding_cr": 317747,
-     "outstanding_yago_cr": 303073,
-     "yoy_pct": 4.84
+     "outstanding_cr": 323118,
+     "outstanding_yago_cr": 295978,
+     "yoy_pct": 9.17
     },
     "S1:4.6": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.09,
+     "fy_pct": 8.04,
      "name": "Education",
-     "outstanding_cr": 166875,
-     "outstanding_yago_cr": 149442,
-     "yoy_pct": 11.67
+     "outstanding_cr": 168345,
+     "outstanding_yago_cr": 149800,
+     "yoy_pct": 12.38
     },
     "S1:4.7": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 7.01,
+     "fy_pct": 9.05,
      "name": "Vehicle Loans",
-     "outstanding_cr": 826409,
-     "outstanding_yago_cr": 735763,
-     "yoy_pct": 12.32
+     "outstanding_cr": 842167,
+     "outstanding_yago_cr": 739749,
+     "yoy_pct": 13.85
     },
     "S1:4.8": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 26.7,
+     "fy_pct": 26.84,
      "name": "Loans against gold jewellery4",
-     "outstanding_cr": 584568,
-     "outstanding_yago_cr": 337995,
-     "yoy_pct": 72.95
+     "outstanding_cr": 585188,
+     "outstanding_yago_cr": 359062,
+     "yoy_pct": 62.98
     },
     "S1:4.9": {
-     "as_of": "2026-10-31",
+     "as_of": "2026-11-30",
      "check_ok": true,
-     "fy_pct": 6.32,
+     "fy_pct": 7.97,
      "name": "Other Personal Loans",
-     "outstanding_cr": 1845850,
-     "outstanding_yago_cr": 1623462,
-     "yoy_pct": 13.7
+     "outstanding_cr": 1874546,
+     "outstanding_yago_cr": 1632311,
+     "yoy_pct": 14.84
     }
    },
-   "xlsx_url": "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx"
+   "xlsx_url": "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC31122026EN.xlsx"
   },
-  "period": "2026-10-31",
-  "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64074"
+  "period": "2026-11-30",
+  "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64297"
  },
  "rbi_state": {
   "checked_ist": "2026-11-30 00:49",
