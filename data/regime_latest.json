@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2027-01-01 18:44 IST",
-  "run_id": "20270101T184406-499785",
+  "generated_at_ist": "2027-01-01 20:44 IST",
+  "run_id": "20270101T204405-b08e7e",
   "snapshot_date": "2027-01-01",
   "regime_label": "Unclear",
   "sub_label": "emerging",
@@ -825,19 +825,19 @@
       "weight": 0,
       "as_of": "2026-10-30",
       "is_stale": true,
-      "stale_since": "excluded: stale (period=2026-10-30, expected=2026-12-31)",
+      "stale_since": "excluded: stale (period=2026-10-30, expected=2027-01-01)",
       "source": "manual",
       "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-for-fourth-straight-month-on-oils-climb/articleshow/135361502.cms",
       "status": "stale",
       "checks": [
-        "stale since excluded: stale (period=2026-10-30, expected=2026-12-31)"
+        "stale since excluded: stale (period=2026-10-30, expected=2027-01-01)"
       ],
       "note": "FBIL MIBOR-OIS 1Y as reported by ET; FBIL site is JS-only so not machine-verified. Display only.",
       "source_tier": "news_llm",
       "data_period": "2026-10-30",
       "survey_quarter": null,
-      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2026-12-31)",
-      "stale_reason": "excluded: stale (period=2026-10-30, expected=2026-12-31)",
+      "diagnostics": "display only; excluded: stale (period=2026-10-30, expected=2027-01-01)",
+      "stale_reason": "excluded: stale (period=2026-10-30, expected=2027-01-01)",
       "release_date": "2026-10-30"
     },
     {
