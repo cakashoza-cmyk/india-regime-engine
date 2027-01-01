@@ -305,7 +305,7 @@
   }
  },
  "exports_qe": {
-  "checked_ist": "2027-01-02 00:00",
+  "checked_ist": "2027-01-02 02:09",
   "discovered_by": "commerce_pattern_lg",
   "first_seen": "2026-12-23",
   "payload": {
@@ -764,7 +764,7 @@
   }
  },
  "gst_state": {
-  "checked_ist": "2027-01-02 00:00",
+  "checked_ist": "2027-01-02 02:09",
   "discovered_by": "gstn_pattern_v2",
   "first_seen": "2027-01-01",
   "payload": {
@@ -1121,7 +1121,7 @@
   "url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_dec_2026_for_publishing.pdf"
  },
  "iip_nic2": {
-  "checked_ist": "2027-01-02 00:00",
+  "checked_ist": "2027-01-02 02:09",
   "discovered_by": "deepseek_site_search",
   "first_seen": "2027-01-01",
   "payload": {
@@ -1330,12 +1330,12 @@
   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355902&reg=48&lang=2#4"
  },
  "power_state": {
-  "checked_ist": "2027-01-02 00:00",
+  "checked_ist": "2027-01-02 02:09",
   "discovered_by": "cea_dashboard",
   "first_seen": "2026-11-01",
   "payload": {
    "release_url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en",
-   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/d60e46f8-50dd-451c-9a28-acbb3fcf0b8a",
+   "report_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/88c882b5-9d56-4bce-8582-fbdce8433979",
    "rows": {
     "Andhra Pradesh": {
      "check_ok": true,
@@ -1554,7 +1554,7 @@
      "req_mu": 6868.0
     }
    },
-   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/b8193c3b-309e-469b-ac62-4af562677c23"
+   "year_ago_url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/ad5549fe-5410-4a84-a687-2c70539d85e0"
   },
   "period": "2026-10-31",
   "url": "https://cea.nic.in/reports/dashboardView?headingId=107&subHeadingId=1003&subSubHeadingId=10010&title=Power%20Supply%20Position%20-%20Energy&lang=en"
